@@ -1,0 +1,30 @@
+{
+ "n": 92,
+ "key": "day092",
+ "title": "Day 92 · Week 13, Day 1 — Brain: the first flavours — taste buds where the nerves arrive, garlic in the fluid within an hour, carrot and kale faces on 4D ultrasound, the carrot-juice trial, and the green beans that doubled",
+ "week": "Week 13, Day 1",
+ "summary": "The Brain episode on the chemical senses. Taste buds originate around the 8th postovulatory week (~Day 70), induced by ingrowing nerve fibres (Witt & Kasper 1999); the pathway runs through cranial nerves VII, IX and X to the brainstem's nucleus of the solitary tract, far ahead of the cortex. Amniotic fluid averages ~777 mL from 22–39 weeks (Brace & Wolf 1989, 705 measurements) and is constantly swallowed — 100–300 mL/kg/day in near-term fetal sheep vs 40–60 in adults (Ross & Nijland 1998). Transfer: garlic odour detectable in amniotic fluid ~45 minutes after capsules in 4 of 5 women (Mennella 1995); the USDA NESR grades transfer evidence 'limited' (garlic, anise, carrot, alcohol). Detection: 4D-ultrasound facial coding at 32–36 weeks, carrot (35) vs kale (34) vs control (30) — laughter-face vs cry-face gestalts (Ustun 2022). Learning: anise preference at birth and day 4 in 24 neonates (Schaal 2000); the carrot-juice RCT — 300 mL, 4 days/week for 3 weeks in late pregnancy or in early lactation, fewer negative faces at carrot cereal and higher maternal enjoyment ratings (Mennella 2001); garlic-exposed 8–9-year-olds ate more garlic potato (Hepper 2013). Built-in: newborn sweet/sour/bitter faces, present even in anencephaly (Steiner 1973); children prefer more sweet and salt and reject bitter (Mennella 2014); an early sweet supplement did not raise sweet preference at 4–6 years in 624 Ghanaian children (Okronipa 2019). After birth: formula type shapes flavour preferences at 4–5 years (Mennella & Beauchamp 2002); green beans 8 days running, intake 56.8 → 93.6 g while mothers didn't notice (Forestell & Mennella 2007); variety early in weaning increases new-food acceptance for 2 months (Maier 2008). Action: a 'Kitchen' page with three family flavours, cook the family dish this week, and the 8–10 offers rule for later.",
+ "action": "Add a 'Kitchen' page to the pregnancy file under the Day 47 rules. Write three flavours you'd like your child to grow up liking — a vegetable, a spice or herb, and one family dish — and cook the dish this week and eat it together. Add one line for six months from now: 'New food: offer eight to ten times. Watch the eating, not the face.'",
+ "sources": [
+  "Witt M, Kasper M. Distribution of cytokeratin filaments and vimentin in developing human taste buds. Anat Embryol 1999. https://pubmed.ncbi.nlm.nih.gov/10195304/",
+  "Brace RA, Wolf EJ. Normal amniotic fluid volume changes throughout pregnancy. Am J Obstet Gynecol 1989. https://pubmed.ncbi.nlm.nih.gov/2764058/",
+  "Ross MG, Nijland MJ. Development of ingestive behavior. Am J Physiol 1998. https://pubmed.ncbi.nlm.nih.gov/9575948/",
+  "Mennella JA, Johnson A, Beauchamp GK. Garlic ingestion by pregnant women alters the odor of amniotic fluid. Chem Senses 1995. https://pubmed.ncbi.nlm.nih.gov/7583013/",
+  "Spill M, et al. Influence of Maternal Diet on Flavor Transfer to Amniotic Fluid and Breast Milk and Children's Responses: A Systematic Review (USDA NESR, 2020 DGAC). 2019. https://pubmed.ncbi.nlm.nih.gov/35914065/",
+  "Ustun B, Reissland N, Covey J, Schaal B, Blissett J. Flavor Sensing in Utero and Emerging Discriminative Behaviors in the Human Fetus. Psychol Sci 2022. https://pubmed.ncbi.nlm.nih.gov/36130610/",
+  "Schaal B, Marlier L, Soussignan R. Human foetuses learn odours from their pregnant mother's diet. Chem Senses 2000. https://pubmed.ncbi.nlm.nih.gov/11114151/",
+  "Mennella JA, Jagnow CP, Beauchamp GK. Prenatal and postnatal flavor learning by human infants. Pediatrics 2001;107:E88. https://pubmed.ncbi.nlm.nih.gov/11389286/",
+  "Hepper PG, Wells DL, Dornan JC, Lynch C. Long-term flavor recognition in humans with prenatal garlic experience. Dev Psychobiol 2013. https://pubmed.ncbi.nlm.nih.gov/22753112/",
+  "Steiner JE. The gustofacial response: observation on normal and anencephalic newborn infants. Symp Oral Sens Percept 1973. https://pubmed.ncbi.nlm.nih.gov/4612820/",
+  "Mennella JA. Ontogeny of taste preferences: basic biology and implications for health. Am J Clin Nutr 2014. https://pubmed.ncbi.nlm.nih.gov/24452237/",
+  "Okronipa H, et al. Exposure to a slightly sweet lipid-based nutrient supplement during early life does not increase the level of sweet taste most preferred among 4- to 6-year-old Ghanaian children. Am J Clin Nutr 2019. https://pubmed.ncbi.nlm.nih.gov/30915467/",
+  "Mennella JA, Beauchamp GK. Flavor experiences during formula feeding are related to preferences during childhood. Early Hum Dev 2002. https://pubmed.ncbi.nlm.nih.gov/12113993/",
+  "Forestell CA, Mennella JA. Early determinants of fruit and vegetable acceptance. Pediatrics 2007. https://pubmed.ncbi.nlm.nih.gov/18055673/",
+  "Maier AS, Chabanet C, Schaal B, Leathwood PD, Issanchou SN. Breastfeeding and experience with variety early in weaning increase infants' acceptance of new foods for up to two months. Clin Nutr 2008. https://pubmed.ncbi.nlm.nih.gov/18838198/"
+ ],
+ "audio": "audio/day092.mp3",
+ "bytes": 5618733,
+ "seconds": 1405,
+ "sha256": "3064af1abb7151190c3dbe4f23acacba8f190fba227c773e68b54788d4cc926e",
+ "added": "2026-11-28T21:11:35Z"
+}

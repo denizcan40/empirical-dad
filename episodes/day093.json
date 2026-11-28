@@ -1,0 +1,28 @@
+{
+ "n": 93,
+ "key": "day093",
+ "title": "Day 93 · Week 13, Day 2 — Physiology: her blood pressure — the curve that doesn't dip much, the placenta behind preeclampsia, the aspirin that works best before Day 112, and the warning signs that outlast the birth",
+ "week": "Week 13, Day 2",
+ "summary": "The Physiology episode on blood pressure. Normal curve (Loerup 2019, 39 studies, ~36,000 women): systolic lowest at 10 weeks (110.4) rising to 116.0 at 40; diastolic lowest at 21 weeks (65.9) rising to 72.8; heart rate 79 → 87; the taught mid-pregnancy dip not seen; manual readings ~5 mmHg higher diastolic. ACOG PB 222 thresholds: ≥140/90 twice 4 h apart after 20 weeks; severe ≥160/110. Preeclampsia ~4% of US pregnancies, 6% of preterm and 19% of medically indicated preterm births (USPSTF 2021); 4.6% of deliveries worldwide, eclampsia 1.4% (Abalos 2013). Mechanism: shallow spiral-artery remodelling, a stressed placenta and the sFlt-1:PlGF imbalance — ratio ≤38 NPV 99.3% for one week, PPV 36.7% for four (Zeisler 2016). Aspirin: Cochrane 2019 (77 trials, 40,249 women) RR 0.82, NNT 61, 16 fewer cases and 20 fewer serious outcomes per 1,000, PPH RR 1.06, abruption RR 1.21 (uncertain), no developmental difference at 18 months; ASPRE (1,776 high-risk women, 150 mg from 11–14 weeks) preterm preeclampsia 1.6% vs 4.3%, OR 0.38; Roberge 2017 (45 RCTs, 20,909 women) RR 0.57 when started ≤16 weeks vs 0.81 after. Who: USPSTF high- and moderate-risk lists (81 mg after 12 weeks), ACOG, NICE NG133 (75–150 mg from 12 weeks) — a first pregnancy is itself a moderate factor. CHAP (2,408 women): treating mild chronic hypertension to <140/90 cut the composite 37.0% → 30.2% with no rise in SGA. BUMP 1 (2,441 women): home self-monitoring did not detect hypertension earlier (104.3 vs 106.2 days). Warning signs before and up to six weeks after birth. Long-term: hypertension RR 3.70, ischaemic heart disease 2.16, stroke 1.81 (Bellamy 2007, 3.49 million women). Action: count her risk factors tonight; call this week if one high or two moderate; warning-sign note in the phone.",
+ "action": "Tonight, five minutes with your partner: go through the USPSTF list and count. High-risk (any one): previous preeclampsia, twins or more, high blood pressure before pregnancy, diabetes before pregnancy, kidney disease, lupus or antiphospholipid syndrome. Moderate: first pregnancy, BMI over 30, a mother or sister with preeclampsia, age 35+, IVF, lower income, being Black, a previous low-birthweight baby or bad outcome, more than 10 years since the last pregnancy. If one high or two or more moderate, she calls her OB or midwife this week and asks: 'Should I be on low-dose aspirin, and at what dose?' — the best window closes at 16 weeks, Day 112. Don't start it without them. Then a phone note titled 'Call the same day': severe headache, vision changes, pain under the ribs, vomiting, sudden swelling of face or hands, shortness of breath — before the birth and for six weeks after.",
+ "sources": [
+  "Loerup L, Pullon RM, Birks J, et al. Trends of blood pressure and heart rate in normal pregnancies: a systematic review and meta-analysis. BMC Med 2019;17:167. https://pubmed.ncbi.nlm.nih.gov/31506067/",
+  "ACOG Practice Bulletin No. 222. Gestational Hypertension and Preeclampsia. Obstet Gynecol 2020;135:e237–e260. https://pubmed.ncbi.nlm.nih.gov/32443079/",
+  "US Preventive Services Task Force. Aspirin Use to Prevent Preeclampsia and Related Morbidity and Mortality: Recommendation Statement. JAMA 2021;326:1186–1191. https://pubmed.ncbi.nlm.nih.gov/34581729/",
+  "Abalos E, Cuesta C, Grosso AL, Chou D, Say L. Global and regional estimates of preeclampsia and eclampsia: a systematic review. Eur J Obstet Gynecol Reprod Biol 2013;170:1–7. https://pubmed.ncbi.nlm.nih.gov/23746796/",
+  "Zeisler H, Llurba E, Chantraine F, et al. Predictive Value of the sFlt-1:PlGF Ratio in Women with Suspected Preeclampsia. N Engl J Med 2016;374:13–22. https://pubmed.ncbi.nlm.nih.gov/26735990/",
+  "Duley L, Meher S, Hunter KE, Seidler AL, Askie LM. Antiplatelet agents for preventing pre-eclampsia and its complications. Cochrane Database Syst Rev 2019;CD004659. https://pubmed.ncbi.nlm.nih.gov/31684684/",
+  "Rolnik DL, Wright D, Poon LC, et al. Aspirin versus Placebo in Pregnancies at High Risk for Preterm Preeclampsia. N Engl J Med 2017;377:613–622. https://pubmed.ncbi.nlm.nih.gov/28657417/",
+  "Roberge S, Nicolaides K, Demers S, Hyett J, Chaillet N, Bujold E. The role of aspirin dose on the prevention of preeclampsia and fetal growth restriction: systematic review and meta-analysis. Am J Obstet Gynecol 2017;216:110–120. https://pubmed.ncbi.nlm.nih.gov/27640943/",
+  "NICE guideline NG133. Hypertension in pregnancy: diagnosis and management. 2019. https://www.nice.org.uk/guidance/ng133",
+  "Tita AT, Szychowski JM, Boggess K, et al. Treatment for Mild Chronic Hypertension during Pregnancy (CHAP). N Engl J Med 2022;386:1781–1792. https://pubmed.ncbi.nlm.nih.gov/35363951/",
+  "Tucker KL, Mort S, Yu LM, et al. Effect of Self-monitoring of Blood Pressure on Diagnosis of Hypertension During Higher-Risk Pregnancy: The BUMP 1 Randomized Clinical Trial. JAMA 2022;327:1656–1665. https://pubmed.ncbi.nlm.nih.gov/35503346/",
+  "Bellamy L, Casas JP, Hingorani AD, Williams DJ. Pre-eclampsia and risk of cardiovascular disease and cancer in later life: systematic review and meta-analysis. BMJ 2007;335:974. https://pubmed.ncbi.nlm.nih.gov/17975258/",
+  "NHS — Pre-eclampsia (symptoms). https://www.nhs.uk/conditions/pre-eclampsia/"
+ ],
+ "audio": "audio/day093.mp3",
+ "bytes": 5997837,
+ "seconds": 1499,
+ "sha256": "4ddc2ad8473ffa4b9c2a7fe96b5881524d939b2ce5007e68946f539e53806537",
+ "added": "2026-11-28T21:11:35Z"
+}
