@@ -1,0 +1,24 @@
+{
+ "n": 94,
+ "key": "day094",
+ "title": "Day 94 · Week 13, Day 3 — Parents: the division of labour — the two hours and the forty minutes, the gap between the plan and the reality, the work nobody sees, and the list to write before the birth",
+ "week": "Week 13, Day 3",
+ "summary": "The habits that form in the first weeks after a birth, measured rather than assumed. In dual-earner couples who were well positioned to share, there was no gender gap in total work before the birth; afterwards mothers added more than two hours of work a day and fathers about forty minutes, and on surveys both overestimated their own time so much that the gap vanished (Yavorsky 2015). Nationally, fathers now do about eight hours of childcare a week to mothers' fourteen, triple the 1965 level, and 63% say it is still too little (Pew). Before the birth mothers expect fathers to do more than they will and fathers expect mothers to do less, and that violated expectation predicts her depression and relationship satisfaction more than the split itself (Biehle & Mickelson 2012; Khazan 2008). Couples where she does most childcare report worse relationships and sex lives for both partners (Carlson 2016). The invisible work — anticipating and monitoring — falls mostly on women even when deciding is shared (Daminger 2019), and maternal encouragement or criticism in the first months shapes how involved fathers become (Schoppe-Sullivan 2008). The fix: whole tasks owned end to end, a night plan, a leave plan and a review date.",
+ "action": "Tonight, each of you separately writes twenty jobs that will exist in the first month after the birth (night feeds and settling, nappies, baths, laundry, meals, groceries, bottles, appointments, visitors, the car seat) and who you think will own each. Swap lists and look only at where they differ. Then pick three jobs you will own completely, from noticing to finishing, tell her which, and set a phone reminder for two weeks after the due date: \"Review the list.\"",
+ "sources": [
+  "Yavorsky JE, Kamp Dush CM, Schoppe-Sullivan SJ. The production of inequality: the gender division of labor across the transition to parenthood. J Marriage Fam 2015;77:662–679. https://pubmed.ncbi.nlm.nih.gov/26430282/",
+  "Pew Research Center (Livingston G, Parker K). 8 facts about American dads. 2019, updated 2024. https://www.pewresearch.org/short-reads/2019/06/12/fathers-day-facts/",
+  "Biehle SN, Mickelson KD. First-time parents' expectations about the division of childcare and play. J Fam Psychol 2012;26:36–45. https://pubmed.ncbi.nlm.nih.gov/22182336/",
+  "Khazan I, McHale JP, Decourcey W. Violated wishes about division of childcare labor predict early coparenting process during stressful and nonstressful family evaluations. Infant Ment Health J 2008;29:343–361. https://pubmed.ncbi.nlm.nih.gov/19768138/",
+  "Carlson DL, Hanson S, Fitzroy A. The division of child care, sexual intimacy, and relationship quality in couples. Gender & Society 2016;30:442–466. https://phys.org/news/2015-08-couples-childcare-duties-higher-quality.html",
+  "Daminger A. The cognitive dimension of household labor. Am Sociol Rev 2019;84:609–633. https://inequality.hks.harvard.edu/publications/cognitive-dimension-household-labor",
+  "Schoppe-Sullivan SJ, Brown GL, Cannon EA, Mangelsdorf SC, Sokolowski MS. Maternal gatekeeping, coparenting quality, and fathering behavior in families with infants. J Fam Psychol 2008;22:389–398. https://pubmed.ncbi.nlm.nih.gov/18540767/",
+  "Altenburger LE, Schoppe-Sullivan SJ. Infant negative affect moderates longitudinal associations between maternal gatekeeping and toddlers' social-emotional difficulties. Int J Behav Dev 2021. https://pubmed.ncbi.nlm.nih.gov/36275436/",
+  "Kracht CL, et al. The association between paternal housework and childcare with parents' health in the postpartum period. Midwifery 2026. https://pubmed.ncbi.nlm.nih.gov/41849847/"
+ ],
+ "audio": "audio/day094.mp3",
+ "bytes": 4780653,
+ "seconds": 1195,
+ "sha256": "dfe6233eb5f598987f56ac896bcb68223dd4e02643f9b7ee25a7ec4193d30b5b",
+ "added": "2026-11-29T20:04:09Z"
+}

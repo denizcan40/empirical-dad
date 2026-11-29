@@ -1,0 +1,25 @@
+{
+ "n": 95,
+ "key": "day095",
+ "title": "Day 95 · Week 13, Day 4 — Adventure: concerts, festivals and crowds — the ear that switches on at nineteen weeks, the bass that gets through, fourteen Swedish children, the hundred-decibel standard, and what matters more than the volume",
+ "week": "Week 13, Day 4",
+ "summary": "Live music as a test of the show's thesis. At Day 95 your baby cannot hear: the earliest recorded fetal response to sound is at 19 weeks (Day 133), to a 500 Hz tone, with high tones arriving only by 33–35 weeks (Hepper & Shahidullah 1994; NIOSH). Once hearing starts, her body filters out 40–50 dB above 500 Hz and lets bass and rhythm through, and newborns prefer voices and music heard before birth (Gerhardt & Abrams 2000). The human noise data: 1.4 million Swedish births, child hearing-dysfunction HR 1.27 (borderline) for mothers in ≥85 dBA jobs and 1.82 for full-time workers, on 14 exposed cases (Selander 2016); 590,000 Nordic births showed no association of occupational noise with birth weight or preterm birth (Šulc 2026). NIOSH suggests avoiding >115 dBA in pregnancy, low-frequency vibration and leaning on sources, and notes ear protection does not protect the fetus; WHO caps venues at 100 dB LAeq over 15 minutes — the level at which your own ears need plugs. At a festival, heat, hours of standing (Cai 2020), the crush at the front, food and the toilet queue matter more than the volume.",
+ "action": "If a concert, festival or game is on the calendar, order two pairs of high-fidelity earplugs tonight, one each. Look up the venue map and choose where you'll stand: back from the speaker stacks and subwoofers, near an exit, within reach of shade, water and toilets. For a festival, add a folding stool or blanket to the packing list.",
+ "sources": [
+  "Hepper PG, Shahidullah BS. Development of fetal hearing. Arch Dis Child Fetal Neonatal Ed 1994;71:F81–F87. https://pubmed.ncbi.nlm.nih.gov/7979483/",
+  "NIOSH (CDC). About Noise and Reproductive Health. https://www.cdc.gov/niosh/reproductive-health/prevention/noise.html",
+  "Gerhardt KJ, Abrams RM. Fetal exposures to sound and vibroacoustic stimulation. J Perinatol 2000;20:S21–S30. https://pubmed.ncbi.nlm.nih.gov/11190697/",
+  "Selander J, Albin M, Rosenhall U, Rylander L, Lewné M, Gustavsson P. Maternal occupational exposure to noise during pregnancy and hearing dysfunction in children: a nationwide prospective cohort study in Sweden. Environ Health Perspect 2016;124:855–860. https://pubmed.ncbi.nlm.nih.gov/26649754/",
+  "Šulc L, et al. Occupational noise exposure during pregnancy and birth outcomes: a large-scale cohort study in Nordic countries. Environ Res 2026. https://pubmed.ncbi.nlm.nih.gov/42705434/",
+  "American Academy of Pediatrics, Committee on Environmental Health. Noise: a hazard for the fetus and newborn. Pediatrics 1997;100:724–727. https://pubmed.ncbi.nlm.nih.gov/9836852/",
+  "World Health Organization. WHO global standard for safe listening venues and events. 2022. https://www.who.int/publications/i/item/9789240043114",
+  "WHO/ITU. Safe listening devices and systems (ITU-T H.870). 2019.",
+  "Cai C, Vandermeer B, Khurana R, et al., Davenport MH. The impact of occupational activities during pregnancy on pregnancy outcomes: a systematic review and metaanalysis. Am J Obstet Gynecol 2020;222:224–238. https://pubmed.ncbi.nlm.nih.gov/31550447/",
+  "DeCasper AJ, Fifer WP. Of human bonding: newborns prefer their mothers' voices. Science 1980;208:1174–1176."
+ ],
+ "audio": "audio/day095.mp3",
+ "bytes": 4869933,
+ "seconds": 1217,
+ "sha256": "ffc07d3bcf973c72f9fdb989372644bcc26eb85d60327b1bc8fe4839635b05ee",
+ "added": "2026-11-29T20:04:09Z"
+}
