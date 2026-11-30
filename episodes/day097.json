@@ -1,0 +1,28 @@
+{
+ "n": 97,
+ "key": "day097",
+ "title": "Day 97 · Week 13, Day 6 — Myths: play Mozart to the bump, cut the salt to keep her pressure down, and pregnancy brain is all in her head",
+ "week": "Week 13, Day 6",
+ "summary": "Three myths out of this week's evidence. Mozart for the bump: the 1993 Nature letter was 36 university students, one spatial task and a boost that faded in 15 minutes; Chabris's meta-analysis shrank it to about 1.5 IQ points, Thompson and Schellenberg showed it was mood and arousal from any enjoyable music, Pietschnig's 'Mozart effect–Shmozart effect' (≈40 studies, ≈3,000 people) found no specific effect, and childhood music training has a near-zero effect on general cognition once study quality is controlled (54 studies, 6,984 children). What's true instead: fetuses learn familiar sounds in the third trimester (the Helsinki 'Twinkle, Twinkle' study) — recognition, not IQ — and at Day 97 there's no working ear yet. Cutting salt: the only trials (603 women) showed no reduction in preeclampsia, thiazide water pills didn't help either (5 trials, 1,836 women), and NICE advises against salt restriction to prevent it; pregnancy deliberately holds on to sodium to expand blood volume, though one small Danish cohort linked >6 g/day to preeclampsia, so a normal healthy diet is sensible. Iodised salt and the iodine line on the label; swollen ankles versus the sudden facial swelling that's a warning sign. Pregnancy brain: a 20-study meta-analysis finds small-to-moderate dips in memory and general cognition, mainly in the third trimester; a population cohort that tested women before pregnancy found no lasting change. Real, small, temporary — and a reason for the household's memory work to move to you.",
+ "action": "Take over one memory job completely: tonight put the six Day 96 calendar entries into your own phone with reminders a week before each, so the second-trimester calendar lives with you, not her. While you're in the kitchen, check whether your salt is iodised; if it isn't, check the iodine line (150 µg) on her prenatal label.",
+ "sources": [
+  "Rauscher FH, Shaw GL, Ky KN. Music and spatial task performance. Nature 1993;365:611. https://pubmed.ncbi.nlm.nih.gov/8413624/",
+  "Chabris CF. Prelude or requiem for the 'Mozart effect'? Nature 1999;400:826–827. https://pubmed.ncbi.nlm.nih.gov/10476958/",
+  "Thompson WF, Schellenberg EG, Husain G. Arousal, mood, and the Mozart effect. Psychol Sci 2001;12:248–251.",
+  "Pietschnig J, Voracek M, Formann AK. Mozart effect–Shmozart effect: a meta-analysis. Intelligence 2010;38:314–323.",
+  "Oberleiter S, Pietschnig J. Unfounded authority, underpowered studies, and non-transparent reporting perpetuate the Mozart effect myth: a multiverse meta-analysis. Sci Rep 2023;13:3175. https://pubmed.ncbi.nlm.nih.gov/36878928/",
+  "Sala G, Gobet F. Cognitive and academic benefits of music training with children: a multilevel meta-analysis. Mem Cognit 2020;48:1429–1441. https://pubmed.ncbi.nlm.nih.gov/32728850/",
+  "Partanen E, Kujala T, Tervaniemi M, Huotilainen M. Prenatal music exposure induces long-term neural effects. PLoS One 2013;8:e78946. https://pubmed.ncbi.nlm.nih.gov/24205353/",
+  "Duley L, Henderson-Smart D, Meher S. Altered dietary salt for preventing pre-eclampsia, and its complications. Cochrane Database Syst Rev 2005;(4):CD005548. https://pubmed.ncbi.nlm.nih.gov/16235411/",
+  "Churchill D, Beevers GD, Meher S, Rhodes C. Diuretics for preventing pre-eclampsia. Cochrane Database Syst Rev 2007;(1):CD004451. https://pubmed.ncbi.nlm.nih.gov/17253507/",
+  "NICE guideline NG133. Hypertension in pregnancy: diagnosis and management. 2019 (updated 2023). https://www.nice.org.uk/guidance/ng133",
+  "Birukov A, Andersen LB, Herse F, et al. Aldosterone, salt, and potassium intakes as predictors of pregnancy outcome, including preeclampsia. Hypertension 2019;74:391–398. https://pubmed.ncbi.nlm.nih.gov/31177907/",
+  "Davies SJ, Lum JA, Skouteris H, Byrne LK, Hayden MJ. Cognitive impairment during pregnancy: a meta-analysis. Med J Aust 2018;208:35–40. https://pubmed.ncbi.nlm.nih.gov/29320671/",
+  "Christensen H, Leach LS, Mackinnon A. Cognition in pregnancy and motherhood: prospective cohort study. Br J Psychiatry 2010;196:126–132. https://pubmed.ncbi.nlm.nih.gov/20118458/"
+ ],
+ "audio": "audio/day097.mp3",
+ "bytes": 5073741,
+ "seconds": 1268,
+ "sha256": "b50056ee9ef33c16131509aca416aca812fe656263b5b448519fc8649d83bab0",
+ "added": "2026-11-30T20:10:38Z"
+}

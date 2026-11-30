@@ -1,0 +1,28 @@
+{
+ "n": 96,
+ "key": "day096",
+ "title": "Day 96 · Week 13, Day 5 — Protocol: the second-trimester calendar — every visit, scan, test and vaccine from now to Day 196 on one page, the scan that finds nine in ten of the worst conditions, the twenty-eight-week bloods, and the whooping-cough shot that prevents three cases in four",
+ "week": "Week 13, Day 5",
+ "summary": "The second trimester is quiet, which is why things slip through it. One page, Day 96 to Day 196 (28 weeks): the four-weekly visit rhythm and what each visit measures, with the Cochrane review of reduced-visit schedules (60,000+ women; perinatal mortality RR 1.14, borderline, driven by settings with very few visits). The aspirin deadline at Day 112 from Day 93. The quad screen and neural-tube screening loose ends from 15 weeks. The anatomy scan at 18–22 weeks (Day 126–154) and England's national audit of what it detects — spina bifida 93.8%, anencephaly 96.3%, absent kidneys 98.7%, hypoplastic left heart 92.7%, but tetralogy of Fallot 75.4% and diaphragmatic hernia 60.8% — and why you should be in the room. Quickening, halfway at Day 140 and the warning signs that go live after 20 weeks. The glucose test at 24–28 weeks (USPSTF 2021). The 28-week bloods: haemoglobin, antibodies and anti-D for Rh-negative mothers (late sensitisation ~2% → ~0.1%), and ACOG's 2024 three-times syphilis testing after a 755% rise in congenital syphilis. The vaccines and their windows: flu in any trimester (63% fewer infant flu cases in a randomised trial), Tdap at 27–36 weeks in every pregnancy (78% of infant pertussis under 2 months prevented, 91% of hospitalised cases), the current ACOG–CDC split on COVID-19, and the RSV choice coming at 32–36 weeks (82% efficacy against severe illness in the first 90 days). Plus the trip, the leave paperwork and the dentist.",
+ "action": "Add six entries to the shared calendar tonight, with real dates from her due date: the aspirin question at the next visit if she has the Day 93 risk factors; the anatomy scan at 18–22 weeks with both of you there; the glucose test at 24–28 weeks; Tdap from 27 weeks, this pregnancy; the 28-week visit (blood count, antibodies and anti-D if Rh-negative, repeat syphilis test, RSV plan); and the flu shot if it's the season. Then write her blood group on the first page of the Day 61 pregnancy file — if you don't know it, that's the first question at the next visit.",
+ "sources": [
+  "American Academy of Pediatrics, American College of Obstetricians and Gynecologists. Guidelines for Perinatal Care, 8th ed. 2017 (antepartum visit schedule).",
+  "NICE guideline NG201. Antenatal care. 2021. https://www.nice.org.uk/guidance/ng201",
+  "Dowswell T, Carroli G, Duley L, et al. Alternative versus standard packages of antenatal care for low-risk pregnancy. Cochrane Database Syst Rev 2015;(7):CD000934. https://pubmed.ncbi.nlm.nih.gov/26184394/",
+  "GOV.UK / NHS Fetal Anomaly Screening Programme. Screening tests for you and your baby: 11 physical conditions (20-week scan). Updated 2026. https://www.gov.uk/government/publications/screening-tests-for-you-and-your-baby/11-physical-conditions-20-week-scan",
+  "Aldridge N, Pandya P, Rankin J, et al. Detection rates of a national fetal anomaly screening programme: a national cohort study. BJOG 2023;130:51–58. https://pubmed.ncbi.nlm.nih.gov/36054171/",
+  "US Preventive Services Task Force. Screening for gestational diabetes: recommendation statement. JAMA 2021;326:531–538.",
+  "ACOG Practice Bulletin No. 181. Prevention of Rh D alloimmunization. Obstet Gynecol 2017;130:e57–e70.",
+  "ACOG Clinical Practice Advisory. Screening for syphilis in pregnancy. April 2024; reported in HealthDay, 19 April 2024. https://www.healthday.com/health-news/pregnancy/screen-pregnant-women-for-syphilis-ob-gyn-group-advises",
+  "Zaman K, Roy E, Arifeen SE, et al. Effectiveness of maternal influenza immunization in mothers and infants. N Engl J Med 2008;359:1555–1564. https://pubmed.ncbi.nlm.nih.gov/18799552/",
+  "CDC. Vaccinating pregnant patients (Tdap). Reviewed December 2025. https://www.cdc.gov/pertussis/hcp/vaccine-recommendations/vaccinating-pregnant-patients.html",
+  "Skoff TH, Blain AE, Watt J, et al. Impact of the US maternal Tdap vaccination program on preventing pertussis in infants <2 months of age: a case-control evaluation. Clin Infect Dis 2017;65:1977–1983. https://pubmed.ncbi.nlm.nih.gov/29028938/",
+  "Immunize.org. How do ACOG's 2026–27 COVID-19 vaccination recommendations differ from CDC's clinical considerations? 2026. https://www.immunize.org/ask-experts/how-do-acogs-2026-27-covid-19-vaccination-recommendations-differ-from-cdcs-clinical-considerations/",
+  "Kampmann B, Madhi SA, Munjal I, et al. Bivalent prefusion F vaccine in pregnancy to prevent RSV illness in infants. N Engl J Med 2023;388:1451–1464."
+ ],
+ "audio": "audio/day096.mp3",
+ "bytes": 6328653,
+ "seconds": 1582,
+ "sha256": "a0806b6a157ef4c2dacd72624d62149c189f07d954168205911d41bca587c04c",
+ "added": "2026-11-30T20:10:38Z"
+}
