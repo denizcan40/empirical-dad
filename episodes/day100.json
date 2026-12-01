@@ -1,0 +1,25 @@
+{
+ "n": 100,
+ "key": "day100",
+ "title": "Day 100 · Week 14, Day 2 — Physiology: the uterus climbs out of the pelvis — the guy ropes that stretch, the gut and the back, the infection nobody feels, the appendix that moves, and the thirty-to-sixty-minute rule",
+ "week": "Week 14, Day 2",
+ "summary": "At fourteen weeks the uterus is rising out of the pelvis: level with the pubic bone at ~12 weeks, at the navel by 20, near the breastbone by 36, with fundal height in cm ≈ weeks (±2 cm) from 20 weeks. The round ligaments — 10–12 cm fibromuscular bands from the top corners of the uterus through the groin — lengthen and thicken, and sudden movements make them spasm: brief, sharp, one-sided cramping that is a normal part of the second trimester (warmth, acetaminophen, slower movements, bend at the hips before a sneeze, roll to the side to get up). The other ordinary pains: constipation and wind (Cochrane: fibre added ~2 bowel movements a week in one small trial) and back and pelvic pain (>2/3 and ~1/5 of pregnant women; exercise reduces pain and sick leave, 34 trials). Then the pains that aren't ordinary, from the NHS list: pain with bleeding, fluid, fever ≥38 °C, urinary symptoms, regular tightenings or back pain, or pain that doesn't ease after 30–60 minutes of rest. Why each item is there: silent bacteriuria in 2–15% of pregnancies, and treatment cuts kidney infection by ~75% (Cochrane 2019); late miscarriage and preterm labour; appendicitis in 1 in 181 to 1 in 1,700 pregnancies, most often in the second trimester, with pain displaced upward and fetal loss rising from ~2% to up to 36% with perforation — so delay is the danger. Your job: ask the two questions and be the timer.",
+ "action": "Add the thirty-to-sixty-minute rule, word for word, to the call-the-same-day note on both phones: 'Pain that doesn't ease after 30–60 minutes of rest, or pain with bleeding, fluid, fever, urinary symptoms, regular tightenings or back pain = call the maternity unit.' Then check there's a working thermometer in the house; if not, buy one this week.",
+ "sources": [
+  "Cleveland Clinic — Fundal height. https://my.clevelandclinic.org/health/articles/22294-fundal-height",
+  "StatPearls — Anatomy, Abdomen and Pelvis: Uterus Round Ligament (updated 2023). https://www.statpearls.com/point-of-care/30898",
+  "NHS — Stomach pain in pregnancy. https://www.nhs.uk/pregnancy/common-symptoms/stomach-pain",
+  "NHS — Pregnancy symptoms you need to get help for. https://www.nhs.uk/pregnancy/common-symptoms/pregnancy-symptoms-you-need-to-get-help-for/",
+  "Rungsiprakarn P, Laopaiboon M, Sangkomkamhang US, Lumbiganon P, Pratt JJ. Interventions for treating constipation in pregnancy. Cochrane Database Syst Rev 2015;(9):CD011448. https://www.cochrane.org/CD011448/PREG_interventions-treating-constipation-pregnancy",
+  "Liddle SD, Pennick V. Interventions for preventing and treating low-back and pelvic pain during pregnancy. Cochrane Database Syst Rev 2015;(9):CD001139. https://www.cochrane.org/evidence/CD001139_interventions-preventing-and-treating-pelvic-and-back-pain-pregnancy",
+  "Smaill FM, Vazquez JC. Antibiotics for asymptomatic bacteriuria in pregnancy. Cochrane Database Syst Rev 2019;(11):CD000490. https://www.cochrane.org/evidence/CD000490_antibiotics-bacterial-infection-urine-pregnancy-when-there-are-no-symptoms",
+  "NHS — Miscarriage: symptoms. https://www.nhs.uk/conditions/miscarriage/symptoms",
+  "Miscarriage Association — Second trimester loss (2023). https://www.miscarriageassociation.org.uk/wp-content/uploads/2023/05/Second-trimester-loss.pdf",
+  "StatPearls — Appendicitis in Pregnancy. https://www.statpearls.com/point-of-care/73619"
+ ],
+ "audio": "audio/day100.mp3",
+ "bytes": 5091117,
+ "seconds": 1273,
+ "sha256": "37811a27c7595ab6b04fad214459b57dc2248ad9085c3213f880bbfa19678552",
+ "added": "2026-12-01T20:55:37Z"
+}
