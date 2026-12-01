@@ -1,0 +1,31 @@
+{
+ "n": 99,
+ "key": "day099",
+ "title": "Day 99 · Week 14, Day 1 — Brain: eyes sealed shut — the retina that is brain tissue, the lids that open at twenty-six weeks, the light that gets through, three red dots through the belly, and the face at twenty-five centimetres",
+ "week": "Week 14, Day 1",
+ "summary": "Vision, the last sense to switch on. The retina grows out of the brain in the fourth week after fertilization; the eyelids are fused from the end of the embryonic period until about 26–28 weeks, with eye movements visible on ultrasound from about 15 weeks (Donovan 2020; Birnholz 1981; Woitek 2013, 72 fetuses on MRI). Thalamic fibres enter the visual cortex from about 24–26 weeks (Kostović & Judaš 2010), so the hardware for seeing comes online at the start of the third trimester, and dim red light can reach the late fetus (Del Giudice 2011). Newborns in their first hour track face-like patterns more than scrambled ones (Johnson 1991); about forty fetuses at ~34 weeks turned their heads more to a face-like pattern of light projected through the belly than to the inverted pattern (Reid 2017, emerging), and a Turin group found the same preference in fetal lens movements from 26 weeks (Ronga 2025). Newborns see best at 20–30 cm (AAP), prefer faces making eye contact (Farroni 2002) and first recognise familiar faces by outline and hair (Pascalis 1995). They prefer smells learned from the mother's diet (Schaal 2000, 24 newborns). After caesarean, 29 babies randomised to their father's chest cried less and settled in about 60 vs 110 minutes compared with a cot (Erlandsson 2007).",
+ "action": "Open the pregnancy file from Day 61 and start a page called 'First hour'. Write one line: 'If she can't hold the baby straight away, the baby goes skin-to-skin on my chest, not in a cot.' Tell her you've written it and ask what else she wants on that page.",
+ "sources": [
+  "Moore KL, Persaud TVN, Torchia MG. The Developing Human: Clinically Oriented Embryology. Elsevier (eye and eyelid development chapter).",
+  "Donovan T, Dunn K, Penman A, Young RJ, Reid VM. Fetal eye movements in response to a visual stimulus. Brain Behav 2020;10:e01676. https://pubmed.ncbi.nlm.nih.gov/32609418/",
+  "Birnholz JC. The development of human fetal eye movement patterns. Science 1981;213:679–681.",
+  "Woitek R, Kasprian G, Lindner C, et al. Fetal eye movements on magnetic resonance imaging. PLoS One 2013;8:e77439. https://pubmed.ncbi.nlm.nih.gov/24194885/",
+  "Kostović I, Judaš M. The development of the subplate and thalamocortical connections in the human foetal brain. Acta Paediatr 2010;99:1119–1127.",
+  "Del Giudice M. Alone in the dark? Modeling the conditions for visual experience in human fetuses. Dev Psychobiol 2011;53:214–219.",
+  "Johnson MH, Dziurawiec S, Ellis H, Morton J. Newborns' preferential tracking of face-like stimuli and its subsequent decline. Cognition 1991;40:1–19.",
+  "Reid VM, Dunn K, Young RJ, Amu J, Donovan T, Reissland N. The human fetus preferentially engages with face-like visual stimuli. Curr Biol 2017;27:1825–1828.e3. https://pubmed.ncbi.nlm.nih.gov/28602654/",
+  "Ronga I, Poles K, Pace C, et al., Garbarini F. At first sight: fetal eye movements reveal a preference for face-like configurations from 26 weeks of gestation. Dev Sci 2025;28:e13597. https://pubmed.ncbi.nlm.nih.gov/39749645/",
+  "American Academy of Pediatrics, HealthyChildren.org. Baby's vision development. https://healthychildren.org/English/ages-stages/baby/Pages/Babys-Vision-Development.aspx",
+  "Farroni T, Csibra G, Simion F, Johnson MH. Eye contact detection in humans from birth. Proc Natl Acad Sci U S A 2002;99:9602–9605. https://pubmed.ncbi.nlm.nih.gov/12082186/",
+  "Bushnell IWR, Sai F, Mullin JT. Neonatal recognition of the mother's face. Br J Dev Psychol 1989;7:3–15.",
+  "Pascalis O, de Schonen S, Morton J, Deruelle C, Fabre-Grenet M. Mother's face recognition by neonates: a replication and an extension. Infant Behav Dev 1995;18:79–85.",
+  "AAP Council on Communications and Media. Media and young minds. Pediatrics 2016;138:e20162591.",
+  "Schaal B, Marlier L, Soussignan R. Human foetuses learn odours from their pregnant mother's diet. Chem Senses 2000;25:729–737. https://pubmed.ncbi.nlm.nih.gov/11114151/",
+  "Erlandsson K, Dsilna A, Fagerberg I, Christensson K. Skin-to-skin care with the father after cesarean birth and its effect on newborn crying and prefeeding behavior. Birth 2007;34:105–114. https://pubmed.ncbi.nlm.nih.gov/17542814/"
+ ],
+ "audio": "audio/day099.mp3",
+ "bytes": 4862061,
+ "seconds": 1215,
+ "sha256": "117aba30f6143c568a3e35344e7adcb31a7c342d2e6d76702f4fee3d926e4e83",
+ "added": "2026-12-01T20:51:18Z"
+}

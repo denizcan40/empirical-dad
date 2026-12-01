@@ -1,0 +1,24 @@
+{
+ "n": 98,
+ "key": "day098",
+ "title": "Day 98 · Week 14, Day 0 — Body: the water your baby makes — where amniotic fluid comes from, the wide normal band, the lungs that need it, the measurement that labels too many, and the leak that's always a same-day call",
+ "week": "Week 14, Day 0",
+ "summary": "The first day of the second trimester, and the fluid around your baby. Volume rises from 10–20 mL at 10 weeks to about 800 mL at 24 weeks, then stays roughly flat (about 777 mL between 22 and 39 weeks) with a normal range of 2.57 times either side of the mean (Brace & Wolf 1989, 705 measurements). From about now most of it is your baby's own dilute urine plus lung fluid, cleared by swallowing (Pritchard 1966) and across the membranes (Beall 2007) — a loop, not a bucket. The fluid lets the lungs grow: after rupture before 24 weeks, 63.6% of pregnancies end in a live birth and 44.9% of babies survive to discharge, with pulmonary hypoplasia a leading cause of early death (Sim 2017), though preterm rupture affects only 2–3% of pregnancies (ACOG PB 217). The single deepest pocket beats the four-quadrant index: the index doubled oligohydramnios diagnoses and inductions with no benefit to babies (Nabhan 2009, 3,125 women). Polyhydramnios (1–2%) is mostly mild and idiopathic; the work-up is a glucose test and a detailed scan (SMFM 2018). Drinking two litres raises the measured fluid slightly, with no outcomes measured (Cochrane 2002). Fluid that might be amniotic is a same-day call.",
+ "action": "Open the 'Call the same day' note from Day 93 on both phones and add one line: 'A gush or a steady trickle of watery fluid, at any stage: call the same day. Note the time, the amount, the colour and the smell.' Then put a full water bottle on her side of the bed tonight and keep it filled.",
+ "sources": [
+  "Brace RA. Physiology of amniotic fluid volume regulation. Clin Obstet Gynecol 1997;40:280–289. https://pubmed.ncbi.nlm.nih.gov/9199840/",
+  "Brace RA, Wolf EJ. Normal amniotic fluid volume changes throughout pregnancy. Am J Obstet Gynecol 1989;161:382–388. https://pubmed.ncbi.nlm.nih.gov/2764058/",
+  "Beall MH, van den Wijngaard JP, van Gemert MJ, Ross MG. Amniotic fluid water dynamics. Placenta 2007;28:816–823. https://pubmed.ncbi.nlm.nih.gov/17254633/",
+  "Pritchard JA. Fetal swallowing and amniotic fluid volume. Obstet Gynecol 1966;28:606–610. https://pubmed.ncbi.nlm.nih.gov/5332288/",
+  "Sim WH, Araujo Júnior E, Da Silva Costa F, Sheehan PM. Maternal and neonatal outcomes following expectant management of preterm prelabour rupture of membranes before viability. J Perinat Med 2017;45:29–44. https://pubmed.ncbi.nlm.nih.gov/27780154/",
+  "ACOG Practice Bulletin No. 217. Prelabor Rupture of Membranes. Obstet Gynecol 2020;135:e80–e97. https://pubmed.ncbi.nlm.nih.gov/32080050/",
+  "Nabhan AF, Abdelmoula YA. Amniotic fluid index versus single deepest vertical pocket: a meta-analysis of randomized controlled trials. Int J Gynaecol Obstet 2009;104:184–188. https://pubmed.ncbi.nlm.nih.gov/19046586/",
+  "Society for Maternal-Fetal Medicine. SMFM Consult Series #46: Evaluation and management of polyhydramnios. Am J Obstet Gynecol 2018;219:B2–B8. https://pubmed.ncbi.nlm.nih.gov/30048635/",
+  "Hofmeyr GJ, Gülmezoglu AM. Maternal hydration for increasing amniotic fluid volume in oligohydramnios and normal amniotic fluid volume. Cochrane Database Syst Rev 2002;(1):CD000134. https://pubmed.ncbi.nlm.nih.gov/11869566/"
+ ],
+ "audio": "audio/day098.mp3",
+ "bytes": 5158989,
+ "seconds": 1290,
+ "sha256": "312139f873277f6e0105351aa35c593dd3e823f3938605f12c461bf46025ac5a",
+ "added": "2026-12-01T20:51:17Z"
+}
