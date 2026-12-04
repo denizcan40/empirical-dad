@@ -1,0 +1,24 @@
+{
+ "n": 102,
+ "key": "day102",
+ "title": "Day 102 · Week 14, Day 4 — Adventure: the tropics in the second trimester — malaria in the placenta, the pill she can take, Zika by trimester, the father's three months, and the map that sorts every trip into green, amber or red",
+ "week": "Week 14, Day 4",
+ "summary": "The second-trimester trip, sorted by infection. Why malaria is most dangerous for a pregnant traveller with no immunity (falciparum sticks in the placenta; one in four African women has placental infection at delivery), the CDC's avoid-or-delay advice, and the US surveillance year in which 19 pregnant women had malaria and only one of the 11 residents had taken prophylaxis. The drugs: chloroquine or mefloquine yes; doxycycline, primaquine and tafenoquine no; atovaquone-proguanil lacks data; mefloquine's 4.4% birth-defect rate in 2,506 exposures. DEET's randomised safety trial in 897 pregnant women. Zika by trimester (12.7%, 3.6%, 5.3% defects in 546 confirmed infections), its three-month persistence in semen and the condoms-for-the-pregnancy rule that makes it the father's job. Dengue's pooled pregnancy risks, chikungunya and Oropouche notices, traveller's diarrhoea drugs, hepatitis E's 15–25% case fatality in pregnancy, live vaccines and yellow fever, and a green–amber–red map built from the CDC destination pages.",
+ "action": "Open the CDC Travelers' Health destination page for your next trip together and write three answers into the pregnancy file: malaria where you're going (and the listed drug), current or past Zika, and any active travel health notice. Sort the trip green, amber or red before anyone pays a deposit.",
+ "sources": [
+  "CDC Yellow Book — Pregnant Travelers. https://www.cdc.gov/yellow-book/hcp/family-travel/pregnant-travelers.html",
+  "CDC Yellow Book — Zika. https://www.cdc.gov/yellow-book/hcp/travel-associated-infections-diseases/zika.html",
+  "Desai M, ter Kuile FO, Nosten F, McGready R, et al. Epidemiology and burden of malaria in pregnancy. Lancet Infect Dis 2007;7:93–104. https://pubmed.ncbi.nlm.nih.gov/17251080/",
+  "Mace KE, Lucchi NW, Tan KR. Malaria Surveillance — United States, 2018. MMWR Surveill Summ 2022;71(8):1–35. https://pubmed.ncbi.nlm.nih.gov/36048717/",
+  "Schlagenhauf P, Blumentals WA, Suter P, et al. Pregnancy and fetal outcomes after exposure to mefloquine in the pre- and periconception period and during pregnancy. Clin Infect Dis 2012;54:e124–e131. https://pubmed.ncbi.nlm.nih.gov/22495078/",
+  "McGready R, Hamilton KA, Simpson JA, et al. Safety of the insect repellent N,N-diethyl-M-toluamide (DEET) in pregnancy. Am J Trop Med Hyg 2001;65:285–289. https://pubmed.ncbi.nlm.nih.gov/11693870/",
+  "Hoen B, Schaub B, Funk AL, et al. Pregnancy Outcomes after ZIKV Infection in French Territories in the Americas. N Engl J Med 2018;378:985–994. https://pubmed.ncbi.nlm.nih.gov/29539287/",
+  "Paixão ES, Teixeira MG, Costa MDCN, Rodrigues LC. Dengue during pregnancy and adverse fetal outcomes: a systematic review and meta-analysis. Lancet Infect Dis 2016;16:857–865. https://pubmed.ncbi.nlm.nih.gov/26949028/",
+  "WHO. World Malaria Report 2024 (global briefing kit): 263 million cases and 597,000 deaths in 2023. https://cdn.who.int/media/docs/default-source/malaria/world-malaria-reports/world-malaria-report-2024-global-briefing-kit-eng.pdf"
+ ],
+ "audio": "audio/day102.mp3",
+ "bytes": 6153069,
+ "seconds": 1538,
+ "sha256": "0669da1770862aee5f76b77eff5a5e6dd5cd389fdc3ebd97f462283d6dc41749",
+ "added": "2026-12-04T20:03:21Z"
+}

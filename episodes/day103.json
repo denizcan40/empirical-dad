@@ -1,0 +1,23 @@
+{
+ "n": 103,
+ "key": "day103",
+ "title": "Day 103 · Week 14, Day 5 — Protocol: the birthplace shortlist — what 64,538 English births found about hospital, birth centre and home, the caesarean rate that varies tenfold between hospitals, the two levels of care, and the questions for the tour",
+ "week": "Week 14, Day 5",
+ "summary": "Choosing where your baby is born, with the risks given a size. The Birthplace in England cohort (64,538 low-risk women): serious harm in 4.3 per 1,000 overall, no increase for midwife-led units, higher odds for planned home first births (aOR 1.75), no difference for second births, far fewer interventions outside obstetric units, and 36–45% transfer for first births. US birth centres (15,574 women: 93% spontaneous vaginal birth, 6% caesarean, no comparison group) and Oregon's planned out-of-hospital births (3.9 vs 1.8 perinatal deaths per 1,000; 93.8% vs 71.9% unassisted vaginal birth). Hospital caesarean rates that varied tenfold overall and fifteenfold for low-risk women across 593 US hospitals, the NTSV rate to ask for (national 26.6% in 2024 against a 23.6% target), levels of maternal care I–IV, the NICU-level meta-analysis (38% vs 23% mortality for very low birth weight babies born outside level III), and a tour question list.",
+ "action": "Write down the place you're currently heading for and one realistic alternative. For each, find the NTSV caesarean rate and the level of its neonatal unit, put both in the pregnancy file, and book a tour of whichever comes out on top.",
+ "sources": [
+  "Brocklehurst P, Hardy P, Hollowell J, et al.; Birthplace in England Collaborative Group. Perinatal and maternal outcomes by planned place of birth for healthy women with low risk pregnancies: the Birthplace in England national prospective cohort study. BMJ 2011;343:d7400. https://pubmed.ncbi.nlm.nih.gov/22117057/",
+  "Stapleton SR, Osborne C, Illuzzi J. Outcomes of care in birth centers: demonstration of a durable model. J Midwifery Womens Health 2013;58:3–14. https://pubmed.ncbi.nlm.nih.gov/23363029/",
+  "Snowden JM, Tilden EL, Snyder J, Quigley B, Caughey AB, Cheng YW. Planned out-of-hospital birth and birth outcomes. N Engl J Med 2015;373:2642–2653. https://pubmed.ncbi.nlm.nih.gov/26716916/",
+  "Kozhimannil KB, Law MR, Virnig BA. Cesarean delivery rates vary tenfold among US hospitals; reducing variation may address quality and cost issues. Health Aff (Millwood) 2013;32:527–535. https://pubmed.ncbi.nlm.nih.gov/23459732/",
+  "Healthy People 2030 — MICH-06: Reduce cesarean births among low-risk women with no prior births (data). https://odphp.health.gov/healthypeople/objectives-and-data/browse-objectives/pregnancy-and-childbirth/reduce-cesarean-births-among-low-risk-women-no-prior-births-mich-06/data",
+  "American College of Obstetricians and Gynecologists; Society for Maternal-Fetal Medicine. Levels of Maternal Care: Obstetric Care Consensus No. 9. Obstet Gynecol 2019;134:e41–e55. https://pubmed.ncbi.nlm.nih.gov/31348224/",
+  "Lasswell SM, Barfield WD, Rochat RW, Blackmon L. Perinatal regionalization for very low-birth-weight and very preterm infants: a meta-analysis. JAMA 2010;304:992–1000. https://pubmed.ncbi.nlm.nih.gov/20810377/",
+  "Bohren MA, Hofmeyr GJ, Sakala C, Fukuzawa RK, Cuthbert A. Continuous support for women during childbirth. Cochrane Database Syst Rev 2017;7:CD003766."
+ ],
+ "audio": "audio/day103.mp3",
+ "bytes": 5068653,
+ "seconds": 1267,
+ "sha256": "e4cb4ddddf3d3ca786cefffbf2d3ce88adece4668a6ccc072a45b03c85e3b0d4",
+ "added": "2026-12-04T20:14:42Z"
+}
