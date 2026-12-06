@@ -1,0 +1,25 @@
+{
+ "n": 105,
+ "key": "day105",
+ "title": "Day 105 · Week 15, Day 0 — Body: cartilage into bone — the collarbone first, the knee centre near term, the thirty grams of calcium, and the vitamin D trial that started at fourteen weeks",
+ "week": "Week 15, Day 0",
+ "summary": "How a skeleton is built: cartilage templates replaced by bone over weeks 5–12 of development, the clavicle ossifying first (about week 8 of pregnancy), the femur and tibia shafts days later, fingertips before middle phalanges, the spine from about 10–11 weeks, and the distal femoral epiphysis appearing at 36–40 weeks as a maturity marker. The mineral: a term baby holds about 30 g of calcium, 80% laid down in the third trimester at up to 300–350 mg a day, supplied mainly by a doubling of her gut's calcium absorption rather than her bones (Kovacs, Physiol Rev 2016). Her requirement stays at 1,000 mg a day, with real foods and milligrams. The trials: high-dose calcium cut preeclampsia (RR 0.45; 0.36 with low-calcium diets; low certainty) and underpins the WHO's 1.5–2 g recommendation where diets are low; low maternal vitamin D was linked to lower bone mass at age nine (Javaid, Lancet 2006), but the MAVIDOS trial of 1,000 IU a day from 14 weeks found no overall effect on newborn bone mass, with a possible benefit for winter births.",
+ "action": "Tonight, count her calcium for one ordinary day — yoghurt, milk, cheese, fortified foods. About three servings means she's near 1,000 mg. If she's well under, add a serving to the shopping list rather than a pill; if she's dairy-free or has been flagged for preeclampsia risk, write \"calcium?\" on the question list for the next visit. Check the prenatal label for vitamin D while you're at it.",
+ "sources": [
+  "UNSW Embryology — Musculoskeletal System: Bone Development Timeline (after Mall FP, Am J Anat 1906). https://embryology.med.unsw.edu.au/embryology/index.php/Musculoskeletal_System_-_Bone_Development_Timeline",
+  "Radiopaedia — Femur length (obstetric ultrasound). https://radiopaedia.org/articles/femur-length-obstetric-ultrasound",
+  "Kovacs CS. Maternal mineral and bone metabolism during pregnancy, lactation, and post-weaning recovery. Physiol Rev 2016;96:449–547. https://pubmed.ncbi.nlm.nih.gov/26887676/",
+  "NIH Office of Dietary Supplements — Calcium: Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/Calcium-HealthProfessional/",
+  "Hofmeyr GJ, Lawrie TA, Atallah ÁN, Torloni MR. Calcium supplementation during pregnancy for preventing hypertensive disorders and related problems. Cochrane Database Syst Rev 2018;10:CD001059. https://cochranelibrary.com/cdsr/doi/10.1002/14651858.CD001059.pub5/",
+  "WHO — Calcium supplementation during pregnancy for the prevention of pre-eclampsia and its complications (eLENA; WHO recommendation 2018). https://www.who.int/tools/elena/interventions/calcium-pregnancy",
+  "Javaid MK, Crozier SR, Harvey NC, et al. Maternal vitamin D status during pregnancy and childhood bone mass at age 9 years: a longitudinal study. Lancet 2006;367:36–43. https://eprints.soton.ac.uk/61249",
+  "Cooper C, Harvey NC, Bishop NJ, et al.; MAVIDOS Study Group. Maternal gestational vitamin D supplementation and offspring bone health (MAVIDOS): a multicentre, double-blind, randomised placebo-controlled trial. Lancet Diabetes Endocrinol 2016;4:393–402. https://pmc.ncbi.nlm.nih.gov/articles/PMC4843969/",
+  "NIH Office of Dietary Supplements — Vitamin D: Fact Sheet for Health Professionals (RDA 600 IU in pregnancy).",
+  "Wagner CL, Greer FR; AAP Section on Breastfeeding and Committee on Nutrition. Prevention of rickets and vitamin D deficiency in infants, children, and adolescents. Pediatrics 2008;122:1142–1152."
+ ],
+ "audio": "audio/day105.mp3",
+ "bytes": 5010765,
+ "seconds": 1253,
+ "sha256": "cc7f1ab086cfe0ab58b92398a1620baee18c44c4b3e4ba7db9aa1848526485a7",
+ "added": "2026-12-06T04:34:56Z"
+}

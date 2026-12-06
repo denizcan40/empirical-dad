@@ -1,0 +1,28 @@
+{
+ "n": 104,
+ "key": "day104",
+ "title": "Day 104 · Week 14, Day 6 — Myths: a home birth is reckless, the biggest intensive care unit is always safest, and a caesarean is the easy way out",
+ "week": "Week 14, Day 6",
+ "summary": "Three myths that steer the birthplace decision from Day 103. Home birth: the Oregon data (3.9 vs 1.8 perinatal deaths per 1,000) and ACOG's twofold relative risk with three absolute contraindications, set against Hutton's 2019 meta-analysis of ~500,000 intended home births (no difference in well-integrated systems, OR 1.07 first births, 1.08 later births) and 743,070 Dutch births (≈1 death per 1,000 for first births in either setting) — the right question is under what conditions. The biggest NICU: decisive for babies ≤1,500 g (OR 1.62 for death outside a level III unit), but for low-risk term births more capability brings more intervention, and by 2012 nearly half of US NICU admissions were normal-weight or term babies; matched care beats maximal care. Caesarean as the easy way out: severe maternal morbidity 27.3 vs 9.0 per 1,000 for planned caesarean in healthy women, placenta accreta rising from 0.24% at the first caesarean to 6.74% at the sixth, ACOG's recommendation to plan vaginal birth absent an indication, and the WHO's insistence that every woman who needs one gets one — not easy, and not a way out.",
+ "action": "In the pregnancy file from Day 61, on yesterday's birthplace page, write the transfer plan: if labour starts and the first-choice place isn't right, or she needs moving mid-labour, where does she go, how long does it take at the worst time of day, and who drives. Then put the address of the nearest level III or IV neonatal unit in both phones.",
+ "sources": [
+  "Snowden JM, Tilden EL, Snyder J, Quigley B, Caughey AB, Cheng YW. Planned out-of-hospital birth and birth outcomes. N Engl J Med 2015;373:2642–2653.",
+  "Brocklehurst P et al.; Birthplace in England Collaborative Group. Perinatal and maternal outcomes by planned place of birth for healthy women with low risk pregnancies. BMJ 2011;343:d7400.",
+  "ACOG Committee Opinion No. 697. Planned Home Birth. Obstet Gynecol 2017;129:e117–e122 (summary via MDedge: https://mdedge.com/content/acog-supports-evidence-based-decisions-planned-home-birth).",
+  "Hutton EK, Reitsma A, Simioni J, Brunton G, Kaufman K. Perinatal or neonatal mortality among women who intend at the onset of labour to give birth at home compared to women of low obstetrical risk who intend to give birth in hospital: a systematic review and meta-analyses. EClinicalMedicine 2019;14:59–70. https://pmc.ncbi.nlm.nih.gov/articles/PMC6833447/",
+  "de Jonge A, Geerts CC, van der Goes BY, Mol BW, Buitendijk SE, Nijhuis JG. Perinatal mortality and morbidity up to 28 days after birth among 743,070 low-risk planned home and hospital births. BJOG 2015;122:720–728. https://cris.maastrichtuniversity.nl/en/publications/perinatal-mortality-and-morbidity-up-to-28-days-after-birth-among/",
+  "Lasswell SM, Barfield WD, Rochat RW, Blackmon L. Perinatal regionalization for very low-birth-weight and very preterm infants: a meta-analysis. JAMA 2010;304:992–1000.",
+  "Harrison W, Goodman D. Epidemiologic trends in neonatal intensive care, 2007–2012. JAMA Pediatr 2015;169:855–862. https://geiselmed.dartmouth.edu/news/2015/nicu-admissions-increasing-for-normal-birth-weight-and-term-infants/",
+  "ACOG/SMFM Obstetric Care Consensus No. 9. Levels of Maternal Care. Obstet Gynecol 2019;134:e41–e55.",
+  "Liu S, Liston RM, Joseph KS, Heaman M, Sauve R, Kramer MS. Maternal mortality and severe morbidity associated with low-risk planned cesarean delivery versus planned vaginal delivery at term. CMAJ 2007;176:455–460. https://pmc.ncbi.nlm.nih.gov/articles/PMC1800583/",
+  "Silver RM, Landon MB, Rouse DJ, et al.; NICHD MFMU Network. Maternal morbidity associated with multiple repeat cesarean deliveries. Obstet Gynecol 2006;107:1226–1232. https://pubmed.ncbi.nlm.nih.gov/16738145/",
+  "ACOG Committee Opinion No. 761. Cesarean Delivery on Maternal Request. Obstet Gynecol 2019;133:e73–e77. https://pubmed.ncbi.nlm.nih.gov/30575678/",
+  "Betrán AP, Torloni MR, Zhang JJ, Gülmezoglu AM; WHO Working Group on Caesarean Section. WHO Statement on Caesarean Section Rates. BJOG 2016;123:667–670. https://pmc.ncbi.nlm.nih.gov/articles/PMC5034743/",
+  "Bohren MA, Hofmeyr GJ, Sakala C, Fukuzawa RK, Cuthbert A. Continuous support for women during childbirth. Cochrane Database Syst Rev 2017;7:CD003766."
+ ],
+ "audio": "audio/day104.mp3",
+ "bytes": 5153421,
+ "seconds": 1288,
+ "sha256": "17127b96ce66ea3d3501c3bbb12e331cd0c6ee444f3e93861c8ff3a20af69b43",
+ "added": "2026-12-06T04:34:56Z"
+}
