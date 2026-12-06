@@ -1,0 +1,31 @@
+{
+ "n": 106,
+ "key": "day106",
+ "title": "Day 106 · Week 15, Day 1 — Brain: breathing without air — the movements that start at ten weeks, the brainstem pacemaker found in 1991, the lungs that grow by being stretched, the drink and the cigarette that stop it, and the same brainstem on the first nights home",
+ "week": "Week 15, Day 1",
+ "summary": "Your baby has been making breathing movements since about ten weeks (de Vries, Visser & Prechtl, Early Hum Dev 1982/1985), and in the last ten weeks they are present about 30% of the time, rising two to three hours after her meals, lowest between 7 pm and midnight, rising again at 4–7 am, and pausing for up to 122 minutes in healthy babies (Patrick et al., Obstet Gynecol 1980). The rhythm comes from the pre-Bötzinger complex in the lower brainstem, discovered in rat brainstem slices in 1991 (Smith et al., Science) and identified in humans in 2011 (Schwarzacher et al., Brain). Why breathe fluid: the stretch that fetal breathing helps maintain is what makes the liquid-filled lungs grow, and sustained under-expansion causes pulmonary hypoplasia (Harding & Hooper 1996). What turns it down: a low maternal blood alcohol level (Fox 1978) and nicotine rather than carbon monoxide (Manning & Feyerabend 1976). Why the biophysical profile waits 30 minutes for one 30-second breathing episode (ACOG PB 229). After birth: apnoea of prematurity in nearly all babies born before 29 weeks (AAP 2016); 26% lower brainstem serotonin in SIDS (Duncan, JAMA 2010); and in 20.7 million US births any smoking in pregnancy more than doubled sudden unexpected infant death (aOR 2.44), with quitting lowering the odds (Anderson, Pediatrics 2019). AAP 2022 safe sleep.",
+ "action": "Check the two places your baby's breathing will depend on things you control. The air: make the house and car smoke-free, set a rule for visitors, and if anyone in the household smokes, make a quit plan with a doctor or quitline today. The sleep spot: start a nursery page in the Day 61 pregnancy file and write at the top — back, flat, bare, their own space, in our room.",
+ "sources": [
+  "de Vries JI, Visser GH, Prechtl HF. The emergence of fetal behaviour. I. Qualitative aspects. Early Hum Dev 1982;7:301–322. https://pubmed.ncbi.nlm.nih.gov/7169027/",
+  "de Vries JI, Visser GH, Prechtl HF. The emergence of fetal behaviour. II. Quantitative aspects. Early Hum Dev 1985;12:99–120. https://pubmed.ncbi.nlm.nih.gov/3905353/",
+  "Patrick J, Challis J. Measurement of human fetal breathing movements in healthy pregnancies using a real-time scanner. Semin Perinatol 1980;4:275–286. https://pubmed.ncbi.nlm.nih.gov/7001636/",
+  "Patrick J, Campbell K, Carmichael L, Natale R, Richardson B. Patterns of human fetal breathing during the last 10 weeks of pregnancy. Obstet Gynecol 1980;56:24–30. https://pubmed.ncbi.nlm.nih.gov/7383483/",
+  "Smith JC, Ellenberger HH, Ballanyi K, Richter DW, Feldman JL. Pre-Bötzinger complex: a brainstem region that may generate respiratory rhythm in mammals. Science 1991;254:726–729. https://pubmed.ncbi.nlm.nih.gov/1683005/",
+  "Schwarzacher SW, Rüb U, Deller T. Neuroanatomical characteristics of the human pre-Bötzinger complex and its involvement in neurodegenerative brainstem diseases. Brain 2011;134:24–35. https://pubmed.ncbi.nlm.nih.gov/21115469/",
+  "Harding R, Hooper SB. Regulation of lung expansion and lung growth before birth. J Appl Physiol 1996;81:209–224. https://pubmed.ncbi.nlm.nih.gov/8828667/",
+  "Fox HE, Steinbrecher M, Pessel D, Inglis J, Medvid L, Angel E. Maternal ethanol ingestion and the occurrence of human fetal breathing movements. Am J Obstet Gynecol 1978;132:354–358. https://pubmed.ncbi.nlm.nih.gov/707578/",
+  "Manning FA, Feyerabend C. Cigarette smoking and fetal breathing movements. Br J Obstet Gynaecol 1976;83:262–270. https://pubmed.ncbi.nlm.nih.gov/1268133/",
+  "Eriksen PS, Gennser G, Löfgren O, Nilsson K. Acute effects of maternal smoking on fetal breathing and movements. Obstet Gynecol 1983;61:367–372. https://pubmed.ncbi.nlm.nih.gov/6823380/",
+  "Manning FA, Platt LD, Sipos L. Antepartum fetal evaluation: development of a fetal biophysical profile. Am J Obstet Gynecol 1980;136:787–795.",
+  "ACOG Practice Bulletin No. 229. Antepartum Fetal Surveillance. Obstet Gynecol 2021;137:e116–e127.",
+  "Eichenwald EC; AAP Committee on Fetus and Newborn. Apnea of Prematurity. Pediatrics 2016;137:e20153757. https://pubmed.ncbi.nlm.nih.gov/26628729/",
+  "Duncan JR, Paterson DS, Hoffman JM, et al. Brainstem serotonergic deficiency in sudden infant death syndrome. JAMA 2010;303:430–437. https://pubmed.ncbi.nlm.nih.gov/20124538/",
+  "Anderson TM, Lavista Ferres JM, Ren SY, et al. Maternal smoking before and during pregnancy and the risk of sudden unexpected infant death. Pediatrics 2019;143:e20183325. https://pubmed.ncbi.nlm.nih.gov/30858347/",
+  "Moon RY, Carlin RF, Hand I; AAP Task Force on SIDS and Committee on Fetus and Newborn. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. Pediatrics 2022;150:e2022057990."
+ ],
+ "audio": "audio/day106.mp3",
+ "bytes": 5477037,
+ "seconds": 1369,
+ "sha256": "540925c01dfae243762cef0490d56ab1d2fea79926f80ebafbba559eb8f17970",
+ "added": "2026-12-06T15:43:13Z"
+}
