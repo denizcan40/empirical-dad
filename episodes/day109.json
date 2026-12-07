@@ -1,0 +1,26 @@
+{
+ "n": 109,
+ "key": "day109",
+ "title": "Day 109 · Week 15, Day 4 — Adventure: the dive trip — why the fetus has no bubble filter, the sheep at forty-nine metres, why scuba waits and snorkelling doesn't, the lifejacket that halves drowning, and the eighteen-hour rule for your flight home",
+ "week": "Week 15, Day 4",
+ "summary": "A fetus's circulation bypasses the lungs through the foramen ovale and ductus arteriosus, so the lung filter that traps a diver's venous bubbles doesn't exist for your baby. Pregnant sheep and goats decompressed from 49 m had bubbles in the fetal circulation even when the mother had no symptoms; human data are two small surveys that can't settle the question, and ACOG says scuba should be avoided throughout pregnancy. Diving before a positive test is not, on the evidence, a reason to end a pregnancy. Snorkelling is fine; jet skis and water skiing wait; on boats, a lifejacket was associated with half the drowning risk. For the father: decompression illness needing recompression in about 0.41 per 10,000 recreational dives, a patent foramen ovale in one adult in four, and DAN's 12- and 18-hour surface intervals before flying.",
+ "action": "On the travel page of the pregnancy file, add three lines: she snorkels but doesn't scuba (and note any dives before the positive test, with dates and depths); a lifejacket that fits her for every boat; and, if you dive, insurance covering recompression and a last dive at least 18 hours before the flight home.",
+ "sources": [
+  "Vann RD, Butler FK, Mitchell SJ, Moon RE. Decompression illness. Lancet 2011;377:153-64.",
+  "Powell MR, Smith MT. Fetal and maternal bubbles detected noninvasively in sheep and goats following hyperbaric decompression. Undersea Biomed Res 1985;12:59-67.",
+  "Bolton ME. Scuba diving and fetal well-being: a survey of 208 women. Undersea Biomed Res 1980;7:183-9.",
+  "St Leger Dowse M, Gunby A, Moncad R, Fife C, Bryson P. Scuba diving and pregnancy: can we determine safe limits? J Obstet Gynaecol 2006;26:509-13.",
+  "Camporesi EM. Diving and pregnancy. Semin Perinatol 1996;20:292-302.",
+  "American College of Obstetricians and Gynecologists. Physical activity and exercise during pregnancy and the postpartum period. Committee Opinion No. 804. Obstet Gynecol 2020;135:e178-88.",
+  "MotherToBaby (Organization of Teratology Information Specialists). Exercise. Fact sheet, 2024 (NCBI Bookshelf NBK582697).",
+  "Cummings P, Mueller BA, Quan L. Association between wearing a personal floatation device and death by drowning among recreational boaters: a matched cohort analysis of United States Coast Guard data. Inj Prev 2011;17:156-9.",
+  "Hubbard M, Davis FM, Malcolm K, Mitchell SJ. Decompression illness and other injuries in a recreational dive charter operation. Diving Hyperb Med 2018;48:218-23.",
+  "Hagen PT, Scholz DG, Edwards WD. Incidence and size of patent foramen ovale during the first 10 decades of life: an autopsy study of 965 normal hearts. Mayo Clin Proc 1984;59:17-20.",
+  "Divers Alert Network. Guidelines for flying after diving (Flying After Diving Workshop, 2004)."
+ ],
+ "audio": "audio/day109.mp3",
+ "bytes": 5512077,
+ "seconds": 1378,
+ "sha256": "f176e7687377671b261dd70929d6c4b754a646e59a2148c794019fee16ddc2b0",
+ "added": "2026-12-07T20:17:11Z"
+}
