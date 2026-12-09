@@ -1,0 +1,27 @@
+{
+ "n": 110,
+ "key": "day110",
+ "title": "Day 110 · Week 15, Day 5 — Protocol: the second-trimester supplement check — the iodine cohort and the trial that found nothing, choline's twenty-six women, the omega-three trials that start before Day 140, and the ferritin test to ask for",
+ "week": "Week 15, Day 5",
+ "summary": "The second-trimester supplement check, building on the Day 33 label read. Iodine: in 1,040 British mothers (ALSPAC), first-trimester iodine below 150 µg/g creatinine was linked to ~60% higher odds of the child scoring in the lowest quarter for verbal IQ at 8 and reading at 9 (Bath, Lancet 2013), but a placebo-controlled trial of 832 mildly deficient women in India and Thailand found 200 µg/day made no difference to IQ or executive function at 5–6 (Gowachirapant 2017); the American Thyroid Association advises 150 µg/day as potassium iodide and staying below 500. Choline: AI 450 mg; a 26-woman controlled feeding trial found faster infant processing and better attention at age 7 with 930 vs 480 mg/day — interesting, unreplicated; a large egg has ~147 mg. Omega-3: Cochrane 2018 found fewer early preterm births, but ORIP (5,544 pregnancies) found no benefit in well-nourished Australian women while ADORE (1,100 women) roughly halved early preterm birth on 1,000 mg DHA only in women with low baseline DHA; both started before 20 weeks. Iron deficiency climbs from ~7% to 14% to 30% across trimesters; ask for ferritin with the 24–28-week blood count. Out of the cupboard: retinol-form vitamin A above 10,000 IU and high-dose biotin, which the FDA warns can distort blood tests. The father's job: the shopping, the routine and the label photos.",
+ "action": "Photograph the labels of the prenatal and every other supplement and put the photos in the pregnancy file from Day 61. Check four lines: iodine around 150 µg, iron around 27 mg, some choline, and vitamin A mostly as beta-carotene. Add two questions for the next visit: given how much fish she eats in a typical week, should she add DHA, and how much? And can ferritin be checked with the 24–28-week bloods?",
+ "sources": [
+  "NIH Office of Dietary Supplements. Iodine — Fact Sheet for Health Professionals; Choline — Fact Sheet for Health Professionals. https://ods.od.nih.gov/factsheets/Iodine-HealthProfessional/ ; https://ods.od.nih.gov/factsheets/Choline-HealthProfessional/",
+  "Bath SC, Steer CD, Golding J, Emmett P, Rayman MP. Effect of inadequate iodine status in UK pregnant women on cognitive outcomes in their children: results from the Avon Longitudinal Study of Parents and Children (ALSPAC). Lancet 2013;382:331–337. https://pubmed.ncbi.nlm.nih.gov/23706508/",
+  "Gowachirapant S, Jaiswal N, Melse-Boonstra A, et al. Effect of iodine supplementation in pregnant women on child neurodevelopment: a randomised, double-blind, placebo-controlled trial. Lancet Diabetes Endocrinol 2017;5:853–863. https://pubmed.ncbi.nlm.nih.gov/29030199/",
+  "Alexander EK, Pearce EN, Brent GA, et al. 2017 Guidelines of the American Thyroid Association for the Diagnosis and Management of Thyroid Disease During Pregnancy and the Postpartum. Thyroid 2017;27:315–389. https://pubmed.ncbi.nlm.nih.gov/28056690/",
+  "Caudill MA, Strupp BJ, Muscalu L, Nevins JEH, Canfield RL. Maternal choline supplementation during the third trimester of pregnancy improves infant information processing speed: a randomized, double-blind, controlled feeding study. FASEB J 2018;32:2172–2180. https://pubmed.ncbi.nlm.nih.gov/29217669/",
+  "Bahnfleth CL, Strupp BJ, Caudill MA, Canfield RL. Prenatal choline supplementation improves child sustained attention: a 7-year follow-up of a randomized controlled feeding trial. FASEB J 2022;36:e22054. https://pubmed.ncbi.nlm.nih.gov/34962672/",
+  "Middleton P, Gomersall JC, Gould JF, Shepherd E, Olsen SF, Makrides M. Omega-3 fatty acid addition during pregnancy. Cochrane Database Syst Rev 2018;11:CD003402.",
+  "Makrides M, Best K, Yelland L, et al. A randomized trial of prenatal n-3 fatty acid supplementation and preterm delivery. N Engl J Med 2019;381:1035–1045. https://pubmed.ncbi.nlm.nih.gov/31509674/",
+  "Carlson SE, Gajewski BJ, Valentine CJ, et al. Higher dose docosahexaenoic acid supplementation during pregnancy and early preterm birth: a randomised, double-blind, adaptive-design superiority trial. EClinicalMedicine 2021;36:100905. https://pubmed.ncbi.nlm.nih.gov/34308309/",
+  "ACOG Practice Bulletin No. 233. Anemia in Pregnancy. Obstet Gynecol 2021;138:e55–e64.",
+  "Rothman KJ, Moore LL, Singer MR, et al. Teratogenicity of high vitamin A intake. N Engl J Med 1995;333:1369–1373.",
+  "US Food and Drug Administration. Biotin interference with troponin lab tests — assays subject to biotin interference (and linked safety communication). https://www.fda.gov/medical-devices/in-vitro-diagnostics/biotin-interference-troponin-lab-tests-assays-subject-biotin-interference"
+ ],
+ "audio": "audio/day110.mp3",
+ "bytes": 5617005,
+ "seconds": 1404,
+ "sha256": "ab3bb34a316a32a7d78ee2535e37c2bf975fd0cc816943cf7ad411afcf9a3d14",
+ "added": "2026-12-09T22:17:38Z"
+}
