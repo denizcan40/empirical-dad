@@ -1,0 +1,29 @@
+{
+ "n": 112,
+ "key": "day112",
+ "title": "Day 112 · Week 16, Day 0 — Body: the skin — fingerprints fixed this month, the Turing waves that draw them, the downy coat and the cheesy varnish, the barrier that matures at thirty-seven weeks, and the first bath that waits a day",
+ "week": "Week 16, Day 0",
+ "summary": "Your baby's skin at sixteen weeks is a few cells thick under a temporary periderm, translucent and almost fat-free. Fingerprint ridges form between roughly the tenth and sixteenth weeks, so they are being fixed now: a 2023 Cell study showed ridges are cut-short hair follicles spaced by a Turing system (EDAR, WNT, BMP), with the pattern set where waves from a few starting points on each fingertip collide. Identical twins differ in detail but share the overall print type about 74% of the time against 32% for non-identical twins, and 43 genetic regions linked to print type mostly shape the limbs. Lanugo comes over the next weeks; vernix, about 80% water at birth, cleanses, moisturises and defends. In seventy newborns, skin was an effective barrier from 37 weeks but leaky at 32 weeks or less, catching up within about two weeks of birth. Early fetal wounds heal without scars. WHO advises delaying the first bath at least 24 hours; two hospital before-and-after studies linked a delayed bath to more exclusive breastfeeding and, in one, less low temperature and low blood sugar. The first bath can be the father's job.",
+ "action": "Start a birth preferences page in the pregnancy file and write: first bath after at least 24 hours, given in the room, by me, with skin-to-skin straight afterwards. Add to the birthplace tour questions: what is your first-bath policy, and can the father give it?",
+ "sources": [
+  "Glover JD, Sudderick ZR, Shih BB, et al. The developmental basis of fingerprint pattern formation and variation. Cell 2023;186:940-956.e20.",
+  "Babler WJ. Embryologic development of epidermal ridges and their configurations. Birth Defects Orig Artic Ser 1991;27:95-112.",
+  "Bou Farah E, Beydoun K, Nasr L, et al. Dermatoglyphics and schizophrenia: a comprehensive review of neurodevelopmental biomarkers. World J Psychiatry 2025;15:112206.",
+  "Li J, Glover JD, Zhang H, et al. Limb development genes underlie variation in human fingerprint patterns. Cell 2022;185:95-112.e18.",
+  "Tao X, Chen X, Yang X, Tian J. Fingerprint recognition with identical twin fingerprints. PLoS One 2012;7:e35704.",
+  "Agustsson VI, Bjornsson PA, Fridriksdottir A, et al. Automated fingerprint analysis as a diagnostic tool for the genetic disorder Kabuki syndrome. Genet Med Open 2024;2:101884.",
+  "Hoath SB, Pickens WL, Visscher MO. The biology of vernix caseosa. Int J Cosmet Sci 2006;28:319-333.",
+  "Harpin VA, Rutter N. Barrier properties of the newborn infant's skin. J Pediatr 1983;102:419-425.",
+  "Larson BJ, Longaker MT, Lorenz HP. Scarless fetal wound healing: a basic science review. Plast Reconstr Surg 2010;126:1172-1180.",
+  "Moore AL, Marshall CD, Barnes LA, et al. Scarless wound healing: transitioning from fetal research to regenerative healing. Wiley Interdiscip Rev Dev Biol 2018;7:e309.",
+  "World Health Organization. Caring for newborns (Your life, your health). who.int.",
+  "Preer G, Pisegna JM, Cook JT, Henri AM, Philipp BL. Delaying the bath and in-hospital breastfeeding rates. Breastfeed Med 2013;8:485-490.",
+  "Warren S, Midodzi WK, Allwood Newhook LA, Murphy P, Twells L. Effects of delayed newborn bathing on breastfeeding, hypothermia, and hypoglycemia. J Obstet Gynecol Neonatal Nurs 2020;49:181-189.",
+  "Mardmomen N, Foy V. Delayed newborn bathing: exploring social media trends, cultural perspectives, and dermatologic implications. Pediatr Dermatol 2026;43:1027-1031."
+ ],
+ "audio": "audio/day112.mp3",
+ "bytes": 5469165,
+ "seconds": 1367,
+ "sha256": "ecdea5c80ce27f5f0c5b86fb4bdabdcfdfbc1f6c2d6322ba03a576251853dbd1",
+ "added": "2026-12-10T20:03:57Z"
+}

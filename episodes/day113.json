@@ -1,0 +1,26 @@
+{
+ "n": 113,
+ "key": "day113",
+ "title": "Day 113 · Week 16, Day 1 — Brain: the folds — a smooth brain at sixteen weeks, the timetable of grooves, the exponent that forces folding, the gel brain that wrinkled in minutes, and the ventricle measurement on the anatomy scan",
+ "week": "Week 16, Day 1",
+ "summary": "At sixteen weeks the cerebral cortex is a smooth sheet with only the midline fissure and the start of the Sylvian fissure. Grooves appear in a fixed order (Chi, Dooling and Gilles 1977): inner grooves now, the central sulcus around twenty weeks, the smaller wrinkles in the third trimester; fetal MRI of 173 fetuses matched that timetable with about a week's lag. In 274 MRI scans of 113 extremely preterm babies, cortical surface area scaled with brain volume to the power 1.29, so the cortex must fold. Gel models from Tallinen and Mahadevan showed that a fast-expanding outer layer on a slower core buckles into brain-like folds, and a printed gel copy of a 22-week fetal brain wrinkled realistically within minutes; the current view is that biology biases where folds form and mechanics does the folding. Folding disorders are rare and mostly genetic. On the anatomy scan the atrium of the lateral ventricle is normally under 10 mm; in 699 fetuses with isolated mild ventriculomegaly (10-15 mm), 7.9% had developmental delay. From birth to two, cortical surface area rises 114.6%.",
+ "action": "Put the anatomy-scan date (or the week to book it, 18-22 weeks) in both calendars with the morning blocked for you, and add a line under it in the pregnancy file: ask whether the head views, including the ventricles and cerebellum, were normal, and ask for the number if anything was outside the range.",
+ "sources": [
+  "Chi JG, Dooling EC, Gilles FH. Gyral development of the human brain. Ann Neurol 1977;1:86-93.",
+  "Garel C, Chantrel E, Brisse H, et al. Fetal cerebral cortex: normal gestational landmarks identified using prenatal MR imaging. AJNR Am J Neuroradiol 2001;22:184-189.",
+  "Kapellou O, Counsell SJ, Kennea N, et al. Abnormal cortical development after premature birth shown by altered allometric scaling of brain growth. PLoS Med 2006;3:e265.",
+  "Tallinen T, Chung JY, Biggins JS, Mahadevan L. Gyrification from constrained cortical expansion. Proc Natl Acad Sci U S A 2014;111:12667-12672.",
+  "Tallinen T, Chung JY, Rousseau F, Girard N, Lefèvre J, Mahadevan L. On the growth and form of cortical convolutions. Nat Phys 2016;12:588-593.",
+  "Garcia KE, Kroenke CD, Bayly PV. Mechanics of cortical folding: stress, growth and stability. Philos Trans R Soc Lond B Biol Sci 2018;373:20170321.",
+  "Hou J, Wu Z, Jiang K, et al. Biophysical modeling of anatomically realistic prenatal cortical folding development. Nat Commun 2026;17:8711.",
+  "International Society of Ultrasound in Obstetrics and Gynecology. Sonographic examination of the fetal central nervous system: guidelines for performing the 'basic examination' and the 'fetal neurosonogram'. Ultrasound Obstet Gynecol 2007;29:109-116.",
+  "Paladini D, Malinger G, Birnbaum R, et al. ISUOG Practice Guidelines (updated): sonographic examination of the fetal central nervous system. Part 2: performance of targeted neurosonography. Ultrasound Obstet Gynecol 2021;57:661-671.",
+  "Pagani G, Thilaganathan B, Prefumo F. Neurodevelopmental outcome in isolated mild fetal ventriculomegaly: systematic review and meta-analysis. Ultrasound Obstet Gynecol 2014;44:254-260.",
+  "Lyall AE, Shi F, Geng X, et al. Dynamic development of regional cortical thickness and surface area in early childhood. Cereb Cortex 2015;25:2204-2212."
+ ],
+ "audio": "audio/day113.mp3",
+ "bytes": 4913325,
+ "seconds": 1228,
+ "sha256": "40e9479ca3020b1a7d74a35f8f903b8457471c8322e3460b4e992c422669444a",
+ "added": "2026-12-10T20:03:58Z"
+}
