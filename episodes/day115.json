@@ -1,0 +1,25 @@
+{
+ "n": 115,
+ "key": "day115",
+ "title": "Day 115 · Week 16, Day 3 — Parents: the feeding plan for two — the sixty percent who stop earlier than they wanted, what PROBIT proved, the two-hour class that took initiation from 41 to 74 percent, four father trials and a meta-analysis, and why fed is the floor",
+ "week": "Week 16, Day 3",
+ "summary": "Most American mothers start breastfeeding (86.1% of babies born in 2023), but exclusivity falls to 48.5% at three months and 29.8% at six, and about 60% of mothers who stop do so earlier than they wanted, mostly over lactation difficulties, worries about intake and weight, illness or medicines, and pumping. The AAP recommends about six months of exclusive breastfeeding; the Lancet 2016 series and the PROBIT cluster-randomised trial show real but modest benefits (fewer gut infections and less eczema, no effect on respiratory infections). Trials that taught fathers (Baltimore, Naples, Perth, Toronto) raised initiation and duration and cut perceived milk insufficiency; a meta-analysis of eight studies found exclusive breastfeeding at six months roughly doubled and lactation problems cut to about a quarter. The practical version: know what normal looks like, have the lactation-support number before the birth, take everything that isn't feeding, share pumping, and protect her sleep. The plan is hers, and fed is the floor.",
+ "action": "Ask your partner one open question this week: how is she thinking about feeding, and what would she want you to do in the first few days? Listen and write it down. Then find the lactation-support contact at your chosen hospital or birth centre (including weekends and after discharge) and add it under 'feeding' in the pregnancy file from Day 61; if a breastfeeding session for partners is offered, book it for both of you.",
+ "sources": [
+  "Centers for Disease Control and Prevention. Results: Breastfeeding Rates, National Immunization Survey, births in 2023. https://www.cdc.gov/breastfeeding/data/nis_data/results.html",
+  "Odom EC, Li R, Scanlon KS, Perrine CG, Grummer-Strawn L. Reasons for earlier than desired cessation of breastfeeding. Pediatrics 2013;131:e726-e732.",
+  "Meek JY, Noble L; Section on Breastfeeding. Policy statement: Breastfeeding and the use of human milk. Pediatrics 2022;150:e2022057988.",
+  "Victora CG, Bahl R, Barros AJ, et al. Breastfeeding in the 21st century: epidemiology, mechanisms, and lifelong effect. Lancet 2016;387:475-490.",
+  "Kramer MS, Chalmers B, Hodnett ED, et al. Promotion of Breastfeeding Intervention Trial (PROBIT): a randomized trial in the Republic of Belarus. JAMA 2001;285:413-420.",
+  "Wolfberg AJ, Michels KB, Shields W, O'Campo P, Bronner Y, Bienstock J. Dads as breastfeeding advocates: results from a randomized controlled trial of an educational intervention. Am J Obstet Gynecol 2004;191:708-712.",
+  "Pisacane A, Continisio GI, Aldinucci M, D'Amora S, Continisio P. A controlled trial of the father's role in breastfeeding promotion. Pediatrics 2005;116:e494-e498.",
+  "Maycock B, Binns CW, Dhaliwal S, et al. Education and support for fathers improves breastfeeding rates: a randomized controlled trial. J Hum Lact 2013;29:484-490.",
+  "Abbass-Dick J, Stern SB, Nelson LE, Watson W, Dennis CL. Coparenting breastfeeding support and exclusive breastfeeding: a randomized controlled trial. Pediatrics 2015;135:102-110.",
+  "Mahesh PKB, Gunathunga MW, Arnold SM, et al. Effectiveness of targeting fathers for breastfeeding promotion: systematic review and meta-analysis. BMC Public Health 2018;18:1140."
+ ],
+ "audio": "audio/day115.mp3",
+ "bytes": 5069997,
+ "seconds": 1267,
+ "sha256": "450b4051d8d9158ce3981ab983d732f2e050435fd97c2691f19141361d1917df",
+ "added": "2026-12-11T20:17:16Z"
+}

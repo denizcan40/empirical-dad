@@ -1,0 +1,23 @@
+{
+ "n": 114,
+ "key": "day114",
+ "title": "Day 114 · Week 16, Day 2 — Physiology: quickening — a baby that has moved since Day 53, the first flutter at nineteen weeks or seventeen, the one movement in three she feels, the placenta that muffles them, and why your hand comes later",
+ "week": "Week 16, Day 2",
+ "summary": "Quickening is not the start of movement: ultrasound studies from Groningen show the fetus moving from about seven and a half weeks, with about sixteen distinct movement patterns by fifteen weeks. In two hundred accurately dated pregnancies, first movements were felt at a mean of 19.0 weeks in a first pregnancy (range 15-22) and 17.4 weeks in a later one (range 14-22), too variable to date a pregnancy. When ultrasound runs alongside the mother's reports, she feels about 37% of all movements and only 15% of isolated limb movements; an anterior placenta or higher maternal weight makes reported decreased movements about twice as likely. There is no good data on when a partner first feels movement from the outside. The NHS rules: expect first movements between 16 and 24 weeks, tell the midwife if none by 24 weeks, from then on call immediately about any reduction or change, and do not use a home doppler.",
+ "action": "Ask your partner tonight whether she has felt anything yet, even something she was unsure about. If yes, record the date, location and feel under a new 'movements' line in the pregnancy file from Day 61; if not, note two items: ask at the anatomy scan whether the placenta is anterior or posterior, and Day 168 (24 weeks) as the point by which movements should be felt.",
+ "sources": [
+  "de Vries JI, Visser GH, Prechtl HF. The emergence of fetal behaviour. I. Qualitative aspects. Early Hum Dev 1982;7:301-322.",
+  "de Vries JI, Visser GH, Prechtl HF. The emergence of fetal behaviour. II. Quantitative aspects. Early Hum Dev 1985;12:99-120.",
+  "O'Dowd MJ, O'Dowd TM. Quickening - a re-evaluation. Br J Obstet Gynaecol 1985;92:1037-1039.",
+  "Schmidt W, Cseh I, Hara K, Kubli F. Maternal perception of fetal movements and real-time ultrasound findings. J Perinat Med 1984;12:313-318.",
+  "Hara K, Jimbo T. Quantitative studies on maternal perception of fetal movement with two ultrasonic real-time scanners. Nihon Sanka Fujinka Gakkai Zasshi 1984;36:1907-1912.",
+  "Tuffnell DJ, Cartmill RS, Lilford RJ. Fetal movements; factors affecting their perception. Eur J Obstet Gynecol Reprod Biol 1991;39:165-167.",
+  "NHS. Your baby's movements. https://www.nhs.uk/pregnancy/keeping-well/your-babys-movements/",
+  "Blackstone W. Commentaries on the Laws of England, Book 1. Oxford: Clarendon Press, 1765."
+ ],
+ "audio": "audio/day114.mp3",
+ "bytes": 4812525,
+ "seconds": 1203,
+ "sha256": "b51a9f1ccd01ae6fecc8ae7d2fc32cbc1929c9449dd1fc100e9e533c43a61fd7",
+ "added": "2026-12-11T20:17:15Z"
+}
