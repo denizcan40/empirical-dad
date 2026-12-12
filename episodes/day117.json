@@ -1,0 +1,24 @@
+{
+ "n": 117,
+ "key": "day117",
+ "title": "Day 117 · Week 16, Day 5 — Protocol: the warning-signs card — the four in five deaths judged preventable, the half that come after the first week, the three delays, fifteen signs in five families, and the sentence to say when you call",
+ "week": "Week 16, Day 5",
+ "summary": "Pregnancy-related deaths are rare but not zero: in the CDC's pooled maternal mortality review data for 2017–2019 (1,018 deaths, 36 states), 84.2% were judged preventable, and more than half happened after the first week following the birth (23.3% at 7–42 days, 30.0% at 43–365 days). The leading causes were mental health conditions (22.7%), haemorrhage (13.7%), cardiac and coronary conditions (12.8%), infection (9.2%), clots (8.7%) and cardiomyopathy (8.5%). Thaddeus and Maine's three delays (deciding to seek care, reaching care, receiving adequate care) show where time is lost; the first is the one a household controls. The episode groups the CDC Hear Her campaign's fifteen urgent maternal warning signs into five families: head and eyes (preeclampsia: ≥140/90 from 20 weeks, severe ≥160/110, headache, vision changes), chest and legs (heart and clots: about 4.3 times the usual risk, about five times higher postpartum than antepartum), bleeding, fluid and pain from below (including preterm labour signs), whole body and baby (fever ≥38 °C, severe vomiting, exhaustion, reduced movements later), and the mind. The script for every call: she is N weeks pregnant or had a baby N weeks ago, the symptom, when it started. The household rule: if either of you is worried, you call.",
+ "action": "Make the warning-signs card: two numbers at the top (her practice's or hospital's urgent line, noting whether it works at night, and the emergency number), the fifteen signs under five families, and the sentence — 'She is N weeks pregnant / had a baby N weeks ago; here is the symptom; it started at…'. Put it on the fridge, in the pregnancy file from Day 61 and in both phones, read it aloud together once, and agree: if either of us is worried, we call.",
+ "sources": [
+  "Centers for Disease Control and Prevention. Pregnancy-Related Deaths: Data From Maternal Mortality Review Committees in 36 US States, 2017–2019. https://www.cdc.gov/maternal-mortality/php/data-research/mmrc-2017-2019.html",
+  "Thaddeus S, Maine D. Too far to walk: maternal mortality in context. Soc Sci Med 1994;38:1091-1110.",
+  "Centers for Disease Control and Prevention. Hear Her: Urgent Maternal Warning Signs and Symptoms. https://www.cdc.gov/hearher/maternal-warning-signs/",
+  "American College of Obstetricians and Gynecologists. Gestational Hypertension and Preeclampsia: ACOG Practice Bulletin, Number 222. Obstet Gynecol 2020;135:e237-e260. (Summary: Am Fam Physician 2019;100:649-650.)",
+  "Heit JA, Kobbervig CE, James AH, Petterson TM, Bailey KR, Melton LJ. Trends in the incidence of venous thromboembolism during pregnancy or postpartum: a 30-year population-based study. Ann Intern Med 2005;143:697-706.",
+  "Eunice Kennedy Shriver National Institute of Child Health and Human Development. What are the symptoms of preterm labor? https://www.nichd.nih.gov/health/topics/preterm/conditioninfo/symptoms",
+  "Dazzi T, Gribble R, Wessely S, Fear NT. Does asking about suicide and related behaviours induce suicidal ideation? What is the evidence? Psychol Med 2014;44:3361-3363.",
+  "Health Resources and Services Administration. National Maternal Mental Health Hotline, 1-833-TLC-MAMA (1-833-852-6262).",
+  "988 Suicide and Crisis Lifeline. https://988lifeline.org/"
+ ],
+ "audio": "audio/day117.mp3",
+ "bytes": 4750701,
+ "seconds": 1188,
+ "sha256": "1b10c0884693638de2fb91614e52cf97c2cffee05ac3d404107dbb5d6d42a99c",
+ "added": "2026-12-12T20:12:22Z"
+}
