@@ -1,0 +1,24 @@
+{
+ "n": 119,
+ "key": "day119",
+ "title": "Day 119 · Week 17, Day 0 — Body: the cord — two arteries and a vein named backwards, the one baby in two hundred and thirty with a two-vessel cord, the neck loop a quarter of babies are born with, the rare true knot, and the minute after the birth that halves iron deficiency",
+ "week": "Week 17, Day 0",
+ "summary": "The umbilical cord grew from the embryo's connecting stalk and held the gut for several weeks; it normally has one vein (oxygen-rich blood to the baby) and two arteries (used blood back), named by direction relative to the heart, cushioned in Wharton's jelly, coiled and without pain nerves. Length grows throughout pregnancy, more slowly after 28 weeks (Naeye 1985, 35,779 cords), with a wide normal range. In high-risk pregnancies umbilical artery Doppler reduced perinatal deaths from 1.7% to 1.2% (Cochrane, Alfirevic 2017, 19 trials, 10,667 women). Single umbilical artery: 0.44% of births, isolated 0.37% (Murphy-Kaulbeck 2010, 203,240 births); anomalies 6.8× and chromosomal conditions 15.4× more common overall; isolated cases carry milder risks and usually mean extra growth scans. Nuchal cord rises from 5.8% at 20 weeks to 29.0% at 42 weeks without higher antepartum stillbirth (Larson 1997, 13,895 births). True knots: 0.26% (Porat 2025, 139,458 births), aOR 15.5 for perinatal death; the household protection is acting on reduced movements from about 24 weeks. Delayed clamping at term (Cochrane, McDonald 2013, 15 trials, 3,911 pairs): no rise in postpartum haemorrhage, higher newborn haemoglobin, iron deficiency at 3–6 months RR 2.65 with early clamping, phototherapy about 4.4% vs 2.7%. Preterm (Fogarty 2018, 18 trials, 2,834 infants): hospital mortality RR 0.68, NNT 33. WHO: not earlier than 1 minute; ACOG CO 814: at least 30–60 seconds in vigorous infants. Home care: dry, clean cord care; call for spreading redness, swelling, smell, pus, fever or poor feeding.",
+ "action": "On the birth preferences page from Day 112, add: if our baby is well, delay cord clamping for at least one minute, including at a caesarean, with skin-to-skin during that minute; and whether you want to cut the cord. Add a tour question: what is your standard cord-clamping practice, and does it change for a caesarean?",
+ "sources": [
+  "McDonald SJ, Middleton P, Dowswell T, Morris PS. Effect of timing of umbilical cord clamping of term infants on maternal and neonatal outcomes. Cochrane Database Syst Rev 2013;(7):CD004074.",
+  "Fogarty M, Osborn DA, Askie L, et al. Delayed vs early umbilical cord clamping for preterm infants: a systematic review and meta-analysis. Am J Obstet Gynecol 2018;218:1-18.",
+  "American College of Obstetricians and Gynecologists. Committee Opinion No. 814: Delayed Umbilical Cord Clamping After Birth. Obstet Gynecol 2020;136:e100-e106.",
+  "World Health Organization. Guideline: Delayed umbilical cord clamping for improved maternal and infant health and nutrition outcomes. Geneva: WHO; 2014.",
+  "Alfirevic Z, Stampalija T, Dowswell T. Fetal and umbilical Doppler ultrasound in high-risk pregnancies. Cochrane Database Syst Rev 2017;6:CD007529.",
+  "Murphy-Kaulbeck L, Dodds L, Joseph KS, Van den Hof M. Single umbilical artery risk factors and pregnancy outcomes. Obstet Gynecol 2010;116:843-850.",
+  "Larson JD, Rayburn WF, Harlan VL. Nuchal cord entanglements and gestational age. Am J Perinatol 1997;14:555-557.",
+  "Porat S, Kabiri D, Karavani G, et al. The impact of true knot of umbilical cord on obstetric outcomes—true or not? Arch Gynecol Obstet 2025;312:1175-1183.",
+  "Naeye RL. Umbilical cord length: clinical significance. J Pediatr 1985;107:278-281."
+ ],
+ "audio": "audio/day119.mp3",
+ "bytes": 4956045,
+ "seconds": 1239,
+ "sha256": "8db756638be2f9a90eda0d514e22df95126b79dcabdf0b230ed24fabf563ec89",
+ "added": "2026-12-13T20:10:36Z"
+}

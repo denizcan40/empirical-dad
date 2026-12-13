@@ -1,0 +1,25 @@
+{
+ "n": 118,
+ "key": "day118",
+ "title": "Day 118 · Week 16, Day 6 — Myths: the phone in her pocket, the microwave in the kitchen and the scanner at the airport — two families of radiation, the fifty-milligray line, eighty-three thousand children, and the cold spot in the lasagne",
+ "week": "Week 16, Day 6",
+ "summary": "Radiation fears in pregnancy sort into two families. Ionizing radiation (X-rays, CT, nuclear medicine) can damage DNA and depends on dose: CDC clinical guidance finds no detectable non-cancer effects below 100 mGy, and ACOG Committee Opinion 723 says exposure below 50 mGy has not been associated with fetal anomalies or pregnancy loss; natural background is about 3 mSv a year. Non-ionizing radiation (phones, Wi-Fi, microwaves, millimetre-wave airport scanners, ultrasound, MRI) cannot break chemical bonds; its only established effect is heating. Myth 1, phones: Divan 2008 (13,159 Danish children, recalled use, OR 1.80 for behaviour problems, authors flagged confounding); Birks 2017 (83,884 pairs, five cohorts, OR 1.11–1.28 for hyperactivity/inattention, likely confounding); the WHO-commissioned review by Johnson 2024 (18 studies) found no reliable effect on preterm birth (RR 1.14, 0.97–1.34) or low birth weight, at very low certainty. IARC Group 2B means limited evidence. Shielding belly bands have no evidence. Myth 2, microwaves: the FDA leakage limit is 5 mW/cm² at about 5 cm for the oven's life, falling to about a hundredth at 50 cm; food is not made radioactive; the real pregnancy risk is uneven heating, so reheat deli meats and leftovers to 74 °C/165 °F or steaming hot. Myth 3, airport scanners: US checkpoints use non-ionizing millimetre-wave scanners (thousands of times less energy than a phone); even X-ray security systems are limited to 0.25 µSv per screening, less than 42 minutes of ordinary living. Needed imaging should not be withheld in pregnancy; a chest X-ray gives the fetus 0.0005–0.01 mGy. Always say she is pregnant and how many weeks.",
+ "action": "Add an imaging rule to the summary page of the pregnancy file: say she is pregnant and how many weeks, ask whether ultrasound or MRI would answer the question, and do not refuse a scan she needs. Then agree a nightly time when both phones leave the bedroom.",
+ "sources": [
+  "American College of Obstetricians and Gynecologists. Committee Opinion No. 723: Guidelines for Diagnostic Imaging During Pregnancy and Lactation. Obstet Gynecol 2017;130:e210-e216.",
+  "Centers for Disease Control and Prevention. Radiation and Pregnancy: Information for Clinicians. https://www.cdc.gov/radiation-emergencies/hcp/clinical-guidance/pregnancy.html",
+  "Divan HA, Kheifets L, Obel C, Olsen J. Prenatal and postnatal exposure to cell phone use and behavioral problems in children. Epidemiology 2008;19:523-529.",
+  "Birks L, Guxens M, Papadopoulou E, et al. Maternal cell phone use during pregnancy and child behavioral problems in five birth cohorts. Environ Int 2017;104:122-131.",
+  "Johnson EE, Kenny RPW, Adesanya AM, et al. The effects of radiofrequency exposure on adverse female reproductive outcomes: a systematic review of human observational studies with dose-response meta-analysis. Environ Int 2024;190:108816.",
+  "Tsarna E, Reedijk M, Birks LE, et al. Associations of maternal cell-phone use during pregnancy with pregnancy duration and fetal growth in 4 birth cohorts. Am J Epidemiol 2019;188:1270-1280.",
+  "Baan R, Grosse Y, Lauby-Secretan B, et al. Carcinogenicity of radiofrequency electromagnetic fields. Lancet Oncol 2011;12:624-626.",
+  "U.S. Food and Drug Administration. Microwave Ovens (21 CFR 1030.10). https://www.fda.gov/radiation-emitting-products/resources-you-radiation-emitting-products/microwave-oven-radiation",
+  "U.S. Food and Drug Administration. Products for Security Screening of People. https://www.fda.gov/radiation-emitting-products/security-systems/products-security-screening-people",
+  "Centers for Disease Control and Prevention. Facts About Radiation from Airport Security Screening. https://www.cdc.gov/radiation-health/data-research/facts-stats/airport-security-screening.html"
+ ],
+ "audio": "audio/day118.mp3",
+ "bytes": 5452077,
+ "seconds": 1363,
+ "sha256": "b8ac1d5673ae04cce10b470451369265870f80504dadec930cd686143f9872ad",
+ "added": "2026-12-13T20:10:36Z"
+}
