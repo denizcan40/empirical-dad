@@ -1,0 +1,25 @@
+{
+ "n": 120,
+ "key": "day120",
+ "title": "Day 120 · Week 17, Day 1 — Brain: the stress shield — her cortisol at three times normal, the placental enzyme that lets through a thirteenth, the steroid shot built to slip past it, the liquorice that blocks it, and what the stress studies do and don't show",
+ "week": "Week 17, Day 1",
+ "summary": "Cortisol is a short-term tool, not a poison, and in a normal pregnancy her total cortisol climbs to about three times the non-pregnant level by the third trimester. The placenta shields your baby with an enzyme, 11β-HSD2, that converts most of it to inactive cortisone: direct fetal blood measurements put fetal cortisol about thirteen times lower than the mother's between 17 and 35 weeks, and the fetus already has its own independent stress response. Synthetic steroids slip past the enzyme, which is why a course before a preterm birth saves lives, while glycyrrhizin in real liquorice blocks it, and heavy intake was linked to lower IQ and more attention problems in a Finnish cohort. In large cohorts, severe, sustained anxiety in pregnancy goes with somewhat more behavioural problems at four, but much of that runs through the household after the birth and some through shared genes; mild everyday stress may even go with faster development. The shield is built for ordinary life: the thing to act on is severe, lasting anxiety and the load she carries.",
+ "action": "Check the kitchen, herbal teas and supplements for liquorice root (glycyrrhiza) and take anything she has daily out of rotation. Tonight ask: what's weighing on you most this week, and which part can I take? Take it, including the remembering. If the worry has been heavy for weeks, put the Day 80 screening questions on the next-visit list.",
+ "sources": [
+  "Jung C, Ho JT, Torpy DJ, et al. A longitudinal study of plasma and urinary cortisol in pregnancy and postpartum. J Clin Endocrinol Metab 2011;96(5):1533-1540.",
+  "Seckl JR, Benediktsson R, Lindsay RS, Brown RW. Placental 11 beta-hydroxysteroid dehydrogenase and the programming of hypertension. J Steroid Biochem Mol Biol 1995;55:447-455.",
+  "Gitau R, Cameron A, Fisk NM, Glover V. Fetal exposure to maternal cortisol. Lancet 1998;352:707-708.",
+  "Gitau R, Fisk NM, Teixeira JM, Cameron A, Glover V. Fetal hypothalamic-pituitary-adrenal stress responses to invasive procedures are independent of maternal responses. J Clin Endocrinol Metab 2001;86(1):104-109.",
+  "McGoldrick E, Stewart F, Parker R, Dalziel SR. Antenatal corticosteroids for accelerating fetal lung maturation for women at risk of preterm birth. Cochrane Database Syst Rev 2020;12:CD004454.",
+  "Räikkönen K, Martikainen S, Pesonen AK, et al. Maternal licorice consumption during pregnancy and pubertal, cognitive, and psychiatric outcomes in children. Am J Epidemiol 2017;185:317-328.",
+  "O'Connor TG, Heron J, Golding J, Beveridge M, Glover V. Maternal antenatal anxiety and children's behavioural/emotional problems at 4 years. Br J Psychiatry 2002;180:502-508.",
+  "O'Donnell KJ, Bugge Jensen A, Freeman L, et al. Maternal prenatal anxiety and downregulation of placental 11β-HSD2. Psychoneuroendocrinology 2012;37(6):818-826.",
+  "Rice F, Harold GT, Boivin J, et al. The links between prenatal stress and offspring development and psychopathology: disentangling environmental and inherited influences. Psychol Med 2010;40(2):335-345.",
+  "DiPietro JA, Novak MF, Costigan KA, Atella LD, Reusing SP. Maternal psychological distress during pregnancy in relation to child development at age two. Child Dev 2006;77:573-587."
+ ],
+ "audio": "audio/day120.mp3",
+ "bytes": 5437197,
+ "seconds": 1359,
+ "sha256": "e03d1f685baecc24aa4d957045333828acb25e1b3688dee9d0e5ef337a635062",
+ "added": "2026-12-14T20:05:47Z"
+}

@@ -1,0 +1,26 @@
+{
+ "n": 121,
+ "key": "day121",
+ "title": "Day 121 · Week 17, Day 2 — Physiology: her blood sugar — the insulin resistance the placenta builds on purpose, HAPO's twenty-three thousand women, the two trials that treated it, the drink at twenty-four weeks, and the ten-fold risk afterwards",
+ "week": "Week 17, Day 2",
+ "summary": "In the second half of pregnancy, placental hormones make her resistant to her own insulin so more glucose reaches your baby: in a clamp study, insulin sensitivity fell 56% by 36 weeks while insulin output rose three- to three-and-a-half-fold. When her pancreas can't keep up, that's gestational diabetes, now about 64 per 1,000 first births in the US. HAPO's 23,316 blinded women showed a smooth, threshold-free link between her glucose and large, high-insulin babies, because her glucose crosses the placenta and her insulin doesn't. Treatment trials (ACHOIS, Landon) cut serious complications, large babies, shoulder dystocia, caesareans and high blood pressure, and home monitoring is the core of it. Screening is recommended at 24 weeks or later (Day 168–196); the one-step test diagnoses twice as many women as the two-step without changing outcomes. Afterwards, gestational diabetes carries about 9.5 times the risk of type 2 diabetes, so the postnatal glucose test matters.",
+ "action": "On the Day 96 calendar, put a placeholder for the glucose test between Day 168 and Day 196. Add three questions for the next visit: one-step or two-step, does she fast, and how long to plan for. If fasting, book the earliest slot and drive her, with breakfast for afterwards. On the postnatal page, add: if diagnosed, glucose test 4–12 weeks after the birth.",
+ "sources": [
+  "Catalano PM, Tyzbir ED, Roman NM, Amini SB, Sims EA. Longitudinal changes in insulin release and insulin resistance in nonobese pregnant women. Am J Obstet Gynecol 1991;165(6 Pt 1):1667-1672.",
+  "Shah NS, Wang MC, Freaney PM, et al. Trends in gestational diabetes at first live birth by race and ethnicity in the US, 2011-2019. JAMA 2021;326(7):660-669.",
+  "HAPO Study Cooperative Research Group; Metzger BE, Lowe LP, Dyer AR, et al. Hyperglycemia and adverse pregnancy outcomes. N Engl J Med 2008;358(19):1991-2002.",
+  "Crowther CA, Hiller JE, Moss JR, et al. Effect of treatment of gestational diabetes mellitus on pregnancy outcomes. N Engl J Med 2005;352(24):2477-2486.",
+  "Landon MB, Spong CY, Thom E, et al. A multicenter, randomized trial of treatment for mild gestational diabetes. N Engl J Med 2009;361(14):1339-1348.",
+  "Burk J, Sweeting A. Glucose monitoring in the management of diabetes in pregnancy: a systematic review and meta-analysis. Pregnancy (Hoboken) 2026;2:e70214.",
+  "US Preventive Services Task Force. Screening for gestational diabetes: US Preventive Services Task Force recommendation statement. JAMA 2021;326(6):531-538.",
+  "Hillier TA, Pedula KL, Ogasawara KK, et al. A pragmatic, randomized clinical trial of gestational diabetes screening. N Engl J Med 2021;384(10):895-904.",
+  "American College of Obstetricians and Gynecologists. Practice Bulletin No. 190: Gestational diabetes mellitus. Obstet Gynecol 2018;131(2):e49-e64.",
+  "Shepherd E, Gomersall JC, Tieu J, et al. Combined diet and exercise interventions for preventing gestational diabetes mellitus. Cochrane Database Syst Rev 2017;11:CD010443.",
+  "Vounzoulaki E, Khunti K, Abner SC, et al. Progression to type 2 diabetes in women with a known history of gestational diabetes: systematic review and meta-analysis. BMJ 2020;369:m1361."
+ ],
+ "audio": "audio/day121.mp3",
+ "bytes": 5298477,
+ "seconds": 1325,
+ "sha256": "aeb4ced2c12f275ca86497bf59431a78e830a5ec6343d73e6e493c306c9d54a7",
+ "added": "2026-12-14T20:05:47Z"
+}
