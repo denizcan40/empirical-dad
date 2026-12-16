@@ -1,0 +1,29 @@
+{
+ "n": 124,
+ "key": "day124",
+ "title": "Day 124 · Week 17, Day 5 — Protocol: the safe-sleep setup — about 3,500 deaths a year and four in five away from a crib, the AAP's 2022 rules one by one, the bed-sharing studies that disagree and the sofa they agree on, six months of room-sharing and its cost in sleep, and the shopping list of things now banned from sale",
+ "week": "Week 17, Day 5",
+ "summary": "The sleep setup you choose in the second trimester is the one running at 3 a.m. About 3,500 US babies die in sleep-related deaths each year (SUID rate 93.6 per 100,000 births in 2024). In the CDC's registry of 4,861 deaths in 2020–2024, at least 73% had an unsafe sleep factor, 59% were sharing a surface, 78% had soft bedding and only 21% were in a crib, play yard or bassinet. The AAP's 2022 rules: back for every sleep; firm, flat, empty surface meeting the federal standard; wearable blanket; room-share without bed-sharing for at least six months; at least two months of any breastfeeding roughly halves risk; pacifier at sleep about halves the odds; no smoke, alcohol or drugs; no routine sleep in sitting devices; swaddle only on the back and stop at rolling; nothing weighted; no anti-SIDS devices. Bed-sharing: Carpenter (1,472 cases) found ~5× risk for breastfed babies under three months even without hazards; Blair (400 cases) found no clear overall risk without hazards but 18× on sofas or after alcohol. INSIGHT found room-sharing cost sleep and drifted into bed-sharing. Bumpers and inclined sleepers (83 and 97 deaths) are now banned from sale.",
+ "action": "In the pregnancy file's shopping page, add a 'sleep' section with three lists — Buy: one standard-compliant bassinet, crib or play yard with its own mattress, three fitted sheets, three newborn wearable blankets; Don't buy or accept: bumpers, inclined sleepers, positioners or wedges, nests or loungers, anything weighted, anything sold against SIDS; Rules: back, flat, empty, in our room. Measure the spot in your bedroom for the bassinet, and agree tonight: if either of us might fall asleep holding the baby, it won't be on the sofa.",
+ "sources": [
+  "Moon RY, Carlin RF, Hand I; Task Force on SIDS; Committee on Fetus and Newborn. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. Pediatrics 2022;150(1):e2022057990.",
+  "American Academy of Pediatrics. American Academy of Pediatrics updates safe sleep recommendations: back is best. News release, 2022.",
+  "Erck Lambert AB, Parks SE, Cottengim C, et al. Characteristics of sudden unexpected infant deaths — United States, 2020–2024. MMWR Morb Mortal Wkly Rep 2026;75(35):544-550.",
+  "Centers for Disease Control and Prevention. Trends in SUID rates by cause of death. cdc.gov, accessed 2026.",
+  "Malloy MH. Trends in postneonatal aspiration deaths and reclassification of sudden infant death syndrome: impact of the 'Back to Sleep' program. Pediatrics 2002;109(4):661-665.",
+  "Thompson JMD, Tanabe K, Moon RY, et al. Duration of breastfeeding and risk of SIDS: an individual participant data meta-analysis. Pediatrics 2017;140(5):e20171324.",
+  "Mitchell EA, Blair PS, L'Hoir MP. Should pacifiers be recommended to prevent sudden infant death syndrome? Pediatrics 2006;117(5):1755-1758.",
+  "Hauck FR, Omojokun OO, Siadaty MS. Do pacifiers reduce the risk of sudden infant death syndrome? A meta-analysis. Pediatrics 2005;116(5):e716-e723.",
+  "Anderson TM, Lavista Ferres JM, Ren SY, et al. Maternal smoking before and during pregnancy and the risk of sudden unexpected infant death. Pediatrics 2019;143(4):e20183325.",
+  "Pease AS, Fleming PJ, Hauck FR, et al. Swaddling and the risk of sudden infant death syndrome: a meta-analysis. Pediatrics 2016;137(6):e20153275.",
+  "Carpenter R, McGarvey C, Mitchell EA, et al. Bed sharing when parents do not smoke: is there a risk of SIDS? An individual level analysis of five major case-control studies. BMJ Open 2013;3(5):e002299.",
+  "Blair PS, Sidebotham P, Pease A, Fleming PJ. Bed-sharing in the absence of hazardous circumstances: is there a risk of sudden infant death syndrome? An analysis from two case-control studies conducted in the UK. PLoS One 2014;9(9):e107799.",
+  "Paul IM, Hohman EE, Loken E, et al. Mother-infant room-sharing and sleep outcomes in the INSIGHT study. Pediatrics 2017;140(1):e20170122.",
+  "Safe Sleep for Babies Act of 2021, Pub. L. 117-126 (2022); US Consumer Product Safety Commission, Crib bumpers business guidance (16 CFR part 1309)."
+ ],
+ "audio": "audio/day124.mp3",
+ "bytes": 6058221,
+ "seconds": 1514,
+ "sha256": "faa2779eb583093ad5ad73479e7b14c7fa38ad366c3fbb0341a7f01aa372c1c2",
+ "added": "2026-12-16T20:11:07Z"
+}

@@ -1,0 +1,27 @@
+{
+ "n": 125,
+ "key": "day125",
+ "title": "Day 125 · Week 17, Day 6 — Myths: she should avoid peanuts to spare the baby an allergy, the dog has to go before the baby comes, and heartburn means a hairy baby — the advice that was withdrawn, the trial that cut peanut allergy by over eighty percent, a million Swedish children and their dogs, and the one folk tale with data behind it",
+ "week": "Week 17, Day 6",
+ "summary": "Three myths about a baby's developing immune system and one about hair. Peanut avoidance in pregnancy was official advice in Britain (1998) and the US (2000) and was withdrawn by 2009. Jewish children in London had about ten times the peanut allergy of children in Israel, where babies eat peanut early; the LEAP trial of 640 high-risk babies cut peanut allergy at five from 13.7% to 1.9% (and 35.3% to 10.6% in sensitised babies). The EAT trial showed early introduction is hard to sustain at three months. Cochrane's review of five trials (952 women) found no protection from allergen avoidance in pregnancy and some nutritional risk; a cohort of 8,205 children found the lowest nut allergy where non-allergic mothers ate nuts often. Pets: a Swedish registry of over a million children linked a dog in the first year to 13% lower odds of school-age asthma and farm animals to about half; Amish farm children had a quarter of the Hutterites' asthma. Heartburn and hair: in one study of 64 women, 23 of 28 with moderate-to-severe heartburn had babies with average or more hair, and 10 of 12 without heartburn had babies with little or none — plausible, unconfirmed.",
+ "action": "Start a first-year page in the pregnancy file and write: 'Allergens: peanut and egg in early, around six months; if severe eczema, ask the pediatrician about starting at four to six months.' If you live with a dog, add the first three steps of the dog plan: where the baby's things will live, starting the dog on those rules now, and baby and dog never alone together.",
+ "sources": [
+  "Du Toit G, Katz Y, Sasieni P, et al. Early consumption of peanuts in infancy is associated with a low prevalence of peanut allergy. J Allergy Clin Immunol 2008;122(5):984-991.",
+  "Du Toit G, Roberts G, Sayre PH, et al. Randomized trial of peanut consumption in infants at risk for peanut allergy. N Engl J Med 2015;372(9):803-813.",
+  "Perkin MR, Logan K, Tseng A, et al. Randomized trial of introduction of allergenic foods in breast-fed infants. N Engl J Med 2016;374(18):1733-1743.",
+  "Togias A, Cooper SF, Acebal ML, et al. Addendum guidelines for the prevention of peanut allergy in the United States. J Allergy Clin Immunol 2017;139(1):29-44.",
+  "Kramer MS, Kakuma R. Maternal dietary antigen avoidance during pregnancy or lactation, or both, for preventing or treating atopic disease in the child. Cochrane Database Syst Rev 2022, Issue 3 (CD000133).",
+  "Frazier AL, Camargo CA Jr, Malspeis S, Willett WC, Young MC. Prospective study of peripregnancy consumption of peanuts or tree nuts by mothers and the risk of peanut or tree nut allergy in their offspring. JAMA Pediatr 2014;168(2):156-162.",
+  "Greer FR, Sicherer SH, Burks AW. The effects of early nutritional interventions on the development of atopic disease in infants and children. Pediatrics 2019;143(4):e20190281.",
+  "Fall T, Lundholm C, Örtqvist AK, et al. Early exposure to dogs and farm animals and the risk of childhood asthma. JAMA Pediatr 2015;169(11):e153219.",
+  "Hesselmar B, Hicke-Roberts A, Lundell AC, et al. Pet-keeping in early life reduces the risk of allergy in a dose-dependent fashion. PLoS One 2018;13(12):e0208472.",
+  "Stein MM, Hrusch CL, Gozdz J, et al. Innate immunity and asthma risk in Amish and Hutterite farm children. N Engl J Med 2016;375(5):411-421.",
+  "Costigan KA, Sipsma HL, DiPietro JA. Pregnancy folklore revisited: the case of heartburn and hair. Birth 2006;33(4):311-314.",
+  "Phupong V, Hanprasertpong T. Interventions for heartburn in pregnancy. Cochrane Database Syst Rev 2015;(9):CD011379."
+ ],
+ "audio": "audio/day125.mp3",
+ "bytes": 4948173,
+ "seconds": 1237,
+ "sha256": "7c59d7b85bc215a561dd8dbe6db94d8c41ead48f427b2777ced54f49132deaec",
+ "added": "2026-12-16T20:11:07Z"
+}
