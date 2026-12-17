@@ -1,0 +1,25 @@
+{
+ "n": 127,
+ "key": "day127",
+ "title": "Day 127 · Week 18, Day 1 — Brain: the first clock — a fetus with a day and a night by twenty weeks, the hormone of darkness that crosses the placenta, four sleep states at thirty-eight weeks, the rhythm handed back at birth, and the afternoon light that helps a newborn find the night",
+ "week": "Week 18, Day 1",
+ "summary": "Fetal movement showed no daily pattern at 13 weeks (7 pregnancies), but by 20–22 weeks (10 pregnancies) activity and breathing movements were lowest in the morning and highest in the evening and fetal heart rate lowest between midnight and 6 am (de Vries 1987). In the last ten weeks the fetal heart-rate rhythm is synchronised with the mother's rest-activity, heart rate, cortisol, temperature and melatonin (Mirmiran 2003). The master clock (suprachiasmatic nuclei) is present by mid-gestation (Rivkees 2003), and melatonin, made only at night, crosses the placenta: cord and maternal levels matched in 12 night births and rose together after a 3 mg dose in 33 caesareans (Okatani 1998). Organised fetal sleep and wake states (1F–4F) lock together only at 38–40 weeks (Nijhuis 1982). At birth the borrowed rhythm becomes ultradian; clear daily rhythms usually appear after about two months. Normal infant sleep averages 12.8 h (normal 9.7–15.9) with 0–3.4 night wakings under two months (Galland 2012); half of babies sleep midnight–5 am by 3 months and 10 pm–6 am by 5 months, and 21 of 75 did not by 12 months (Henderson 2010). Babies who slept best at night had more early-afternoon light (Harrison 2004, 56 infants); a Cochrane review of cycled light in 1,633 preterm infants is very uncertain (Morag 2024). Night breast milk carries melatonin that day milk does not (Illnerová 1993). The plan: days bright, nights dark and boring, and the father takes the early-evening shift.",
+ "action": "On the first-year page, under the allergen line, write: 'The clock: days bright and ordinary, nights dark and boring. Outside in daylight every day, early afternoon if possible. Night feeds in the dimmest light we can see by. The early-evening shift is mine.' Add a dim lamp or night light to the shopping list, and look at moving your shared evening time earlier so she gets dark, full nights.",
+ "sources": [
+  "de Vries JI, Visser GH, Mulder EJ, Prechtl HF. Diurnal and other variations in fetal movement and heart rate patterns at 20-22 weeks. Early Hum Dev 1987;15(6):333-348.",
+  "Mirmiran M, Maas YG, Ariagno RL. Development of fetal and neonatal sleep and circadian rhythms. Sleep Med Rev 2003;7(4):321-334.",
+  "Rivkees SA. Developing circadian rhythmicity in infants. Pediatr Endocrinol Rev 2003;1(1):38-45.",
+  "Okatani Y, Okamoto K, Hayashi K, Wakatsuki A, Tamura S, Sagara Y. Maternal-fetal transfer of melatonin in pregnant women near term. J Pineal Res 1998;25(3):129-134.",
+  "Nijhuis JG, Prechtl HF, Martin CB Jr, Bots RS. Are there behavioural states in the human fetus? Early Hum Dev 1982;6(2):177-195.",
+  "Galland BC, Taylor BJ, Elder DE, Herbison P. Normal sleep patterns in infants and children: a systematic review of observational studies. Sleep Med Rev 2012;16(3):213-222.",
+  "Henderson JM, France KG, Owens JL, Blampied NM. Sleeping through the night: the consolidation of self-regulated sleep across the first year of life. Pediatrics 2010;126(5):e1081-e1087.",
+  "Harrison Y. The relationship between daytime exposure to light and night-time sleep in 6-12-week-old infants. J Sleep Res 2004;13(4):345-352.",
+  "Morag I, Xiao YT, Bruschettini M. Cycled light in the intensive care unit for preterm and low birth weight infants. Cochrane Database Syst Rev 2024 (update of CD006982).",
+  "Illnerová H, Buresová M, Presl J. Melatonin rhythm in human milk. J Clin Endocrinol Metab 1993;77(3):838-841."
+ ],
+ "audio": "audio/day127.mp3",
+ "bytes": 5181933,
+ "seconds": 1295,
+ "sha256": "7d14de530e45bc780c8926097dcad9d9bf61bdc0cc54a5db8b0a38e770637ce5",
+ "added": "2026-12-17T20:09:31Z"
+}

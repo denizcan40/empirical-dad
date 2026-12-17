@@ -1,0 +1,30 @@
+{
+ "n": 126,
+ "key": "day126",
+ "title": "Day 126 · Week 18, Day 0 — Body: the heater your baby is building — brown fat, the half degree above her, the placental lock that keeps it off until birth, the eighty percent per degree, and the chest that keeps a newborn warm",
+ "week": "Week 18, Day 0",
+ "summary": "A fetus runs 0.3–0.5 °C warmer than its mother because it makes heat and can only shed it through the placenta, and placental signals (adenosine, prostaglandin E2) keep its own heat production switched off, probably to save oxygen (Asakura 2004). The heater is brown fat: mitochondria-dense cells that use uncoupling protein 1 to turn fuel straight into heat. Human fetal brown fat already contains mature brown adipocytes and UCP1 at 15–23 weeks (Velickovic 2014, four fetuses); infants have a classic interscapular brown-fat organ (Lidell 2013); adults keep a remnant (PET-CT: 7.5% of women, 3.1% of men; Cypess 2009). At birth a wet, small, poorly insulated baby who cannot shiver loses heat by evaporation, conduction, convection and radiation (WHO 1997). In 23,240 Nepali newborns, mild, moderate and severe hypothermia carried about 1.7, 4.7 and 23 times the 28-day mortality risk, about 80% more per degree lower (Mullany 2010), though cold often travels with infection and prematurity (Lunze 2013). What works: immediate drying, skin to skin (warmer, higher glucose, less crying in a 50-baby trial; about 0.3 °C warmer and more breastfeeding in a Cochrane review of 46 trials), kangaroo care for small babies (death RR 0.60, hypothermia RR 0.28), a father's chest after caesarean (less crying, earlier feeding cues in 29 babies), and no bath for 24 hours. At home the commoner error is overheating: one layer more than an adult, no hat indoors for sleep, check the neck not the hands.",
+ "action": "In the pregnancy file's birth page, write a 'warm chain' section: dry the baby at once and onto her chest skin to skin with a warm blanket over the back; if she can't, onto my bare chest and I stay awake; no first bath before 24 hours unless there's a medical reason. Add a room thermometer to the shopping list, and tell your partner about line two tonight.",
+ "sources": [
+  "Asakura H. Fetal and neonatal thermoregulation. J Nippon Med Sch 2004;71(6):360-370.",
+  "Lidell ME. Brown adipose tissue in human infants. Handb Exp Pharmacol 2019;251:107-123.",
+  "Velickovic K, Cvoro A, Srdic B, et al. Expression and subcellular localization of estrogen receptors α and β in human fetal brown adipose tissue. J Clin Endocrinol Metab 2014;99(1):151-159.",
+  "Lidell ME, Betz MJ, Dahlqvist Leinhard O, et al. Evidence for two types of brown adipose tissue in humans. Nat Med 2013;19(5):631-634.",
+  "Cypess AM, Lehman S, Williams G, et al. Identification and importance of brown adipose tissue in adult humans. N Engl J Med 2009;360(15):1509-1517.",
+  "World Health Organization. Thermal protection of the newborn: a practical guide. WHO/RHT/MSM/97.2. Geneva: WHO; 1997.",
+  "Mullany LC, Katz J, Khatry SK, et al. Risk of mortality associated with neonatal hypothermia in southern Nepal. Arch Pediatr Adolesc Med 2010;164(7):650-656.",
+  "Lunze K, Bloom DE, Jamison DT, Hamer DH. The global burden of neonatal hypothermia: systematic review of a major challenge for newborn survival. BMC Med 2013;11:24.",
+  "Christensson K, Siles C, Moreno L, et al. Temperature, metabolic adaptation and crying in healthy full-term newborns cared for skin-to-skin or in a cot. Acta Paediatr 1992;81(6-7):488-493.",
+  "Moore ER, Bergman N, Anderson GC, Medley N. Early skin-to-skin contact for mothers and their healthy newborn infants. Cochrane Database Syst Rev 2016;11:CD003519.",
+  "Conde-Agudelo A, Díaz-Rossello JL. Kangaroo mother care to reduce morbidity and mortality in low birthweight infants. Cochrane Database Syst Rev 2016;(8):CD002771.",
+  "Erlandsson K, Dsilna A, Fagerberg I, Christensson K. Skin-to-skin care with the father after cesarean birth and its effect on newborn crying and prefeeding behavior. Birth 2007;34(2):105-114.",
+  "Hölzl J, Trifonova I, Lauth W, Wald M. Preterm infants show significant differences in temperature regulation during skin-to-skin contact with their mother or father: a crossover observational trial. Acta Paediatr (PMID 42615517).",
+  "Moon RY, Carlin RF, Hand I; Task Force on Sudden Infant Death Syndrome. Sleep-related infant deaths: updated 2022 recommendations for reducing infant deaths in the sleep environment. Pediatrics 2022;150(1):e2022057990.",
+  "World Health Organization. WHO recommendations on postnatal care of the mother and newborn. Geneva: WHO; 2013."
+ ],
+ "audio": "audio/day126.mp3",
+ "bytes": 5859597,
+ "seconds": 1465,
+ "sha256": "2e745fefc94c067401ddfb947c58fed49ce690e33a6340eedb9328ba235c3904",
+ "added": "2026-12-17T20:09:31Z"
+}
