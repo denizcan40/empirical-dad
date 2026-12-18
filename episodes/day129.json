@@ -1,0 +1,25 @@
+{
+ "n": 129,
+ "key": "day129",
+ "title": "Day 129 · Week 18, Day 3 — Parents: the village — the relatives who kept children alive across forty-five studies and the line about fathers, the grandmother who shifts breastfeeding, the confinement month that didn't protect, who brings whooping cough home, and the door rules for a newborn",
+ "week": "Week 18, Day 3",
+ "summary": "Across 45 mostly natural-fertility populations, at least one relative besides the mother improved child survival in almost all studies; maternal grandmothers generally helped, paternal grandmothers varied, and fathers made a measurable difference in only about a third (Sear & Mace 2008). In rural Gambia 1950–74, mothers, maternal grandmothers and older sisters improved survival; fathers, grandfathers, paternal grandmothers and older brothers had no detectable effect (Sear 2002) — the relatives who did hands-on care mattered. Supportive or breastfeeding-experienced grandmothers made exclusive breastfeeding 1.6–12.4 times more likely in five of eight studies (Negin 2016). Informal support went with lower postnatal depression scores in 410 first-time mothers (Leahy-Warren 2012), but the Chinese confinement month was protective in only 8 of 16 studies, harmful in 4, partly through mother-in-law conflict (Wong & Fisher 2009). 206 studies of modern grandparenting give no simple verdict (Sadruddin 2019). Over two-thirds of identified sources of infant pertussis were immediate family, fathers 10% (Skoff 2015). Neonatal herpes is rare (6.0 per 100,000 in UK/Ireland; 4.5 per 10,000 in US Medicaid) but 81% of UK cases had mothers with no known history and 23.9% died (Dudley 2026; Mahant 2019); NHS: hand washing, no kissing with cold sores, kisses on top of the head. The father runs the village: jobs not visits, her call on who comes, and door rules.",
+ "action": "Start a 'Village' page in the pregnancy file with three lists. 'Help': each person likely to offer, with one specific job (meals, laundry, shopping, the dog, driving, holding the baby so she can sleep). 'Her call': ask her who she wants in the first two weeks, who later, and who not for a while, and write her answers in her words. 'Door rules': hands washed, nobody ill or with a cold sore, no kissing the baby's face, short visits, and her signal for ending a visit. Add: 'My family is mine to manage.'",
+ "sources": [
+  "Sear R, Mace R. Who keeps children alive? A review of the effects of kin on child survival. Evol Hum Behav 2008;29(1):1-18.",
+  "Sear R, Steele F, McGregor IA, Mace R. The effects of kin on child mortality in rural Gambia. Demography 2002;39(1):43-63.",
+  "Negin J, Coffman J, Vizintin P, Raynes-Greenow C. The influence of grandmothers on breastfeeding rates: a systematic review. BMC Pregnancy Childbirth 2016;16:91.",
+  "Leahy-Warren P, McCarthy G, Corcoran P. First-time mothers: social support, maternal parental self-efficacy and postnatal depression. J Clin Nurs 2012;21(3-4):388-397.",
+  "Wong J, Fisher J. The role of traditional confinement practices in determining postpartum depression in women in Chinese cultures: a systematic review of the English language evidence. J Affect Disord 2009;116(3):161-169.",
+  "Sadruddin AFA, Ponguta LA, Zonderman AL, Wiley KS, Grimshaw A, Panter-Brick C. How do grandparents influence child health and development? A systematic review. Soc Sci Med 2019;239:112476.",
+  "Skoff TH, Kenyon C, Cocoros N, et al. Sources of infant pertussis infection in the United States. Pediatrics 2015;136(4):635-641.",
+  "Mahant S, Hall M, Schondelmeyer AC, et al. Neonatal herpes simplex virus infection among Medicaid-enrolled children: 2009-2015. Pediatrics 2019;143(4):e20183233.",
+  "Dudley JRR, Shears A, Yan G, Heath PT, Ladhani SN, Ribeiro S, Fidler K. Herpes simplex virus disease in infants younger than 90 days: a British Paediatric Surveillance Unit study. Arch Dis Child 2026;111:423-429.",
+  "NHS. Neonatal herpes (herpes in a baby). https://www.nhs.uk/conditions/neonatal-herpes/"
+ ],
+ "audio": "audio/day129.mp3",
+ "bytes": 5401101,
+ "seconds": 1350,
+ "sha256": "2ad67ebead9086ef04781714b16a05dff1a814831f581ea7168eda56589f8b5a",
+ "added": "2026-12-18T20:04:49Z"
+}

@@ -1,0 +1,28 @@
+{
+ "n": 128,
+ "key": "day128",
+ "title": "Day 128 · Week 18, Day 2 — Physiology: her sleep — the sleep lab that saw the change at twelve weeks, the nose that blocks in one woman in five, the narrower throat and the snoring that starts in pregnancy, the legs that won't stay still, and what each of them can signal",
+ "week": "Week 18, Day 2",
+ "summary": "Home polysomnography in 33 women before and through pregnancy found more total sleep but less deep sleep and more waking by 11–12 weeks (Lee 2000); 45.7% of pregnant women report poor sleep quality (Sedov 2018). Pregnancy rhinitis affects about one woman in five and resolves after delivery; decongestant sprays should be limited to a few days (Ellegård). The upper airway narrows in the third trimester and snoring rises from 17% to 41%, falling back to 18% after birth (Izci 2006); obstructive sleep apnoea rose from 10.5% in the first trimester to 26.7% in the third in 105 women (Pien 2014). Pregnancy-onset, but not chronic, snoring was linked to gestational hypertension (OR 2.36) and preeclampsia (OR 1.59) in 1,719 women (O'Brien 2012); in nuMoM2b, objectively measured sleep-disordered breathing roughly doubled the odds of preeclampsia (aOR 1.94–1.95) against a 6% baseline, and raised the odds of gestational diabetes (Facco 2017). Restless legs affects about one in five pregnant women, climbing 8%→16%→22% by trimester and falling to 4% after delivery (Chen 2018); affected women had lower haemoglobin (Manconi 2004); the consensus guideline starts with non-drug measures and iron (Picchietti 2015). Leg-cramp remedies, including magnesium, rest on low- or very-low-certainty single trials (Cochrane, Luo 2020). The father is the only reliable witness to snoring, pauses and whether the snoring is new.",
+ "action": "Start a 'Nights' page in the pregnancy file. For seven nights, write one line each: snoring (none/soft/loud), any pauses, gasps or choking, restless legs, and roughly how many times she woke. At the top, answer: did she snore before this pregnancy? If there's new loud snoring or any pauses, add to the appointment question list: 'I've started snoring in pregnancy and my partner has heard pauses — worth looking into?' If her legs are restless, add: 'Have my iron stores (ferritin) been checked?'",
+ "sources": [
+  "Lee KA, Zaffke ME, McEnany G. Parity and sleep patterns during and after pregnancy. Obstet Gynecol 2000;95(1):14-18.",
+  "Sedov ID, Cameron EE, Madigan S, Tomfohr-Madsen LM. Sleep quality during pregnancy: a meta-analysis. Sleep Med Rev 2018;38:168-176.",
+  "Ellegård EK. Special considerations in the treatment of pregnancy rhinitis. Womens Health (Lond) 2005;1(1):105-114.",
+  "Ellegård EK. Pregnancy rhinitis. Immunol Allergy Clin North Am 2006;26(1):119-135.",
+  "Izci B, Vennelle M, Liston WA, Dundas KC, Calder AA, Douglas NJ. Sleep-disordered breathing and upper airway size in pregnancy and post-partum. Eur Respir J 2006;27(2):321-327.",
+  "Pien GW, Pack AI, Jackson N, Maislin G, Macones GA, Schwab RJ. Risk factors for sleep-disordered breathing in pregnancy. Thorax 2014;69(4):371-377.",
+  "O'Brien LM, Bullough AS, Owusu JT, et al. Pregnancy-onset habitual snoring, gestational hypertension, and preeclampsia: prospective cohort study. Am J Obstet Gynecol 2012;207(6):487.e1-9.",
+  "Facco FL, Parker CB, Reddy UM, et al. Association between sleep-disordered breathing and hypertensive disorders of pregnancy and gestational diabetes mellitus. Obstet Gynecol 2017;129(1):31-41.",
+  "Manconi M, Govoni V, De Vito A, et al. Restless legs syndrome and pregnancy. Neurology 2004;63(6):1065-1069.",
+  "Chen SJ, Shi L, Bao YP, et al. Prevalence of restless legs syndrome during pregnancy: a systematic review and meta-analysis. Sleep Med Rev 2018;40:43-54.",
+  "Hackethal S, Esteves AM, Riccardi S, Garbazza C, Manconi M. Restless legs syndrome during pregnancy and puerperium. Sleep 2026;49:zsaf214.",
+  "Picchietti DL, Hensley JG, Bainbridge JL, et al. Consensus clinical practice guidelines for the diagnosis and treatment of restless legs syndrome/Willis-Ekbom disease during pregnancy and lactation. Sleep Med Rev 2015;22:64-77.",
+  "Luo L, Zhou K, Zhang J, Xu L, Yin W. Interventions for leg cramps in pregnancy. Cochrane Database Syst Rev 2020;12:CD010655."
+ ],
+ "audio": "audio/day128.mp3",
+ "bytes": 6195789,
+ "seconds": 1549,
+ "sha256": "8585e62d12da8fed1268c04a1b90bc65f78a07e4247a0ae4120025909bc77939",
+ "added": "2026-12-18T20:04:48Z"
+}
