@@ -1,0 +1,25 @@
+{
+ "n": 131,
+ "key": "day131",
+ "title": "Day 131 · Week 18, Day 5 — Protocol: the car seat — seventy-one percent fewer infant deaths when it's used right, the ninety-one percent of newborns who leave hospital with a serious error, the technician visit that cut the odds of misuse by ninety percent, the age-two rule that was retired, the strap-by-strap fit, and why the seat is for travel, not sleep",
+ "week": "Week 18, Day 5",
+ "summary": "Correctly used child restraints cut crash deaths by 71% for infants in passenger cars (58% in light trucks) and 54% for children 1–4 (NHTSA, Kahane 2015). Of 648 US children aged 0–3 killed in crashes 2011–2015, only 48% were appropriately restrained (Lee 2019). In 291 families leaving an academic hospital, 95% of car seats were misused and 91% of newborns had serious misuse, but families who had worked with a child passenger safety technician before delivery had a tenth of the odds of misuse (OR 0.1) (Hoffman 2016). In 1,477 installations at seven US sites, only 11.9% were entirely correct (Schwebel 2025). The AAP recommends rear-facing as long as the seat allows, every child under 13 in the back, and delaying each transition (Durbin & Hoffman 2018); the age-two rule was dropped after a reanalysis found the US crash data behind it too thin for a firm age line, though rear-facing still did better (McMurry 2018). AAP fit rules: harness at or below the shoulders rear-facing, no slack you can pinch, chest clip at armpit level, correct recline, LATCH or belt but not both, no bulky coats under the harness, avoid used seats without known history. Of 11,779 sleep-related infant deaths 2004–2014, 348 were in sitting devices, 62.9% of those in car seats, used as directed in fewer than 10% and more than half at home (Liaw 2019).",
+ "action": "Book the car seat check: find a certified child passenger safety technician near you (in the US, cert.safekids.org) and book a date around 34–36 weeks, between Day 238 and Day 252, in both your calendars, and plan to go together. If you don't have a seat yet, add to the pregnancy file: 'Car seat: infant-only or convertible? Fits our car? New, or a known history?' and talk it through with her this week.",
+ "sources": [
+  "National Highway Traffic Safety Administration. Countermeasures That Work: Seat Belts and Child Restraints. nhtsa.gov (effectiveness estimates from Kahane CJ, Lives Saved by Vehicle Safety Technologies and Associated FMVSS, DOT HS 812 069, 2015).",
+  "Lee G, Pope CN, Nwosu A, McKenzie LB, Zhu M. Child passenger fatality: child restraint system usage and contributing factors among the youngest passengers from 2011 to 2015. J Safety Res 2019;70:33-38.",
+  "Hoffman BD, Gallardo AR, Carlson KF. Unsafe from the start: serious misuse of car safety seats at newborn discharge. J Pediatr 2016;171:48-54.",
+  "Schwebel DC, MacKay M, Beasley TM, et al. Child restraint misuse: do parents properly install car seats? J Safety Res 2025;95:220-25.",
+  "Durbin DR, Hoffman BD; Council on Injury, Violence, and Poison Prevention. Child passenger safety. Pediatrics 2018;142(5):e20182460.",
+  "McMurry TL, Arbogast KB, Sherwood CP, et al. Rear-facing versus forward-facing child restraints: an updated assessment. Inj Prev 2018;24(1):55-59.",
+  "American Academy of Pediatrics. Car Safety Seats: Information for Families. healthychildren.org.",
+  "American Academy of Pediatrics. Winter Car Seat Safety Tips. healthychildren.org.",
+  "Liaw P, Moon RY, Han A, Colvin JD. Infant deaths in sitting devices. Pediatrics 2019;144(1):e20182576.",
+  "Côté A, Bairam A, Deschenes M, Hatzakis G. Sudden infant deaths in sitting devices. Arch Dis Child 2008;93(5):384-89."
+ ],
+ "audio": "audio/day131.mp3",
+ "bytes": 5511981,
+ "seconds": 1378,
+ "sha256": "ea1b9fcb4507fde29d2cd0520d96887772c956fd6a5af9f48f5efdf13f2e51a6",
+ "added": "2026-12-19T20:04:48Z"
+}
