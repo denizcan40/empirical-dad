@@ -1,0 +1,26 @@
+{
+ "n": 133,
+ "key": "day133",
+ "title": "Day 133 · Week 19, Day 0 — Body: the anatomy scan — the checklist from skull to toes, the national detection rates, what a soft marker really changes, the low-lying placenta that usually moves, and how often the sex on the screen is right",
+ "week": "Week 19, Day 0",
+ "summary": "Your baby is about 270 g (Hadlock) and ~15 cm crown to rump, in the window for the anatomy scan (England 18+0 to 20+6 weeks, Day 126–146; US usually 18–22). It screens structure, not function or genetics, takes ~30 minutes and cannot find everything (NHS FASP). The ISUOG checklist (Salomon 2022): skull and brain (ventricles, cerebellum), lip and face, four-chamber heart and crossing outflow tracts, lungs and diaphragm, stomach, abdominal wall, kidneys and bladder, spine with skin, four limbs, placenta, three-vessel cord and fluid. Biometry (head, abdomen, femur) gives an estimated weight; normal babies vary ~13% (1 SD) at every age (Hadlock 1991). England's national audit of 12,694 diagnoses (Aldridge 2023): anencephaly 96.3%, bilateral renal agenesis 98.7%, spina bifida 93.8%, lethal skeletal dysplasia 93.2%, HLHS 92.7%, cleft lip 89.5%, gastroschisis 88.6%, TGA 84.9%, Patau 82.3%, tetralogy 75.4%, Edwards 73.8%, AVSD 69.2%, CDH 60.8%, exomphalos 59.4%; about half of all heart conditions. Cochrane (Buijtendijk 2024; 87 studies, 7.06 million fetuses): a single second-trimester scan detects 50.5% of structural anomalies before 24 weeks (specificity 99.8%; ~2 false positives per 1,000), two-stage screening 83.8%. Soft markers (Agathokleous 2013, 48 studies): positive LRs from 3.7 (short femur) to 27.5 (ventriculomegaly), but most isolated markers barely shift the odds; isolated ventriculomegaly, nuchal fold or ARSA ~3–4-fold, nasal bone 6–7-fold; a normal scan LR ~0.13. SMFM Consult #57 (2021): after low-risk screening, isolated echogenic focus and choroid plexus cyst are normal variants needing nothing more. Low-lying placenta: <20 mm from the cervix, rescan at 32 weeks (RCOG GTG 27a), ~95% move up (NHS leaflet), any bleeding is an immediate call. Sex: assessed in 86.7% of 5,786 Danish pregnancies and correct in 99.2% (Størup 2019); ~99% in the second trimester across 28 studies (Amankona 2025).",
+ "action": "Write the scan card: a pregnancy-file page with five questions — Was everything seen, including the heart? Any findings, and is each isolated? Where is the placenta, and do we need a 32-week scan? Do the measurements fit the dates? Can we have a printed picture? Add 'Sex: do we want to know? Tell them at the start,' and agree the answer tonight.",
+ "sources": [
+  "NHS Fetal Anomaly Screening Programme. Screening tests for you and your baby: 11 physical conditions (20-week scan). GOV.UK. https://www.gov.uk/government/publications/screening-tests-for-you-and-your-baby/11-physical-conditions-20-week-scan",
+  "Salomon LJ, Alfirevic Z, Berghella V, et al. ISUOG Practice Guidelines (updated): performance of the routine mid-trimester fetal ultrasound scan. Ultrasound Obstet Gynecol 2022;59:840-856.",
+  "Hadlock FP, Harrist RB, Martinez-Poyer J. In utero analysis of fetal growth: a sonographic weight standard. Radiology 1991;181:129-133.",
+  "Aldridge N, Pandya P, Rankin J, et al. Detection rates of a national fetal anomaly screening programme: a national cohort study. BJOG 2023;130:51-58.",
+  "Buijtendijk MF, Bet BB, Leeflang MM, et al. Diagnostic accuracy of ultrasound screening for fetal structural abnormalities during the first and second trimester of pregnancy in low-risk and unselected populations. Cochrane Database Syst Rev 2024;5:CD014715.",
+  "Agathokleous M, Chaveeva P, Poon LC, Kosinski P, Nicolaides KH. Meta-analysis of second-trimester markers for trisomy 21. Ultrasound Obstet Gynecol 2013;41:247-261.",
+  "Prabhu M, Kuller JA, Biggio JR; Society for Maternal-Fetal Medicine. Society for Maternal-Fetal Medicine Consult Series #57: Evaluation and management of isolated soft ultrasound markers for aneuploidy in the second trimester. Am J Obstet Gynecol 2021;225:B2-B15.",
+  "Jauniaux E, Alfirevic Z, Bhide AG, et al. Placenta praevia and placenta accreta: diagnosis and management. Green-top Guideline No. 27a. BJOG 2019;126:e1-e48.",
+  "University Hospitals Sussex NHS Foundation Trust. Low lying placenta at 20 week scan. Patient information leaflet.",
+  "Størup G, Sørensen AN, Dalsgaard A, Grønkjær M. Foetal sex determination at the second trimester anomaly scan in Denmark. Dan Med J 2019;66:A5580.",
+  "Amankona E, Donkor A, Agyei BA, et al. Effectiveness of prenatal ultrasound in fetal sex identification: a systematic review and meta-analysis. J Ultrasound 2025;28:563-574."
+ ],
+ "audio": "audio/day133.mp3",
+ "bytes": 5903565,
+ "seconds": 1476,
+ "sha256": "bf9420b175b5d9a3510b13d0e09416763954a0359d36878cc4cb483a85768841",
+ "added": "2026-12-20T20:19:48Z"
+}

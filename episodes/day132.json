@@ -1,0 +1,27 @@
+{
+ "n": 132,
+ "key": "day132",
+ "title": "Day 132 · Week 18, Day 6 — Myths: keepsake 3D scans are harmless fun, a home heartbeat monitor is reassurance, and the right cream prevents stretch marks",
+ "week": "Week 18, Day 6",
+ "summary": "Three myths about buying certainty in mid-pregnancy. Keepsake scans: diagnostic ultrasound's safety record (WHO review, Torloni 2009, 41 studies; Newnham's 2,834-woman trial and 8-year follow-up — see Day 62) was built on short, trained, medically indicated scans run as low as reasonably achievable. The FDA (Dec 2014) says keepsake sessions can last up to an hour with no control on length, heating and cavitation have unknown long-term effects, and scans should be done only for medical need; the AIUM (2020) calls viewing the fetus without indication inappropriate and says spectral Doppler should not document fetal heart rate unless indicated; SOGC/CAR (2014, reaffirmed 2025) add untrained operators, false reassurance, false alarms and excess abdominal pressure. Mothers' but not fathers' attachment rose after 2D or 4D scans in 56 couples (Righetti 2005, Day 101). The honest keepsake: a printed picture from the anatomy scan. Home Dopplers: prescription devices sold without oversight (FDA); an untrained listener can mistake maternal pulse or the uterine souffle for the baby (normal fetal baseline 110–160 bpm, NICE); the danger is false reassurance (Chakladar & Adams, BMJ 2009, single case of stillbirth after delayed care); in a 2026 Oxford qualitative study (20 women, 15 professionals) devices sometimes raised anxiety and neither side discussed them. Rule: a Doppler is never the answer to a worry. Stretch marks: 50–90% of pregnant women; 52% of 309 first-time mothers, more with younger age, higher BMI, more weight gain and bigger babies (Atwal 2006). Cochrane (Brennan 2012; 6 trials, 800 women): RR 0.74 (0.53–1.03), 0.81 excluding high-risk-of-bias trials; cocoa butter 44% vs 55% placebo, NS, in 300 Jamaican women (Buchanan 2010), also null in Osman 2008; a GWAS links stretch marks to variants near elastin (Tung 2013). Creams for comfort, not prevention; itching on palms and soles without a rash needs a blood test for cholestasis.",
+ "action": "Two five-minute conversations. Put the anatomy scan date in both calendars, book the time off, and add to the pregnancy file: 'Anatomy scan: ask at the end for a printed picture.' If there is a home Doppler, agree out loud: 'If anything feels wrong, we call, whatever the Doppler says' — and save the maternity unit's number in the file and both phones.",
+ "sources": [
+  "US Food and Drug Administration. Avoid fetal 'keepsake' images, heartbeat monitors. FDA Consumer Update, December 2014.",
+  "American Institute of Ultrasound in Medicine. Prudent use and safety of diagnostic ultrasound in pregnancy. AIUM Official Statement, approved 19 May 2020. https://aium.org/officialStatements/31",
+  "Society of Obstetricians and Gynaecologists of Canada; Canadian Association of Radiologists. Joint SOGC/CAR policy statement on non-medical use of fetal ultrasound. 2014, reaffirmed 2025.",
+  "Torloni MR, Vedmedovska N, Merialdi M, et al. Safety of ultrasonography in pregnancy: WHO systematic review of the literature and meta-analysis. Ultrasound Obstet Gynecol 2009;33:599-608.",
+  "Righetti PL, Dell'Avanzo M, Grigio M, Nicolini U. Maternal/paternal antenatal attachment and fourth-dimensional ultrasound technique: a preliminary report. Br J Psychol 2005;96:129-137.",
+  "Chakladar A, Adams H. Dangers of listening to the fetal heart at home. BMJ 2009;339:b4308.",
+  "Keating S, Mackay R, Maclellan J, McNiven A, Dixon S. A qualitative study exploring patient and healthcare practitioner perspectives about at-home fetal Doppler devices. NPJ Womens Health 2026;4:19.",
+  "Brennan M, Young G, Devane D. Topical preparations for preventing stretch marks in pregnancy. Cochrane Database Syst Rev 2012;11:CD000066.",
+  "Buchanan K, Fletcher HM, Reid M. Prevention of striae gravidarum with cocoa butter cream. Int J Gynaecol Obstet 2010;108:65-68.",
+  "Osman H, Usta IM, Rubeiz N, et al. Cocoa butter lotion for prevention of striae gravidarum: a double-blind, randomised and placebo-controlled trial. BJOG 2008;115:1138-1142.",
+  "Atwal GS, Manku LK, Griffiths CE, Polson DW. Striae gravidarum in primiparae. Br J Dermatol 2006;155:965-969.",
+  "Tung JY, Kiefer AK, Mullins M, Francke U, Eriksson N. Genome-wide association analysis implicates elastic microfibrils in the development of nonsyndromic striae distensae. J Invest Dermatol 2013;133:2628-2631."
+ ],
+ "audio": "audio/day132.mp3",
+ "bytes": 5803725,
+ "seconds": 1451,
+ "sha256": "f4fd1c89c63f26a9a1691ddede311c33867448a0e5d86d6e5febf941f34efc22",
+ "added": "2026-12-20T20:19:48Z"
+}
