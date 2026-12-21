@@ -1,0 +1,28 @@
+{
+ "n": 134,
+ "key": "day134",
+ "title": "Day 134 · Week 19, Day 1 — Brain: fever, infection and the wiring brain — the Norwegian fever cohort, the Swedish siblings who erased the link, the mouse signal, the flu that wasn't to blame, the toddler virus that is, and the one medicine for a fever",
+ "week": "Week 19, Day 1",
+ "summary": "At 19 weeks (~290 g, ~15 cm crown to rump) neurons are migrating into the cortical plate and the brain already has its own immune cells, the microglia. Fever is ≥38.0 °C (100.4 °F). First-trimester hyperthermia nearly doubles neural tube defect odds (Moretti 2005, OR 1.92; baseline ~1/1,000), a window now closed. In 95,754 Norwegian children (Hornig 2018), second-trimester fever was associated with autism (aOR 1.40; baseline ~6/1,000 → ~8–9/1,000), and ≥3 fevers after 12 weeks with aOR 3.12. In Denmark (Atladóttir 2010), hospital admission for viral infection in the first trimester (aOR 2.98) and bacterial infection in the second (aOR 1.42) carried a signal; ordinary infections did not. In 549,967 Stockholm children (Brynge 2022), infection in pregnancy was linked to autism (HR 1.16), but so was infection in the year before pregnancy (HR 1.25), and in sibling comparisons HR 0.94: familial confounding, not the infection. The maternal-immune-activation pathway (IL-17a; Choi 2016) is from mice. Neither influenza (HR 1.04) nor flu vaccination (HR 1.10, ns) was linked to autism in 196,929 children (Zerbo 2017). CMV is the exception: ~1 in 200 babies born infected, ~1 in 5 with long-term problems (CDC); ~5% of mild–moderate ventriculomegaly is infectious (SMFM Consult #45); hygiene with young children cut seroconversion from 7.6% to 1.2% (Revello 2015); valaciclovir cut transmission from 30% to 11% after first-trimester primary infection (Shahar-Nissan 2020). Acetaminophen remains first-line for fever (SMFM statement 2026; ACOG); sibling studies show no link to autism or ADHD (Ahlqvist 2024; Lancet OGWH review 2026), while the FDA's 2025 label process said causation was not established.",
+ "action": "Build the fever kit tonight (10 minutes): a working digital thermometer where you can find it in the dark; plain single-ingredient acetaminophen (paracetamol) and the label's daily maximum read together; tape marked 'contains' on every cold and flu remedy that includes acetaminophen; one line in the pregnancy file — 'Fever 38 °C or over: acetaminophen; call the maternity unit if it won't come down, or with rash, belly pain, breathing trouble or fewer movements.' If there's a toddler in the house, take over the nappies and shared spoons.",
+ "sources": [
+  "Moretti ME, Bar-Oz B, Fried S, Koren G. Maternal hyperthermia and the risk for neural tube defects in offspring: systematic review and meta-analysis. Epidemiology 2005;16:216-219.",
+  "Hornig M, Bresnahan MA, Che X, et al. Prenatal fever and autism risk. Mol Psychiatry 2018;23:759-766.",
+  "Atladóttir HÓ, Thorsen P, Østergaard L, et al. Maternal infection requiring hospitalization during pregnancy and autism spectrum disorders. J Autism Dev Disord 2010;40:1423-1430.",
+  "Brynge M, Sjöqvist H, Gardner RM, Lee BK, Dalman C, Karlsson H. Maternal infection during pregnancy and likelihood of autism and intellectual disability in children in Sweden: a negative control and sibling comparison cohort study. JAMA Psychiatry 2022;79:1066-1073.",
+  "Choi GB, Yim YS, Wong H, et al. The maternal interleukin-17a pathway in mice promotes autism-like phenotypes in offspring. Science 2016;351:933-939.",
+  "Zerbo O, Qian Y, Yoshida C, Fireman BH, Klein NP, Croen LA. Association between influenza infection and vaccination during pregnancy and risk of autism spectrum disorder. JAMA Pediatr 2017;171:e163609.",
+  "Centers for Disease Control and Prevention. CMV in newborns (congenital CMV). https://www.cdc.gov/cytomegalovirus/congenital-infection/index.html",
+  "Society for Maternal-Fetal Medicine; Fox NS, Monteagudo A, Kuller JA, et al. Mild fetal ventriculomegaly: diagnosis, evaluation, and management (Consult Series #45). Am J Obstet Gynecol 2018;219:B2-B9.",
+  "Revello MG, Tibaldi C, Masuelli G, et al. Prevention of primary cytomegalovirus infection in pregnancy. EBioMedicine 2015;2:1205-1210.",
+  "Shahar-Nissan K, Pardo J, Peled O, et al. Valaciclovir to prevent vertical transmission of cytomegalovirus after maternal primary infection during pregnancy: a randomised, double-blind, placebo-controlled trial. Lancet 2020;396:779-785.",
+  "Society for Maternal-Fetal Medicine. SMFM Statement: Acetaminophen use during pregnancy. June 2026.",
+  "Ahlqvist VH, Sjöqvist H, Dalman C, et al. Acetaminophen use during pregnancy and children's risk of autism, ADHD, and intellectual disability. JAMA 2024;331:1205-1214.",
+  "Systematic review and meta-analysis of prenatal acetaminophen exposure and neurodevelopmental outcomes (co-author Khalil A). Lancet Obstet Gynaecol Womens Health, January 2026."
+ ],
+ "audio": "audio/day134.mp3",
+ "bytes": 6281805,
+ "seconds": 1570,
+ "sha256": "16dae99f1c8e032f8cb1ca16410df533f357c6dc614c624266371cc76e56ee95",
+ "added": "2026-12-21T20:12:17Z"
+}

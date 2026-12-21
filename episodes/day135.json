@@ -1,0 +1,23 @@
+{
+ "n": 135,
+ "key": "day135",
+ "title": "Day 135 · Week 19, Day 2 — Physiology: the water she's carrying — the three forces that fill her ankles, the Cochrane review of 326 women, the veins nobody mentions, the one woman in three with numb fingers, the piles that come late, and the two swellings that aren't normal",
+ "week": "Week 19, Day 2",
+ "summary": "Extracellular fluid rises 30–50%, plasma 30–40% (>50% late), cardiac output ~40% and GFR 50–85% (Soma-Pillay 2016). Three forces decide where the water goes: higher venous pressure in the legs (gravity, uterus on the iliac veins and IVC), a 10–15% fall in colloid osmotic pressure, and progesterone-relaxed vein walls. Gradual ankle swelling is common and usually harmless; NHS advice: avoid long standing, comfortable shoes, feet up, walking, foot exercises (30 up-down, 8 circles each way). Cochrane (Smyth 2015; 7 trials, 326 women): water immersion reduced leg volume (1 trial, 32 women, RR 0.43); reflexology improved symptoms (55 women, RR 9.09, 1.41–58.54); rutosides improved symptoms (69 women, RR 1.89) but lack safety data; compression stockings (35 women) and foot massage (80 women) did not change leg size. Leg varicose veins usually shrink 3–4 months after birth (HSE); vulvar varicosities affect ~18–22% of pregnant women and persist in 4–8% (Gavrilov 2017). Carpal tunnel symptoms affected 34% of 639 Dutch women, worse after 32 weeks, mostly mild, linked to fluid retention (OR 1.8) and poor sleep (Meems 2015). Perianal disease affected 43.9% of 280 Lithuanian women (haemorrhoids 40.7%), 61% starting in the third trimester and 34% after delivery; predictors constipation (OR 18.98), straining >20 min (29.75), birthweight >3,800 g (17.99) and history (11.93) (Poskus 2014). Not normal: sudden swelling of face, hands or feet with headache, visual change or pain below the ribs (pre-eclampsia, NHS); one red, hot, swollen or tender leg (DVT; more often left), with VTE in 1–2 per 1,000 pregnancies, 4–6-fold relative risk, a leading direct cause of UK maternal death.",
+ "action": "Add two lines to the Day 117 warning-signs card and read them to her: 'Sudden swelling of face, hands or feet, or swelling with a bad headache or blurred vision: call the maternity unit now.' 'One leg red, hot, swollen or painful: call today. Breathless or chest pain: emergency number.' Then set up a footstool or cushions where she sits in the evening and do the foot exercises together tonight (30 up and down, 8 circles each way).",
+ "sources": [
+  "Soma-Pillay P, Nelson-Piercy C, Tolppanen H, Mebazaa A. Physiological changes in pregnancy. Cardiovasc J Afr 2016;27:89-94.",
+  "NHS. Swollen ankles, feet and fingers in pregnancy. https://www.nhs.uk/pregnancy/related-conditions/common-symptoms/swollen-ankles-feet-and-fingers/",
+  "Smyth RMD, Aflaifel N, Bamigboye AA. Interventions for varicose veins and leg oedema in pregnancy. Cochrane Database Syst Rev 2015;(10):CD001066.",
+  "Health Service Executive (Ireland). Varicose veins in pregnancy. https://www2.hse.ie/conditions/varicose-veins-pregnancy/",
+  "Gavrilov SG. Vulvar varicosities: diagnosis, treatment, and prevention. Int J Womens Health 2017;9:463-475.",
+  "Meems M, Truijens S, Spek V, Visser LH, Pop VJM. Prevalence, course and determinants of carpal tunnel syndrome symptoms during pregnancy: a prospective study. BJOG 2015;122:1112-1118.",
+  "Poskus T, Buzinskienė D, Drasutiene G, et al. Haemorrhoids and anal fissures during pregnancy and after childbirth: a prospective cohort study. BJOG 2014;121:1666-1671.",
+  "Royal College of Obstetricians and Gynaecologists. Reducing the risk of venous thromboembolism during pregnancy and the puerperium (Green-top Guideline 37a) and Thromboembolic disease in pregnancy and the puerperium: acute management (Green-top Guideline 37b). 2015; MBRRACE-UK. Saving Lives, Improving Mothers' Care 2017-19. 2021."
+ ],
+ "audio": "audio/day135.mp3",
+ "bytes": 4966413,
+ "seconds": 1242,
+ "sha256": "de8e1c5cca884f22c6a12061f2c8944f0c021a61e8745e601af75aecdf52a563",
+ "added": "2026-12-21T20:12:17Z"
+}
