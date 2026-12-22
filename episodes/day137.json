@@ -1,0 +1,24 @@
+{
+ "n": 137,
+ "key": "day137",
+ "title": "Day 137 · Week 19, Day 4 — Adventure: the air — city smog and wildfire smoke, thirty-two million births in one review, the smoke-day number from California, the air-cleaner trial in Ulaanbaatar, and the mask that only seals on a clean-shaven face",
+ "week": "Week 19, Day 4",
+ "summary": "Fine particles (PM2.5) and ozone: WHO 2021 guideline 5 µg/m³ annual, 15 µg/m³ daily; ~99% of people live above it. A US review of 32.8 million births linked PM2.5/ozone to preterm birth in 79% and low birth weight in 86% of studies; heat in 9 of 10. A cumulative meta-analysis of 24 cohorts settled at RR 1.07 for preterm birth (≈7 extra per 1,000 on a 10% baseline). In California each wildfire smoke day added ~0.49% relative preterm risk (3.7% of the state's preterm births); a 2.5-million-pregnancy study found the link in spontaneous preterm birth, not pre-eclampsia. HEPA cleaners cut indoor PM2.5 29% in Ulaanbaatar and term babies were 85 g heavier. N95s were well tolerated in advanced pregnancy; they need a seal, so the dad shaves. Plan with the AQI: above 100, sensitive-group rules.",
+ "action": "Install an air quality app on both phones with an alert above AQI 100 for home and your next destination; find your HVAC filter size and order MERV 13 if it fits; order NIOSH-approved N95s and a bedroom-sized HEPA cleaner certified not to make ozone; write in the pregnancy file: 'Index over 100 or visible smoke: windows shut, filters on high, she stays in; outdoor jobs and ash are mine, with a respirator, shaved.' In fire country, add 7–10 days of her medicines and vitamins to the go bag.",
+ "sources": [
+  "World Health Organization. WHO global air quality guidelines: particulate matter (PM2.5 and PM10), ozone, nitrogen dioxide, sulfur dioxide and carbon monoxide. Geneva: WHO; 2021.",
+  "Bekkar B, Pacheco S, Basu R, DeNicola N. Association of air pollution and heat exposure with preterm birth, low birth weight, and stillbirth in the US: a systematic review. JAMA Netw Open 2020;3:e208243.",
+  "Pereira G. A simple method to establish sufficiency and stability in meta-analyses: with application to fine particulate matter air pollution and preterm birth. Int J Environ Res Public Health 2022;19:2036.",
+  "Heft-Neal S, Driscoll A, Yang W, Shaw G, Burke M. Associations between wildfire smoke exposure during pregnancy and risk of preterm birth in California. Environ Res 2022;203:111872.",
+  "Waldrop AR, Blumenfeld YJ, Mayo JA, Panelli DM, Heft-Neal S, Burke M, Leonard SA, Shaw GM. Antenatal wildfire smoke exposure and preterm birth phenotypes: a retrospective cohort study. Environ Epidemiol 2025;9:e446.",
+  "Barn P, Gombojav E, Ochir C, Boldbaatar B, Beejin B, Naidan G, et al. The effect of portable HEPA filter air cleaner use during pregnancy on fetal growth: the UGAAR randomized controlled trial. Environ Int 2018;121:981-989.",
+  "Roberge RJ, Kim JH, Powell JB. N95 respirator use during advanced pregnancy. Am J Infect Control 2014;42:1097-1100.",
+  "US Environmental Protection Agency. Wildfire smoke and pregnancy. https://www.epa.gov/children/wildfire-smoke-and-pregnancy",
+  "Centers for Disease Control and Prevention. Wildfire smoke and pregnancy. https://www.cdc.gov/wildfires/risk-factors/wildfire-smoke-and-pregnancy.html"
+ ],
+ "audio": "audio/day137.mp3",
+ "bytes": 4973613,
+ "seconds": 1243,
+ "sha256": "b4021063f8564d7ca1a4c1fbc0dce76859d933708ec7023c508ce2a6d606db42",
+ "added": "2026-12-22T20:04:03Z"
+}

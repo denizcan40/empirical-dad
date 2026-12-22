@@ -1,0 +1,25 @@
+{
+ "n": 136,
+ "key": "day136",
+ "title": "Day 136 · Week 19, Day 3 — Parents: the childcare decision — what 1,364 NICHD children showed at fifteen, six European cohorts and 87,208 children, the colds that come early, and why the infant waiting list needs your name now",
+ "week": "Week 19, Day 3",
+ "summary": "Childcare is a pregnancy decision: infant places are scarce because they need the most adults per child. In the NICHD study (n=1,364), parenting predicted development more strongly than childcare; higher-quality care predicted better vocabulary through sixth grade and higher achievement at 15; more hours of group care predicted slightly more externalizing behaviour and, at 15, risk taking. Six European cohorts (87,208 children) linked centre care to slightly fewer emotional symptoms and informal care to slightly more. Quebec's rapid universal expansion went with worse child outcomes, Norway's high-quality expansion with better long-run education. Large day care nearly doubled frequent colds at 2 and cut them by 6 (Tucson). Quality markers: ratio (1:3 infants, groups of 6), warm non-intrusive staff (cortisol study), low turnover, and back-sleeping every time (16.5–20% of SIDS deaths occur in childcare).",
+ "action": "Agree with your partner on a rough return-to-work month, the hours of care needed and one or two care types to look at. Then phone the one or two nearest providers you'd consider and ask: infant places for that start and is there a waiting list; the ratio for under-ones and whether it holds at nap time; how long the infant-room staff have been there; how babies are put down to sleep. Write the answers in the pregnancy file and join any waiting list now.",
+ "sources": [
+  "Belsky J, Vandell DL, Burchinal M, Clarke-Stewart KA, McCartney K, Owen MT; NICHD Early Child Care Research Network. Are there long-term effects of early child care? Child Dev 2007;78:681-701.",
+  "Vandell DL, Belsky J, Burchinal M, Steinberg L, Vandergrift N; NICHD Early Child Care Research Network. Do effects of early child care extend to age 15 years? Results from the NICHD study of early child care and youth development. Child Dev 2010;81:737-756.",
+  "Barry KM, Avraam D, Cadman T, Elhakeem A, El Marroun H, Jansen PW, et al. Early childcare arrangements and children's internalizing and externalizing symptoms: an individual participant data meta-analysis of six prospective birth cohorts in Europe. Lancet Reg Health Eur 2024;45:101036.",
+  "Baker M, Gruber J, Milligan K. Universal child care, maternal labor supply, and family well-being. J Polit Econ 2008;116:709-745.",
+  "Havnes T, Mogstad M. No child left behind: subsidized child care and children's long-run outcomes. Am Econ J Econ Policy 2011;3:97-129.",
+  "Ball TM, Holberg CJ, Aldous MB, Martinez FD, Wright AL. Influence of attendance at day care on the common cold from birth through 13 years of age. Arch Pediatr Adolesc Med 2002;156:121-126.",
+  "Gunnar MR, Kryzer E, Van Ryzin MJ, Phillips DA. The rise in cortisol in family day care: associations with aspects of care quality, child behavior, and child sex. Child Dev 2010;81:851-869.",
+  "Moon RY, Sprague BM, Patel KM. Stable prevalence but changing risk factors for sudden infant death syndrome in child care settings in 2001. Pediatrics 2005;116:972-977.",
+  "American Academy of Pediatrics, American Public Health Association, NRC. Caring for Our Children: National Health and Safety Performance Standards, 4th ed. 2019 (via childcare.gov, Ratios and group sizes). https://childcare.gov/consumer-education/ratios-and-group-sizes",
+  "Center on the Developing Child, Harvard University. Serve and return. https://developingchild.harvard.edu/"
+ ],
+ "audio": "audio/day136.mp3",
+ "bytes": 5107053,
+ "seconds": 1277,
+ "sha256": "a0614bd9801ca77ad356b6c1071a67e70c6bdc92d190077388b26f3cec0ff659",
+ "added": "2026-12-22T20:04:03Z"
+}
