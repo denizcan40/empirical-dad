@@ -1,0 +1,23 @@
+{
+ "n": 139,
+ "key": "day139",
+ "title": "Day 139 · Week 19, Day 6 — Myths: nesting is folklore, the cleaner the house the healthier the baby, and a box of baby-proofing gadgets is what keeps a child safe",
+ "week": "Week 19, Day 6",
+ "summary": "Nesting is measurable: Anderson and Rutherford (2013) found home preparation and selectivity about company rising through pregnancy and peaking in the third trimester (emerging, one group, self-report); no study shows a cleaning burst predicts labour. The father's role: take the dusty, heavy and ladder jobs and back her choice of company. The sterile-home idea fails: Strachan's siblings (1989), European farm children with lower asthma odds as microbial diversity rose (Ege 2011: OR 0.62 PARSIFAL, 0.86 GABRIELA), and Amish children with no asthma vs 20% of Hutterite children and ~7× more house-dust endotoxin, whose dust protected mice (Stein 2016). FDA (2016) removed 19 antibacterial soap ingredients — not shown better than plain soap. Stay strict where it counts: vaccines, handwashing, sick visitors away, kitchen rules, CDC bottle and pump cleaning with daily sanitising under 3 months. Baby-proofing kits: crawling starts between ~5 and 13.5 months (WHO 2006, 816 children); Cochrane (98 studies) found safety programmes changed practices but cut injuries only modestly (IRR 0.89, 0.78–1.01). The real list: sleep surface, car seat, water, alarms, anchored furniture, hot water ≤49°C, medicines up and locked.",
+ "action": "Tonight, 10 minutes, as a conversation: write two lists with your partner. The house list — every job before the birth, with a name beside each; anything with dust, solvents, a ladder, heavy lifting or a drill is yours. The people list — who she wants around in the last weeks and the first weeks after the birth, and who can wait. Put both in the pregnancy file. If the cupboard under the sink is on the house list, the fix is moving cleaning products up high, not a lock.",
+ "sources": [
+  "Anderson MV, Rutherford MD. Evidence of a nesting psychology during human pregnancy. Evol Hum Behav 2013;34:390–397.",
+  "Strachan DP. Hay fever, hygiene, and household size. BMJ 1989;299:1259–1260.",
+  "Ege MJ, Mayer M, Normand AC, et al. Exposure to environmental microorganisms and childhood asthma. N Engl J Med 2011;364:701–709.",
+  "Stein MM, Hrusch CL, Gozdz J, et al. Innate immunity and asthma risk in Amish and Hutterite farm children. N Engl J Med 2016;375:411–421.",
+  "U.S. Food and Drug Administration. Safety and effectiveness of consumer antiseptics; topical antimicrobial drug products for over-the-counter human use. Final rule. 2016; and consumer update: Antibacterial soap? You can skip it.",
+  "Centers for Disease Control and Prevention. How to clean, sanitize, and store infant feeding items. cdc.gov.",
+  "WHO Multicentre Growth Reference Study Group. WHO Motor Development Study: windows of achievement for six gross motor development milestones. Acta Paediatr Suppl 2006;450:86–95.",
+  "Kendrick D, Young B, Mason-Jones AJ, et al. Home safety education and provision of safety equipment for injury prevention. Cochrane Database Syst Rev 2012;(9):CD005014."
+ ],
+ "audio": "audio/day139.mp3",
+ "bytes": 4908237,
+ "seconds": 1227,
+ "sha256": "9bde1afe26cb5404cfc81249a5705001cd2b4b2df7fef0f2e6f4d0b7356e71b3",
+ "added": "2026-12-23T20:19:47Z"
+}
