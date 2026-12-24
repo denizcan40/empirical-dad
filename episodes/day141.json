@@ -1,0 +1,27 @@
+{
+ "n": 141,
+ "key": "day141",
+ "title": "Day 141 · Week 20, Day 1 — Brain: the bridge — two hundred million fibres between the hemispheres, a shape finished by twenty weeks, the little box on the anatomy scan that stands in for it, the one in four thousand born without it, and the sex difference that wasn't",
+ "week": "Week 20, Day 1",
+ "summary": "The corpus callosum, the brain's largest fibre tract (about 200 million axons, Tomasch 1954; regional fibre map in 20 brains, Aboitiz 1992). First fibres cross at about 12 weeks and the full basic shape is laid down front to back by about 18–20 weeks (Rakic and Yakovlev 1968), guided by midline glia and Slit/Robo/Netrin signals confirmed in human fetal brains (Ren 2006). Length by the Achiron curve: about 18 mm at 20 weeks, about 50 mm by term; myelination continues through adolescence (Giedd 1999). Sperry's split-brain work shows what it does. On the anatomy scan, the cavum septi pellucidi (visible about 18–37 weeks, ISUOG 2020) is the stand-in. Agenesis affects about 1 in 4,000 (Paul 2007); in isolated complete agenesis, D'Antonio's meta-analysis of 27 studies found abnormal cognition in about 15%, epilepsy in about 7%. And the claim that women have a bigger splenium failed a 49-study meta-analysis (Bishop and Wahlsten 1997). The left-brain/right-brain personality idea also failed a test in 1,011 people (Nielsen 2013).",
+ "action": "Find the anatomy scan report in the pregnancy file and read the head and brain section: ventricles, cerebellum, cavum septi pellucidi, or the line that says the brain looked normal. If any line says not seen, not assessed or suboptimal views, write a question for the next visit about whether a rescan is planned and when; if all are seen and normal, note that in the file.",
+ "sources": [
+  "Tomasch J. Size, distribution, and number of fibres in the human corpus callosum. Anat Rec 1954;119:119–135.",
+  "Aboitiz F, Scheibel AB, Fisher RS, Zaidel E. Fiber composition of the human corpus callosum. Brain Res 1992;598:143–153.",
+  "Rakic P, Yakovlev PI. Development of the corpus callosum and cavum septi in man. J Comp Neurol 1968;132:45–72.",
+  "Ren T, Anderson A, Shen WB, et al. Imaging, anatomical, and molecular analysis of callosal formation in the developing human fetal brain. Anat Rec A Discov Mol Cell Evol Biol 2006;288:191–204.",
+  "Achiron R, Achiron A. Development of the human fetal corpus callosum: a high-resolution, cross-sectional sonographic study. Ultrasound Obstet Gynecol 2001;18:343–347.",
+  "Giedd JN, Blumenthal J, Jeffries NO, et al. Brain development during childhood and adolescence: a longitudinal MRI study. Nat Neurosci 1999;2:861–863.",
+  "Malinger G, Paladini D, Haratz KK, et al. ISUOG Practice Guidelines (updated): sonographic examination of the fetal central nervous system. Part 1: performance of screening examination and indications for targeted neurosonography. Ultrasound Obstet Gynecol 2020;56:476–484.",
+  "Paul LK, Brown WS, Adolphs R, et al. Agenesis of the corpus callosum: genetic, developmental and functional aspects of connectivity. Nat Rev Neurosci 2007;8:287–299.",
+  "Santo S, D'Antonio F, Homfray T, et al. Counseling in fetal medicine: agenesis of the corpus callosum. Ultrasound Obstet Gynecol 2012;40:513–521.",
+  "D'Antonio F, Pagani G, Familiari A, et al. Outcomes associated with isolated agenesis of the corpus callosum: a meta-analysis. Pediatrics 2016;138:e20160445.",
+  "Bishop KM, Wahlsten D. Sex differences in the human corpus callosum: myth or reality? Neurosci Biobehav Rev 1997;21:581–601.",
+  "Nielsen JA, Zielinski BA, Ferguson MA, Lainhart JE, Anderson JS. An evaluation of the left-brain vs. right-brain hypothesis with resting state functional connectivity magnetic resonance imaging. PLoS One 2013;8:e71275."
+ ],
+ "audio": "audio/day141.mp3",
+ "bytes": 5015085,
+ "seconds": 1254,
+ "sha256": "a77420f8a052c33e485b68781a61f3d634bd2730a00368ed941ea1e720b1c76e",
+ "added": "2026-12-24T20:06:08Z"
+}

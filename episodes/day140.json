@@ -1,0 +1,28 @@
+{
+ "n": 140,
+ "key": "day140",
+ "title": "Day 140 · Week 20, Day 0 — Body: halfway — the ruler that stops at the rump, the tape that reaches her navel, the eighty-two percent of growth-restricted babies nobody caught, and the gut that waits for birth to meet its first microbes",
+ "week": "Week 20, Day 0",
+ "summary": "The halfway point. Why scans stop measuring crown to rump at about fourteen weeks (Robinson 1975; ISUOG 2019) and estimate weight from head, belly and femur instead, with a ten-to-fifteen percent error; INTERGROWTH-21st's twenty-week numbers; the fundus at the navel and the centimetres-for-weeks rule from twenty-four weeks (NICE NG201). Why growth matters: in Gardosi's 92,218 West Midlands births, growth restriction carried a relative risk of stillbirth of about eight, and 82% of it was missed before birth (19.8 vs 9.7 stillbirths per 1,000 when missed vs detected). How well the tape works: one Cochrane trial of 1,639 women showed no advantage over palpation, and the DESiGN cluster trial found the GAP protocol detected 25.9% of small babies against 27.7% with standard care. Inside: meconium, the end of the placental-microbiome idea (de Goffau 2019; Kennedy 2023), the Baby Biome Study of 596 babies, vaginal seeding (ACOG: not outside research), and the group B strep swab that cut early-onset disease by about 80%.",
+ "action": "Add one question to the pregnancy file for the next antenatal visit: does my partner have any risk factors that mean she should have third-trimester growth scans rather than the tape measure alone? Under it write: if the movements change, we call the maternity unit the same day. Ask the question at the visit and write the answer next to it.",
+ "sources": [
+  "Robinson HP. Sonar measurement of fetal crown-rump length as means of assessing maturity in first trimester of pregnancy. BMJ 1973;4:28–31; Robinson HP, Fleming JE. A critical evaluation of sonar crown-rump length measurements. Br J Obstet Gynaecol 1975;82:702–710.",
+  "Salomon LJ, Alfirevic Z, Da Silva Costa F, et al. ISUOG Practice Guidelines: ultrasound assessment of fetal biometry and growth. Ultrasound Obstet Gynecol 2019;53:715–723.",
+  "Papageorghiou AT, Ohuma EO, Altman DG, et al. International standards for fetal growth based on serial ultrasound measurements: the Fetal Growth Longitudinal Study of the INTERGROWTH-21st Project. Lancet 2014;384:869–879.",
+  "Gardosi J, Madurasinghe V, Williams M, Malik A, Francis A. Maternal and fetal risk factors for stillbirth: population based study. BMJ 2013;346:f108.",
+  "Robert Peter J, Ho JJ, Valliapan J, Sivasangari S. Symphysial fundal height (SFH) measurement in pregnancy for detecting abnormal fetal growth. Cochrane Database Syst Rev 2015;(9):CD008136.",
+  "Vieira MC, Relph S, Muruet-Gutierrez W, et al. Evaluation of the Growth Assessment Protocol (GAP) for antenatal detection of small for gestational age: the DESiGN cluster randomised trial. PLoS Med 2022;19:e1004004.",
+  "Whelan R, Schaeffer L, Olson I, et al. Measurement of symphysis fundal height for gestational age estimation in low-to-middle-income countries: a systematic review and meta-analysis. PLoS One 2022;17:e0272718.",
+  "National Institute for Health and Care Excellence. Antenatal care (NG201). 2021.",
+  "de Goffau MC, Lager S, Sovio U, et al. Human placenta has no microbiome but can contain potential pathogens. Nature 2019;572:329–334.",
+  "Kennedy KM, de Goffau MC, Perez-Muñoz ME, et al. Questioning the fetal microbiome illustrates pitfalls of low-biomass microbial studies. Nature 2023;613:639–649.",
+  "Shao Y, Forster SC, Tsaliki E, et al. Stunted microbiota and opportunistic pathogen colonization in caesarean-section birth. Nature 2019;574:117–121.",
+  "Phattraprayoon N, Tangamornsuksan W, Ungtrakul T. Outcomes of endotracheal suctioning in non-vigorous neonates born through meconium-stained amniotic fluid: a systematic review and meta-analysis. Arch Dis Child Fetal Neonatal Ed 2021;106:31–38.",
+  "Centers for Disease Control and Prevention. Group B Strep surveillance and trends (accessed 2026); American College of Obstetricians and Gynecologists. Prevention of group B streptococcal early-onset disease in newborns. Committee Opinion No. 797. Obstet Gynecol 2020;135:e51–e72."
+ ],
+ "audio": "audio/day140.mp3",
+ "bytes": 5945325,
+ "seconds": 1486,
+ "sha256": "9e5c55e29b625485dbcad6a26214b3e8215dec3295bc55ae1233c9ffedfc1091",
+ "added": "2026-12-24T20:06:08Z"
+}
