@@ -1,0 +1,30 @@
+{
+ "n": 142,
+ "key": "day142",
+ "title": "Day 142 · Week 20, Day 2 — Physiology: her pelvis — the ring of three joints, the hormone discovered in guinea pigs that doesn't explain the pain, the one woman in five with pelvic girdle pain, the exercise trials and the sham needles, and the twenty-week line on ibuprofen",
+ "week": "Week 20, Day 2",
+ "summary": "The pelvis is a ring of three joints (two sacroiliac joints, the pubic symphysis) that pregnancy loosens a little. Relaxin, discovered when pregnant guinea-pig serum relaxed the pubic ligament (Hisaw 1926), is widely blamed for pelvic pain, but symphyseal width and pain were linked while relaxin was not (Björklund 2000), and a systematic review found weak evidence for any relaxin–pain association (Aldabe 2012). The symphysis widens only ~1 mm in labour (Björklund 1997). Pelvic girdle pain (PGP) has a point prevalence of ~20% in pregnancy (European guidelines, Vleeming 2008), is distinct from low back pain (Wu 2004), and in 75,939 Norwegian women the full syndrome reached 15% by week 30, rising with parity from 11% to 21% (Bjelland 2010). Diagnosis is by hands-on provocation tests and the active straight leg raise, not imaging. Treatment: Cochrane (Liddle 2015, 34 RCTs, 5,121 women) — exercise reduces low back pain, an 8–12-week programme cuts back-and-pelvic pain by about a third and exercise cuts sick leave by about a quarter, while generic group exercise did not prevent pelvic pain alone. Stabilising exercises and acupuncture both helped as add-ons (Elden 2005, n=386), but real acupuncture did not beat non-penetrating sham on pain (Elden 2008, n=115); targeted stabilising exercise halved disability after pregnancy (Stuge 2004). From 20 weeks the FDA advises avoiding NSAIDs. NHS practical advice — sit to dress, knees together, pillow between knees, avoid stairs and one-sided lifting — and the father's job: take over the lopsided loads. PGP isn't harmful to the baby and most women have a vaginal birth; 62.5% are pain-free within a month of delivery (Albert 2001) and 78% fully recovered by six months in Norway, with persistence linked to emotional distress in pregnancy (Bjelland 2013).",
+ "action": "Ask your partner three questions tonight: does anything hurt at the front over the pubic bone, low at the back on one or both sides, and is it worse on stairs, turning in bed or standing on one leg? If yes, add 'referral to a pelvic health physiotherapist' to the questions page of the pregnancy file. Whatever the answers, take over the lopsided lifting this week: shopping bags, the laundry basket on the stairs and the suitcase.",
+ "sources": [
+  "Hisaw FL. Experimental relaxation of the pubic ligament of the guinea pig. Proc Soc Exp Biol Med 1926;23:661–663.",
+  "Björklund K, Bergström S, Nordström ML, Ulmsten U. Symphyseal distention in relation to serum relaxin levels and pelvic pain in pregnancy. Acta Obstet Gynecol Scand 2000;79:269–275.",
+  "Aldabe D, Ribeiro DC, Milosavljevic S, Bussey MD. Pregnancy-related pelvic girdle pain and its relationship with relaxin levels during pregnancy: a systematic review. Eur Spine J 2012;21:1769–1776.",
+  "Björklund K, Lindgren PG, Bergström S, Ulmsten U. Sonographic assessment of symphyseal joint distention intra partum. Acta Obstet Gynecol Scand 1997;76:227–232.",
+  "Vleeming A, Albert HB, Ostgaard HC, Sturesson B, Stuge B. European guidelines for the diagnosis and treatment of pelvic girdle pain. Eur Spine J 2008;17:794–819.",
+  "Wu WH, Meijer OG, Uegaki K, et al. Pregnancy-related pelvic girdle pain (PPP), I: Terminology, clinical presentation, and prevalence. Eur Spine J 2004;13:575–589.",
+  "Bjelland EK, Eskild A, Johansen R, Eberhard-Gran M. Pelvic girdle pain in pregnancy: the impact of parity. Am J Obstet Gynecol 2010;203:146.e1–6.",
+  "Liddle SD, Pennick V. Interventions for preventing and treating low-back and pelvic pain during pregnancy. Cochrane Database Syst Rev 2015;(9):CD001139.",
+  "Elden H, Ladfors L, Olsen MF, Ostgaard HC, Hagberg H. Effects of acupuncture and stabilising exercises as adjunct to standard treatment in pregnant women with pelvic girdle pain: randomised single blind controlled trial. BMJ 2005;330:761.",
+  "Elden H, Fagevik-Olsen M, Ostgaard HC, Stener-Victorin E, Hagberg H. Acupuncture as an adjunct to standard treatment for pelvic girdle pain in pregnant women: randomised double-blinded controlled trial comparing acupuncture with non-penetrating sham acupuncture. BJOG 2008;115:1655–1668.",
+  "Stuge B, Laerum E, Kirkesola G, Vøllestad N. The efficacy of a treatment program focusing on specific stabilizing exercises for pelvic girdle pain after pregnancy: a randomized controlled trial. Spine 2004;29:351–359.",
+  "Albert H, Godskesen M, Westergaard J. Prognosis in four syndromes of pregnancy-related pelvic pain. Acta Obstet Gynecol Scand 2001;80:505–510.",
+  "Bjelland EK, Stuge B, Engdahl B, Eberhard-Gran M. The effect of emotional distress on persistent pelvic girdle pain after delivery: a longitudinal population study. BJOG 2013;120:32–40.",
+  "US Food and Drug Administration. FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid. Drug Safety Communication, 2020.",
+  "NHS. Pelvic pain in pregnancy (pelvic girdle pain). nhs.uk."
+ ],
+ "audio": "audio/day142.mp3",
+ "bytes": 6233133,
+ "seconds": 1558,
+ "sha256": "c33c9358fe52c2b0fa3c174ef8b0865682639bd743e274642fc00a8bbb612d29",
+ "added": "2026-12-25T20:20:18Z"
+}

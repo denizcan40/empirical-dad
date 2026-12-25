@@ -1,0 +1,27 @@
+{
+ "n": 143,
+ "key": "day143",
+ "title": "Day 143 · Week 20, Day 3 — Parents: the father you had — the interview scored on how you tell it, the seventy-five percent from a study that began in pregnancy, the effect that shrank to a tenth, the earned-secure parents who held up under stress, and the short programmes that change it",
+ "week": "Week 20, Day 3",
+ "summary": "Will I be like my dad? The Adult Attachment Interview (George, Kaplan & Main 1985) scores not what happened in childhood but how coherently it is told. In 100 first-time expectant mothers, the prenatal interview predicted infant–mother attachment at one year 75% of the time (Fonagy, Steele & Steele 1991); expectant fathers' interviews predicted infant–father attachment more weakly, and mothers' interviews also shaped the baby's attachment to the father (Steele, Steele & Fonagy 1996). Van IJzendoorn's 1995 meta-analysis (18 samples, 854 parents) confirmed 75% concordance and named the 'transmission gap'; the 2016 synthesis of 95 samples and 4,819 dyads (Verhage) found a smaller effect (r = .31, about a tenth of the variance) that sensitivity only partly explains. Constructive parenting — monitoring, discipline, warmth, involvement — passed from grandparents to fathers in a three-generation Oregon study (Kerr 2009). Adverse childhood experiences are common: more than half of 9,508 adults reported at least one (Felitti 1998) and 15.6% reported four or more in CDC data from 25 states (Merrick 2019). Earned-secure mothers — hard childhoods told coherently — parented as well as continuous-secure mothers under high stress (Phelps, Belsky & Crnic 1998); retrospective earned security can be coloured by current mood, but prospectively, insecure infants can become secure adults who do well in relationships (Roisman 2002). Short, behaviour-focused programmes improve sensitivity (d = 0.33) and attachment (d = 0.20) across 70 studies (Bakermans-Kranenburg 2003), and couples' groups improved fathers' engagement and children's behaviour more durably than fathers-only groups in a 289-couple RCT (Cowan 2009).",
+ "action": "This week, spend twenty minutes with your partner: each write three things from the way you were raised that you want to pass on and one you want to do differently, swap lists, ask 'where did that come from?' about each item, and file both lists at the back of the pregnancy file.",
+ "sources": [
+  "George C, Kaplan N, Main M. Adult Attachment Interview protocol. University of California, Berkeley, 1985.",
+  "Fonagy P, Steele H, Steele M. Maternal representations of attachment during pregnancy predict the organization of infant-mother attachment at one year of age. Child Dev 1991;62:891–905.",
+  "Steele H, Steele M, Fonagy P. Associations among attachment classifications of mothers, fathers, and their infants. Child Dev 1996;67:541–555.",
+  "van IJzendoorn MH. Adult attachment representations, parental responsiveness, and infant attachment: a meta-analysis on the predictive validity of the Adult Attachment Interview. Psychol Bull 1995;117:387–403.",
+  "Verhage ML, Schuengel C, Madigan S, et al. Narrowing the transmission gap: a synthesis of three decades of research on intergenerational transmission of attachment. Psychol Bull 2016;142:337–366.",
+  "Kerr DCR, Capaldi DM, Pears KC, Owen LD. A prospective three generational study of fathers' constructive parenting: influences from family of origin, adolescent adjustment, and offspring temperament. Dev Psychol 2009;45:1257–1275.",
+  "Felitti VJ, Anda RF, Nordenberg D, et al. Relationship of childhood abuse and household dysfunction to many of the leading causes of death in adults: the Adverse Childhood Experiences (ACE) Study. Am J Prev Med 1998;14:245–258.",
+  "Merrick MT, Ford DC, Ports KA, et al. Vital Signs: estimated proportion of adult health problems attributable to adverse childhood experiences and implications for prevention — 25 states, 2015–2017. MMWR Morb Mortal Wkly Rep 2019;68:999–1005.",
+  "Phelps JL, Belsky J, Crnic K. Earned security, daily stress, and parenting: a comparison of five alternative models. Dev Psychopathol 1998;10:21–38.",
+  "Roisman GI, Padrón E, Sroufe LA, Egeland B. Earned-secure attachment status in retrospect and prospect. Child Dev 2002;73:1204–1219.",
+  "Bakermans-Kranenburg MJ, van IJzendoorn MH, Juffer F. Less is more: meta-analyses of sensitivity and attachment interventions in early childhood. Psychol Bull 2003;129:195–215.",
+  "Cowan PA, Cowan CP, Pruett MK, Pruett K, Wong JJ. Promoting fathers' engagement with children: preventive interventions for low-income families. J Marriage Fam 2009;71:663–679."
+ ],
+ "audio": "audio/day143.mp3",
+ "bytes": 5359629,
+ "seconds": 1340,
+ "sha256": "664c1c20fece1c9af87a6b18f061a0eee021a9c9881f2b4c57a2d34a8716c013",
+ "added": "2026-12-25T20:20:18Z"
+}
