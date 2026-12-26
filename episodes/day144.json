@@ -1,0 +1,28 @@
+{
+ "n": 144,
+ "key": "day144",
+ "title": "Day 144 · Week 20, Day 4 — Adventure: the sun — the UV index and its four-hour peak, the heat that matters more than the light, the chamber trial where no pregnant woman passed thirty-eight degrees, the sunscreen in the bloodstream, and the car that heats twenty-two degrees in an hour",
+ "week": "Week 20, Day 4",
+ "summary": "The beach trip at twenty weeks, with numbers. The WHO UV index: 0–2 needs no protection, 3–7 means shade at midday, 8+ means avoid the midday sun; the daily peak falls in the four hours around solar noon, and UV is not the same as heat. Heat is the bigger pregnancy issue: Chersich's BMJ 2020 review of 70 studies found preterm-birth odds up 5% per 1 °C and 16% in heatwaves (roughly 10 to 11.5 per 100 at a US baseline), and stillbirth odds up 5% per 1 °C. But in Smallcombe's 2021 chamber trial, 15 pregnant women cycling 45 minutes at 32 °C never exceeded 37.93 °C core temperature and shed heat as well as non-pregnant women, while feeling hotter. Melasma is common; Lakhdar's uncontrolled 2007 study of SPF 50+ sunscreen saw 2.7% new cases against 53% historically. The FDA's 2019 proposed rule lists zinc oxide and titanium dioxide as safe and effective and wants more data on 12 chemical filters; Matta's 2020 JAMA trial showed all six tested are absorbed above 0.5 ng/mL after one application, with no evidence of harm. The Nambour trial (Green 2011) roughly halved melanoma with daily sunscreen; five or more blistering sunburns at 15–20 raised melanoma risk 80% (Wu 2014). AAP: keep babies under six months out of direct sun; from six months, broad-spectrum SPF 15+, mineral preferred, reapplied every 90–120 minutes. And the real summer hazard: a parked car heats about 22 °C in an hour, 80% of it in 30 minutes, cracked windows or not (McLaren 2005); NHTSA counts a child's hot-car death nearly every ten days, mostly children mistakenly left.",
+ "action": "Tonight, add the UV index to both your weather apps. From tomorrow, put your phone or wallet on the back seat every time you drive, so the habit exists before the baby does. Note both in the pregnancy file, plus a mineral sunscreen for her beach bag.",
+ "sources": [
+  "World Health Organization. Radiation: the ultraviolet (UV) index. Questions and answers. Geneva: WHO.",
+  "Chersich MF, Pham MD, Areal A, et al. Associations between high temperatures in pregnancy and risk of preterm birth, low birth weight, and stillbirths: systematic review and meta-analysis. BMJ 2020;371:m3811.",
+  "Smallcombe JW, Puhenthirar A, Casasola W, et al. Thermoregulation during pregnancy: a controlled trial investigating the risk of maternal hyperthermia during exercise in the heat. Sports Med 2021;51:2655–2664.",
+  "Lakhdar H, Zouhair K, Khadir K, et al. Evaluation of the effectiveness of a broad-spectrum sunscreen in the prevention of chloasma in pregnant women. J Eur Acad Dermatol Venereol 2007;21:738–742.",
+  "US Food and Drug Administration. Sunscreen drug products for over-the-counter human use; proposed rule. Fed Regist 2019;84(38):6204–6275.",
+  "Matta MK, Florian J, Zusterzeel R, et al. Effect of sunscreen application on plasma concentration of sunscreen active ingredients: a randomized clinical trial. JAMA 2020;323:256–267.",
+  "Green AC, Williams GM, Logan V, Strutton GM. Reduced melanoma after regular sunscreen use: randomized trial follow-up. J Clin Oncol 2011;29:257–263.",
+  "Wu S, Han J, Laden F, Qureshi AA. Long-term ultraviolet flux, other potential risk factors, and skin cancer risk: a cohort study. Cancer Epidemiol Biomarkers Prev 2014;23:1080–1089.",
+  "American Academy of Pediatrics. Baby sunburn prevention. HealthyChildren.org.",
+  "US Food and Drug Administration. Should you put sunscreen on infants? Not usually. Consumer update.",
+  "McLaren C, Null J, Quinn J. Heat stress from enclosed vehicles: moderate ambient temperatures cause significant temperature rise in enclosed vehicles. Pediatrics 2005;116:e109–e112.",
+  "National Highway Traffic Safety Administration. Consumer advisory: Heatstroke Prevention Day. Press release, 2018.",
+  "Wolf ST, Kenney WL. The vitamin D–folate hypothesis in human vascular health. Am J Physiol Regul Integr Comp Physiol 2019;317:R491–R501."
+ ],
+ "audio": "audio/day144.mp3",
+ "bytes": 5193165,
+ "seconds": 1298,
+ "sha256": "25670bfd7de8b039e7559f0358e95e597e9c967428da7ce6f38bff3f1cb75520",
+ "added": "2026-12-26T20:02:14Z"
+}

@@ -1,0 +1,27 @@
+{
+ "n": 145,
+ "key": "day145",
+ "title": "Day 145 · Week 20, Day 5 — Protocol: the first hour — the minute before the cord is cut, sixty-nine trials of skin-to-skin and the father who watches the face, the shot that makes late bleeding eighty-one times rarer, the ointment, the hepatitis B dose that changed, and the heel prick",
+ "week": "Week 20, Day 5",
+ "summary": "A one-page plan for the first hour after birth. Cord: McDonald's 2013 Cochrane review (15 trials, 3,911 births) found delayed clamping made no difference to maternal haemorrhage, added about 100 g of blood, and early clamping more than doubled iron deficiency at 3–6 months (RR 2.65), at the cost of slightly more phototherapy (about 4.4 vs 2.7 per 100); ACOG (CO 814, 2020) recommends waiting at least 30–60 seconds. Skin-to-skin: Moore's 2025 Cochrane review (69 trials, 7,290 pairs) found it probably raises exclusive breastfeeding by about a third, after any mode of birth; in Erlandsson's 2007 trial (29 babies), newborns skin-to-skin with fathers after caesarean cried less. The AAP's 2016 report on sudden unexpected postnatal collapse says to keep the face visible and an alert adult watching. Vitamin K: standard since 1961 (AAP, Hand 2022); without it, late bleeding is 81 times more likely and 30–60% of late cases bleed into the brain (CDC). Eye ointment: USPSTF 2019 reaffirmed prophylaxis for all newborns; without it, 30–50% of exposed babies are infected. Hepatitis B: in December 2025 ACIP voted 8–3 to replace the universal birth dose with individual decision-making for babies of HBsAg-negative mothers (first dose no earlier than two months if not at birth); the AAP still recommends it for all newborns; modelling (Lind, JAMA Pediatrics 2026) estimates 69–628 extra newborn infections a year. Newborn screening: about 4 million babies a year, heel prick at 24–48 hours, about 1 in 300 later diagnosed with a treatable condition (NICHD); pulse oximetry detects 76% of critical heart defects with 99.9% specificity (Plana, Cochrane 2018).",
+ "action": "Find your partner's hepatitis B surface antigen result from the first-visit bloods and write it at the top of a new page in the pregnancy file called the first hour. Add the six lines — cord, skin-to-skin, vitamin K, eye ointment, hepatitis B, screening — each with one question for the next appointment. Pack a button-front shirt in the hospital bag.",
+ "sources": [
+  "McDonald SJ, Middleton P, Dowswell T, Morris PS. Effect of timing of umbilical cord clamping of term infants on maternal and neonatal outcomes. Cochrane Database Syst Rev 2013;(7):CD004074.",
+  "American College of Obstetricians and Gynecologists. Delayed umbilical cord clamping after birth. Committee Opinion No. 814. Obstet Gynecol 2020;136:e100–e106.",
+  "Moore ER, Brimdyr K, Blair A, et al. Immediate or early skin-to-skin contact for mothers and their healthy newborn infants. Cochrane Database Syst Rev 2025;10:CD003519.",
+  "Erlandsson K, Dsilna A, Fagerberg I, Christensson K. Skin-to-skin care with the father after cesarean birth and its effect on newborn crying and prefeeding behavior. Birth 2007;34:105–114.",
+  "Feldman-Winter L, Goldsmith JP; Committee on Fetus and Newborn; Task Force on Sudden Infant Death Syndrome. Safe sleep and skin-to-skin care in the neonatal period for healthy term newborns. Pediatrics 2016;138:e20161889.",
+  "Hand I, Noble L, Abrams SA. Vitamin K and the newborn infant. Pediatrics 2022;149:e2021056036.",
+  "Centers for Disease Control and Prevention. About vitamin K deficiency bleeding.",
+  "US Preventive Services Task Force. Ocular prophylaxis for gonococcal ophthalmia neonatorum: reaffirmation recommendation statement. JAMA 2019;321:394–398.",
+  "Advisory Committee on Immunization Practices. Hepatitis B vaccine birth-dose vote, 5 December 2025 (reported in Patient Care, December 2025).",
+  "Lind ML, Hitchings MDT, Singh RP, Linas BP, Cummings DAT, Epstein RL. Assessing the impact of removing the universal hepatitis B birth-dose vaccination in the US: a simulation study. JAMA Pediatr 2026;180:891–899.",
+  "Eunice Kennedy Shriver National Institute of Child Health and Human Development. About newborn screening.",
+  "Plana MN, Zamora J, Suresh G, et al. Pulse oximetry screening for critical congenital heart defects. Cochrane Database Syst Rev 2018;3:CD011912."
+ ],
+ "audio": "audio/day145.mp3",
+ "bytes": 4862637,
+ "seconds": 1216,
+ "sha256": "b82a1748d18b162f1f989f26ccbf99a06d0ddb0e6ac81c45bbd70e3c705de1e1",
+ "added": "2026-12-26T20:02:14Z"
+}
