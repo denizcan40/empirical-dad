@@ -1,0 +1,25 @@
+{
+ "n": 146,
+ "key": "day146",
+ "title": "Day 146 · Week 20, Day 6 — Myths: a big bump means a big baby, the late scan knows the birth weight to within a few hundred grams, and a big baby means a caesarean",
+ "week": "Week 20, Day 6",
+ "summary": "Three myths about size. The bump is the sum of fluid, the baby's position, torso length, abdominal tone, parity and body shape; in Chauhan's 1992 study of 106 parous women in labour, the mothers' own guesses were within 10% of birth weight 69.8% of the time, against 66.1% for clinicians' palpation and 42.4% for ultrasound. Ultrasound weight is a formula with large random error (Dudley 2005), usually quoted at 10–15%, a band over a kilo wide for a 4 kg estimate; in Malin's 2016 meta-analysis (58 studies, 34,367 women) the scan caught 56% of babies over 4,000 g (specificity 92%), and in Cambridge's blinded POP cohort (Sovio 2018, 3,866 first pregnancies) a universal 36-week scan detected 38% of large-for-gestational-age babies (selective scanning 27%), with risk concentrated in those whose abdomen was growing fast. In Little's 2012 cohort (2,329 births), simply having a late weight estimate raised caesarean rates (15.7% vs 10.2%; adjusted OR 1.44). Rouse's 1996 JAMA analysis found routine caesarean for suspected macrosomia in women without diabetes would take 3,695 operations (US$8.7 million) per permanent brachial plexus injury prevented at a 4,500 g threshold. ACOG Practice Bulletin 216 (2020, reaffirmed 2023): macrosomia ≥4,500 g in about 1% of births; planned caesarean may be considered at an estimate ≥5,000 g without diabetes or ≥4,500 g with diabetes; palpation and ultrasound are similarly accurate; no induction for suspected macrosomia before 39 weeks. Boulvain's 2023 Cochrane review (4 trials, 1,190 women) found induction did not change caesarean rates (RR 0.91) but reduced shoulder dystocia (RR 0.60) and fractures (RR 0.20); the UK Big Baby trial (Gardosi, Lancet 2025; 2,893 women, induction at 38+0 to 38+4) found shoulder dystocia 2.3% vs 3.1% (RR 0.75, not significant; per-protocol RR 0.62). Diabetes is the factor that changes the numbers; the glucose test is coming on Day 169. Four questions for a 'big baby' conversation.",
+ "action": "Add a page called 'if they say big baby' to the pregnancy file with four questions: the estimate and its percentile; how it was measured and the trend; the glucose result; the recommendation and the evidence for it in your case. Put the date of your partner's glucose test (usually 24–28 weeks) in both calendars tonight.",
+ "sources": [
+  "Kiserud T, Piaggio G, Carroli G, et al. The World Health Organization fetal growth charts: a multinational longitudinal study of ultrasound biometric measurements and estimated fetal weight. PLoS Med 2017;14:e1002220.",
+  "Chauhan SP, Lutton PM, Bailey KJ, Guerrieri JP, Morrison JC. Intrapartum clinical, sonographic, and parous patients' estimates of newborn birth weight. Obstet Gynecol 1992;79:956–958.",
+  "Dudley NJ. A systematic review of the ultrasound estimation of fetal weight. Ultrasound Obstet Gynecol 2005;25:80–89.",
+  "Malin GL, Bugg GJ, Takwoingi Y, Thornton JG, Jones NW. Antenatal magnetic resonance imaging versus ultrasound for predicting neonatal macrosomia: a systematic review and meta-analysis. BJOG 2016;123:77–88.",
+  "Sovio U, Moraitis AA, Wong HS, Smith GCS. Universal vs selective ultrasonography to screen for large-for-gestational-age infants and associated morbidity. Ultrasound Obstet Gynecol 2018;51:783–791.",
+  "Little SE, Edlow AG, Thomas AM, Smith NA. Estimated fetal weight by ultrasound: a modifiable risk factor for cesarean delivery? Am J Obstet Gynecol 2012;207:309.e1–6.",
+  "Rouse DJ, Owen J, Goldenberg RL, Cliver SP. The effectiveness and costs of elective cesarean delivery for fetal macrosomia diagnosed by ultrasound. JAMA 1996;276:1480–1486.",
+  "American College of Obstetricians and Gynecologists. Macrosomia. Practice Bulletin No. 216. Obstet Gynecol 2020;135:e18–e35.",
+  "Boulvain M, Thornton JG. Induction of labour at or near term for suspected fetal macrosomia. Cochrane Database Syst Rev 2023;(3):CD000938.",
+  "Gardosi J, Ewington LJ, Booth K, et al. Induction of labour versus standard care to prevent shoulder dystocia in fetuses suspected to be large for gestational age in the UK (the Big Baby trial): a multicentre, open-label, randomised controlled trial. Lancet 2025;405:1743–1756."
+ ],
+ "audio": "audio/day146.mp3",
+ "bytes": 5620461,
+ "seconds": 1405,
+ "sha256": "197e6e8c6f46ce660e44cd14fc0989193a083ec096c043377b76ca28a6c3df5e",
+ "added": "2026-12-27T20:12:22Z"
+}

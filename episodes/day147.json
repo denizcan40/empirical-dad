@@ -1,0 +1,26 @@
+{
+ "n": 147,
+ "key": "day147",
+ "title": "Day 147 · Week 21, Day 0 — Body: the heart that skips the lungs — three shunts that steer the best blood to the brain, the first breath that flips the circuit, the one adult in four with the door still open, half of heart defects found before birth, and the twenty-week line on the painkiller shelf",
+ "week": "Week 21, Day 0",
+ "summary": "At 21 weeks the baby weighs about 400 g (WHO charts: median 398 g). Because the placenta, not the lungs, does the breathing, the fetal heart runs on three shunts. The ductus venosus carries 28–32% of umbilical blood past the liver at 18–20 weeks, 22% at 25 and 18% at 31 weeks (Kiserud 2000, 197 pregnancies), less than in fetal lambs; the foramen ovale steers that oxygen-rich stream to the left heart, the coronary arteries and the brain; and the ductus arteriosus sends most of the right ventricle's output around the lungs, which receive about 13% of combined cardiac output at 20 weeks and 25% at 30 weeks (Rasanen 1996, 63 fetuses). At the first breath, lung resistance falls, the placenta leaves the circuit, the foramen flap is pressed shut and the ducts close over hours to days; in 965 autopsied normal hearts the foramen ovale stayed patent in 27.3% (Hagen 1984). Congenital heart defects affect nearly 1% of US births (about 40,000 a year), a quarter of them critical, with about 75% of critical cases surviving to one year (CDC). ISUOG's 2013 guideline added outflow-tract views to the four-chamber view; in the STS database of 108,512 infants having heart surgery (Ribeiro 2026), prenatal detection rose but ranged 44–56% by region and 13–77% by lesion. Indications for fetal echocardiography (Donofrio, AHA 2014) include pregestational diabetes and a parent or sibling with a heart defect. Since October 2020 the FDA advises avoiding NSAIDs from 20 weeks (fetal kidneys make most amniotic fluid; oligohydramnios, 35 serious FAERS cases including 5 neonatal deaths, usually reversible within 3–6 days of stopping) and from 30 weeks because of premature closure of the ductus arteriosus; low-dose 81 mg aspirin for preeclampsia is exempt.",
+ "action": "Go through every place you keep medicine — bathroom, kitchen drawer, car, both work bags, the travel kit — and move or clearly mark anything containing ibuprofen, naproxen, diclofenac or full-dose aspirin, including combination cold and flu products: not after 20 weeks. Put plain acetaminophen in its place. Then check the anatomy scan report in the pregnancy file for 'four-chamber view and outflow tracts, seen and normal', and if it isn't there, write it down as a question for the next visit.",
+ "sources": [
+  "Kiserud T, Piaggio G, Carroli G, et al. The World Health Organization fetal growth charts: a multinational longitudinal study of ultrasound biometric measurements and estimated fetal weight. PLoS Med 2017;14:e1002220.",
+  "Kiserud T, Rasmussen S, Skulstad S. Blood flow and the degree of shunting through the ductus venosus in the human fetus. Am J Obstet Gynecol 2000;182:147–153.",
+  "Rasanen J, Wood DC, Weiner S, Ludomirski A, Huhta JC. Role of the pulmonary circulation in the distribution of human fetal cardiac output during the second half of pregnancy. Circulation 1996;94:1068–1073.",
+  "Kiserud T. Physiology of the fetal circulation. Semin Fetal Neonatal Med 2005;10:493–503.",
+  "Hagen PT, Scholz DG, Edwards WD. Incidence and size of patent foramen ovale during the first 10 decades of life: an autopsy study of 965 normal hearts. Mayo Clin Proc 1984;59:17–20.",
+  "Centers for Disease Control and Prevention. Data and statistics on congenital heart defects. cdc.gov/heart-defects.",
+  "International Society of Ultrasound in Obstetrics and Gynecology; Carvalho JS, Allan LD, Chaoui R, et al. ISUOG Practice Guidelines (updated): sonographic screening examination of the fetal heart. Ultrasound Obstet Gynecol 2013;41:348–359.",
+  "Ribeiro ER, Co-Vu J, Quartermain MD, et al. Variation of prenatal detection of congenital heart disease in infants: updated analysis of The Society of Thoracic Surgeons Congenital Heart Surgery Database. Ann Thorac Surg 2026;121:153–161.",
+  "Donofrio MT, Moon-Grady AJ, Hornberger LK, et al. Diagnosis and treatment of fetal cardiac disease: a scientific statement from the American Heart Association. Circulation 2014;129:2183–2242.",
+  "US Food and Drug Administration. FDA recommends avoiding use of NSAIDs in pregnancy at 20 weeks or later because they can result in low amniotic fluid. Drug Safety Communication, October 2020.",
+  "Plana MN, Zamora J, Suresh G, et al. Pulse oximetry screening for critical congenital heart defects. Cochrane Database Syst Rev 2018;(3):CD011912."
+ ],
+ "audio": "audio/day147.mp3",
+ "bytes": 4826541,
+ "seconds": 1207,
+ "sha256": "b73723497b1ea4623afe9f18803043f865dd41f8a34ba12ed868d989d03f7227",
+ "added": "2026-12-27T20:12:22Z"
+}
